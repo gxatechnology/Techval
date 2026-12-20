@@ -1,26 +1,76 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand-emerald: #0a9b65;
+  --brand-emerald-dark: #077d51;
+  --brand-emerald-ink: #066a44;
+  --brand-emerald-soft: #ecf7f2;
+  --brand-blue: #075985;
+  --brand-blue-dark: #054263;
+  --brand-blue-soft: #eef6fb;
+  --brand-navy: #123b4a;
+  --surface-white: #ffffff;
+  --surface-soft: #f4f8f7;
+  --surface-warm: #f6f5ef;
+  --ink-primary: #20282d;
+  --ink-secondary: #46545d;
+  --ink-muted: #5d6c75;
+  --border-subtle: #dbe4e2;
+  --border-strong: #c2d1ce;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--surface-white);
+  --color-foreground: var(--ink-primary);
+  --color-emerald-brand: var(--brand-emerald);
+  --color-emerald-brand-dark: var(--brand-emerald-dark);
+  --color-blue-brand: var(--brand-blue);
+  --color-navy-brand: var(--brand-navy);
+  --color-surface-soft: var(--surface-soft);
+  --color-surface-warm: var(--surface-warm);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--surface-white);
+  color: var(--ink-primary);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Accessible visible keyboard focus */
+:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+
+/* Subtle architectural grid background utility */
+.bg-tech-grid {
+  background-image: linear-gradient(to right, rgba(18, 59, 74, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 59, 74, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
 }
