@@ -1,7 +1,8 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { CheckCircle2, ArrowRight, Layers, HelpCircle } from "lucide-react";
+import { CheckCircle2, ArrowRight, Layers, HelpCircle, ExternalLink, FileDown } from "lucide-react";
+import { COMPANY_INFO } from "@/data/company";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ConsultationBand } from "@/components/ConsultationBand";
 import { PRIMARY_SERVICES, type ApprovedService } from "@/data/services";
@@ -86,12 +87,23 @@ export function ServicePageShell({
                   <span>Request Technical Consultation</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
-                <Link
-                  href="/company-brochure"
+                <a
+                  href={COMPANY_INFO.brochurePath}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="min-h-[44px] inline-flex items-center gap-2 rounded-md border border-white/25 bg-white/10 hover:bg-white/20 px-5 py-3 text-sm font-semibold text-white transition-colors"
                 >
-                  <span>Company Brochure</span>
-                </Link>
+                  <span>View Brochure</span>
+                  <ExternalLink className="h-4 w-4 opacity-80" aria-hidden="true" />
+                </a>
+                <a
+                  href={COMPANY_INFO.brochurePath}
+                  download={COMPANY_INFO.brochureFilename}
+                  className="min-h-[44px] inline-flex items-center gap-2 rounded-md border border-white/25 bg-white/10 hover:bg-white/20 px-4 py-3 text-sm font-semibold text-white transition-colors"
+                >
+                  <FileDown className="h-4 w-4" aria-hidden="true" />
+                  <span>Download</span>
+                </a>
               </div>
             </div>
 

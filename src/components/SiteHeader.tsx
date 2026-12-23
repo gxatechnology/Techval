@@ -22,7 +22,7 @@ import { APPROVED_SERVICES } from "@/data/services";
 const RESOURCE_LINKS = [
   { label: "Why Choose Techval", href: "/why-techval", desc: "Six pillars of engineering & compliance execution" },
   { label: "Quality & Compliance", href: "/quality-compliance", desc: "GAMP 5, ALCOA+, 21 CFR Part 11 & GMP frameworks" },
-  { label: "Company Brochure (PDF)", href: "/company-brochure", desc: "View or download the corporate capabilities PDF" },
+  { label: "Company Brochure (18-Page PDF)", href: "/company-brochure", desc: "Explore our pharmaceutical validation, qualification & GMP services" },
   { label: "Insights & Technical Briefs", href: "/insights", desc: "CSV/CSA, HVAC smoke studies, ALCOA+ & thermal mapping" },
   { label: "Careers", href: "/careers", desc: "Validation & engineering career enquiries" },
 ];

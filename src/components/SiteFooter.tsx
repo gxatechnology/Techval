@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin, FileDown, MessageSquare } from "lucide-react";
+import { Phone, Mail, MapPin, FileDown, MessageSquare, ExternalLink } from "lucide-react";
 import { LinkedInIcon } from "@/components/BrandIcons";
 import { COMPANY_INFO, buildWhatsAppLink } from "@/data/company";
 import { APPROVED_SERVICES } from "@/data/services";
@@ -41,22 +41,31 @@ export function SiteFooter() {
               {COMPANY_INFO.legalDisplayName} supports pharmaceutical, biotechnology, medical device, and healthcare organizations with validation, CQV, GMP support, and turnkey engineering solutions.
             </p>
 
-            <div className="flex flex-wrap gap-3 pt-1">
+            <div className="flex flex-wrap gap-2.5 pt-1">
+              <a
+                href={COMPANY_INFO.brochurePath}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 px-3.5 py-2 text-xs font-semibold text-white transition-colors"
+              >
+                <ExternalLink className="h-3.5 w-3.5 text-[#2DD4BF]" aria-hidden="true" />
+                <span>View Brochure</span>
+              </a>
               <a
                 href={COMPANY_INFO.brochurePath}
                 download={COMPANY_INFO.brochureFilename}
-                className="inline-flex items-center gap-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 px-3.5 py-2 text-xs font-semibold text-white transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 px-3.5 py-2 text-xs font-semibold text-white transition-colors"
               >
-                <FileDown className="h-4 w-4 text-[#2DD4BF]" aria-hidden="true" />
-                <span>Download Brochure (PDF)</span>
+                <FileDown className="h-3.5 w-3.5 text-[#2DD4BF]" aria-hidden="true" />
+                <span>Download Brochure</span>
               </a>
               <a
                 href={COMPANY_INFO.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 px-3.5 py-2 text-xs font-semibold text-white transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 px-3.5 py-2 text-xs font-semibold text-white transition-colors"
               >
-                <LinkedInIcon className="h-4 w-4 text-[#2DD4BF]" />
+                <LinkedInIcon className="h-3.5 w-3.5 text-[#2DD4BF]" />
                 <span>LinkedIn</span>
               </a>
             </div>
