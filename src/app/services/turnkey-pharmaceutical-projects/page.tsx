@@ -1,15 +1,30 @@
 import type { Metadata } from "next";
-import { PRIMARY_SERVICES, TURNKEY_LIFECYCLE } from "@/data/services";
+import { CheckCircle2 } from "lucide-react";
+import { APPROVED_SERVICES, TURNKEY_LIFECYCLE } from "@/data/services";
 import { ServicePageShell } from "@/components/ServicePageShell";
+import { EquipmentCatalogueClient } from "@/components/EquipmentCatalogueClient";
 
-const service = PRIMARY_SERVICES.find(
+const service = APPROVED_SERVICES.find(
   (s) => s.id === "turnkey-pharmaceutical-projects"
 )!;
 
+const TURNKEY_INCLUSIONS = [
+  "Project Planning & Feasibility",
+  "Facility Design & GMP Engineering",
+  "Cleanroom Construction (Modular Panels, Air Showers, Pass Boxes)",
+  "HVAC & Clean Utility Systems (AHUs, PW, WFI, Pure Steam, Gas)",
+  "Process & Containment Equipment Installation & Sanitary SS Piping",
+  "Electrical, PLC, SCADA & Automation Solutions",
+  "QC & Microbiology Laboratory Setup",
+  "GMP Documentation & Regulatory Compliance",
+  "Audit Readiness & Inspection Support",
+  "Training, Annual Maintenance & Requalification Support",
+] as const;
+
 export const metadata: Metadata = {
-  title: "Turnkey Pharmaceutical Projects — Concept to Commissioning",
+  title: "Turnkey Pharmaceutical Projects — End-to-End Engineering & Compliance",
   description:
-    "End-to-end turnkey pharmaceutical project execution: GMP layout design, cleanrooms, HVAC, electrical & instrumentation, utility piping, water systems, SCADA, equipment installation, commissioning & qualification.",
+    "End-to-end Turnkey Pharmaceutical Projects: feasibility, GMP layout, cleanroom construction, HVAC & clean utilities, process equipment, PLC/SCADA automation, QC lab setup & CQV handover.",
   alternates: { canonical: service.href },
 };
 
@@ -17,72 +32,96 @@ export default function TurnkeyPharmaceuticalProjectsPage() {
   return (
     <ServicePageShell
       service={service}
+      serviceNumberOverride="10 / TURNKEY PHARMA PROJECTS"
       overviewParagraphs={[
-        "Techval™ Services delivers single-point turnkey project execution for pharmaceutical and life-sciences manufacturing facilities—integrating architectural zoning, cleanroom infrastructure, HVAC, critical utilities, process piping, automation, and qualification under one coordinated schedule.",
-        "Rather than splitting accountability across disconnected contractors, our engineering and validation teams embed GMP requirements from early concept layout through commissioning, qualification protocols, and final regulatory documentation handover.",
+        "Techval™ Services delivers comprehensive turnkey execution for pharmaceutical, biopharmaceutical, medical device, and healthcare facilities—integrating project planning, cleanroom construction, HVAC & clean utilities, process equipment installation, PLC/SCADA automation, QC/microbiology laboratory setup, and CQV qualification under one coordinated team.",
+        "Rather than splitting accountability across disconnected contractors, our engineering and validation specialists embed GMP compliance, cleanroom hygiene, and CSV readiness from concept layout through lifecycle requalification support.",
       ]}
       capabilities={[
-        "Coordinated personnel, material, and waste flow zoning aligned with WHO-GMP, EU-GMP, and US FDA facility design expectations.",
-        "Integrated mechanical, electrical, instrumentation, cleanroom panel, and sanitary SS piping execution.",
-        "Synchronized purified water (PW), WFI, clean steam, and SCADA/automation engineering with built-in CSV readiness.",
-        "Structured Factory Acceptance (FAT), Site Acceptance (SAT), Commissioning, and DQ/IQ/OQ/PQ handover dossiers.",
+        "Coordinated personnel, material, and waste flow zoning aligned with WHO-GMP, EU-GMP, US FDA, PIC/S, and ISO 14644 expectations.",
+        "Integrated cleanroom construction, HVAC/AHU engineering, clean utility distribution (PW, WFI, Pure Steam, Nitrogen/Air), and sanitary SS316L piping.",
+        "Synchronized electrical, PLC, HMI, SCADA, and EMS automation with GAMP 5 CSV and CQV handover dossiers.",
+        "Turnkey QC analytical & microbiology lab readiness backed by audit readiness, team training, and annual requalification planning.",
       ]}
       faqs={[
         {
-          question: "What does Techval's turnkey scope cover from concept to commissioning?",
+          question: "What does Techval's Turnkey Pharmaceutical Projects scope cover?",
           answer:
-            "Our turnkey scope encompasses Facility Planning & GMP Layout Design, Cleanroom Design & Installation, HVAC System Design & Qualification, Electrical & Instrumentation, Utility & Process Piping, Water System Integration, Automation & SCADA Solutions, Process Equipment Installation, Commissioning & Qualification, Validation Documentation, and Regulatory Compliance Support.",
+            "Scope spans Project Planning & Feasibility, Facility Design & Engineering, Cleanroom Construction, HVAC & Clean Utility Systems, Process Equipment Installation, Electrical/PLC/SCADA Automation, QC & Microbiology Lab Setup, GMP Documentation, Audit Readiness, and Training/Annual Requalification Support.",
         },
         {
-          question: "Can Techval handle brownfield facility upgrades alongside greenfield plants?",
+          question: "Can Techval handle brownfield facility expansions alongside greenfield sites?",
           answer:
-            "Yes. We support both greenfield pharmaceutical manufacturing facilities and brownfield cleanroom, HVAC, water system, or utility expansions with phased execution to minimize disruption to active operations.",
+            "Yes. We execute both greenfield manufacturing facilities and brownfield cleanroom, HVAC, utility loop, or laboratory expansions with phased shutdown planning.",
         },
         {
-          question: "Is validation documentation included in turnkey project delivery?",
+          question: "Are cleanroom & process equipment units supplied standalone or as part of turnkey/CQV scope?",
           answer:
-            "Yes. Validation documentation—including Design Qualification, IQ/OQ/PQ protocols, HVAC & cleanroom qualification, and SCADA/CSV alignment—is integrated directly into project handover.",
+            "Technical cleanroom containment equipment (AHUs, Pass Boxes, LAF, RLAF, BSCs, Air Showers, Terminal HEPA Modules, Panels) and sanitary process equipment (Vessels, CIP/SIP, Filtration, SS Piping) are integrated strictly within Turnkey Projects and CQV engineering delivery.",
         },
       ]}
     >
-      {/* Visual 8-Stage Project Lifecycle */}
-      <section className="py-16 lg:py-20 bg-[#F4F8F7] border-t border-[#DBE4E2]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl mb-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#077D51] mb-2">
-              End-to-End Execution Methodology
+      {/* 10 Turnkey Inclusions + 8-Stage Execution Lifecycle */}
+      <section className="py-16 lg:py-20 bg-[#F4F7F8] border-t border-[#D7E0E4]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+          <div className="rounded-xl border border-[#D7E0E4] bg-white p-6 sm:p-8">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#075985] mb-2">
+              Comprehensive Delivery Scope
             </p>
-            <h2 className="font-heading text-2xl sm:text-3xl font-bold text-[#20282D]">
-              Turnkey Project Lifecycle
+            <h2 className="font-heading text-2xl font-bold text-[#18222C] mb-5">
+              Our Turnkey Services Include
             </h2>
-            <p className="mt-2 text-sm sm:text-base text-[#46545D]">
-              Concept &rarr; Planning &rarr; Design &rarr; Engineering &rarr; Installation &rarr; Commissioning &rarr; Qualification &rarr; Documentation.
-            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {TURNKEY_INCLUSIONS.map((inc) => (
+                <div
+                  key={inc}
+                  className="flex items-start gap-2.5 rounded-lg bg-[#F4F7F8] border border-[#D7E0E4] px-4 py-3 text-sm font-medium text-[#18222C]"
+                >
+                  <CheckCircle2 className="h-4 w-4 text-[#087F66] shrink-0 mt-0.5" />
+                  <span>{inc}</span>
+                </div>
+              ))}
+            </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {TURNKEY_LIFECYCLE.map((stage) => (
-              <div
-                key={stage.step}
-                className="rounded-xl border border-[#DBE4E2] bg-white p-5 shadow-2xs"
-              >
-                <div className="flex items-center justify-between mb-3">
-                  <span className="font-mono text-xs font-bold text-white bg-[#075985] px-2.5 py-1 rounded">
-                    {stage.step}
-                  </span>
-                  <span className="text-xs font-semibold text-[#077D51]">Phase {stage.step}</span>
+          <div>
+            <div className="max-w-2xl mb-8">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#087F66] mb-2">
+                End-to-End Execution Methodology
+              </p>
+              <h2 className="font-heading text-2xl sm:text-3xl font-bold text-[#18222C]">
+                Eight-Stage Turnkey Project Lifecycle
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {TURNKEY_LIFECYCLE.map((stage) => (
+                <div
+                  key={stage.step}
+                  className="rounded-xl border border-[#D7E0E4] bg-white p-5 shadow-2xs"
+                >
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="font-mono text-xs font-bold text-white bg-[#075985] px-2.5 py-1 rounded">
+                      {stage.step}
+                    </span>
+                    <span className="text-xs font-semibold text-[#087F66]">
+                      Phase {stage.step}
+                    </span>
+                  </div>
+                  <h3 className="font-heading text-lg font-bold text-[#18222C]">
+                    {stage.title}
+                  </h3>
+                  <p className="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">
+                    {stage.detail}
+                  </p>
                 </div>
-                <h3 className="font-heading text-lg font-bold text-[#20282D]">
-                  {stage.title}
-                </h3>
-                <p className="mt-1.5 text-xs sm:text-sm text-[#46545D] leading-relaxed">
-                  {stage.detail}
-                </p>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </section>
+
+      <EquipmentCatalogueClient />
     </ServicePageShell>
   );
 }

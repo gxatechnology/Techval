@@ -6,18 +6,18 @@ import { ConsultationBand } from "@/components/ConsultationBand";
 import { ServicesDirectoryClient } from "@/components/ServicesDirectoryClient";
 
 export const metadata: Metadata = {
-  title: "Services — Pharmaceutical Validation, Engineering & Compliance",
+  title: "Services — 10 Core Pharmaceutical Validation, CQV, GMP & Turnkey Divisions",
   description:
-    "Explore Techval™ Services across 21 specialized routes: Validation & Qualification, CSV, AFVS Smoke Studies, HVAC, Thermal Mapping, Compressed Air & Gas, CQV, Calibration, Turnkey Projects, Equipment Supply & GMP Consulting.",
+    "Explore Techval™ Services across 10 specialized pharmaceutical divisions: AFVS Smoke Studies, CSV/CSA/PLC, Pure Steam Quality Testing (PSQT), Thermal Validation, Temperature Mapping, Compressed Air & Gases, HVAC Validation, CQV, GMP Support Services, and Turnkey Projects.",
   alternates: { canonical: "/services" },
 };
 
 const SCREENSHOT_TOPICS = [
-  { label: "HVAC & Cleanroom Validation", href: "/services/hvac-cleanroom-validation" },
-  { label: "Temperature Mapping", href: "/services/temperature-mapping" },
-  { label: "Thermal Validation", href: "/services/thermal-validation" },
-  { label: "Compressed Air & Gas Validation", href: "/services/compressed-air-gas-validation" },
   { label: "Airflow Visualization (AFVS)", href: "/services/airflow-visualization" },
+  { label: "Pure Steam Quality (PSQT)", href: "/services/pure-steam-quality-testing" },
+  { label: "Compressed Air & Nitrogen Gas", href: "/services/compressed-air-gas-validation" },
+  { label: "Temperature Mapping", href: "/services/temperature-mapping" },
+  { label: "HVAC Validation", href: "/services/hvac-cleanroom-validation" },
 ];
 
 export default function ServicesOverviewPage() {
@@ -27,23 +27,23 @@ export default function ServicesOverviewPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Breadcrumbs light items={[{ label: "Services" }]} />
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#2DD4BF] mb-2">
-            Complete Service Architecture
+            Strict 10-Service Pharmaceutical Portfolio
           </p>
           <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white max-w-3xl leading-tight">
-            Pharmaceutical Validation, Engineering & GMP Compliance
+            Pharmaceutical Validation, CQV, GMP Support & Turnkey Services
           </h1>
           <p className="mt-4 text-base sm:text-lg text-white/85 max-w-3xl leading-relaxed">
-            Browse Techval™ Services across our primary Pharmaceutical Validation & Qualification pillar, GMP Consulting & Facility Engineering divisions, and supporting digital workflow solutions.
+            Focused exclusively on 10 specialized pharmaceutical validation, qualification, compliance, and turnkey engineering disciplines—with no unrelated distractions.
           </p>
         </div>
       </section>
 
-      {/* Priority Utility & Cleanroom Validation Crosslinks */}
+      {/* Priority Cleanroom & Utility Testing Quick Links */}
       <section className="py-6 bg-[#F7F6F1] border-b border-[#D7E0E4]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#075985]">
             <ShieldCheck className="h-4 w-4 text-[#087F66]" aria-hidden="true" />
-            <span>Priority Facility & Utility Validation:</span>
+            <span>Direct Utility & Cleanroom Testing Access:</span>
           </div>
           <div className="flex flex-wrap gap-2">
             {SCREENSHOT_TOPICS.map((t) => (

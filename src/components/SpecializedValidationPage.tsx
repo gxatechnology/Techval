@@ -13,7 +13,7 @@ import {
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ConsultationBand } from "@/components/ConsultationBand";
 import { TechnicalWorkflowDiagram } from "@/components/TechnicalDiagrams";
-import { VALIDATION_DIVISIONS } from "@/data/services";
+import { APPROVED_SERVICES } from "@/data/services";
 import type { SpecializedValidationConfig } from "@/data/validation-details";
 
 interface SpecializedValidationPageProps {
@@ -27,7 +27,7 @@ export function SpecializedValidationPage({
   extraBanner,
   extraSection,
 }: SpecializedValidationPageProps) {
-  const related = VALIDATION_DIVISIONS.filter((d) =>
+  const related = APPROVED_SERVICES.filter((d) =>
     config.relatedHrefs.includes(d.href)
   );
 
@@ -57,10 +57,6 @@ export function SpecializedValidationPage({
                 light
                 items={[
                   { label: "Services", href: "/services" },
-                  {
-                    label: "Validation & Qualification",
-                    href: "/services/validation-qualification",
-                  },
                   { label: config.title },
                 ]}
               />
@@ -91,10 +87,10 @@ export function SpecializedValidationPage({
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <Link
-                  href="/services/validation-qualification"
+                  href="/services"
                   className="min-h-[44px] inline-flex items-center gap-2 rounded-md border border-white/25 bg-white/10 hover:bg-white/20 px-5 py-3 text-sm font-semibold text-white transition-colors"
                 >
-                  <span>All Validation Divisions</span>
+                  <span>All 10 Approved Services</span>
                 </Link>
               </div>
             </div>
@@ -223,7 +219,7 @@ export function SpecializedValidationPage({
         </div>
       </section>
 
-      {/* Optional extra section (e.g., Nitrogen Approval Note on Compressed Air) */}
+      {/* Optional extra section */}
       {extraSection}
 
       {/* 3. Inputs, Deliverables & Source-Qualified Applicable Standards */}
@@ -254,23 +250,20 @@ export function SpecializedValidationPage({
               </h2>
             </div>
             <ul className="space-y-2.5 text-sm text-[#475569]">
-              {config.deliverablesOutputs.map((out) => (
-                <li key={out} className="flex items-start gap-2">
-                  <CheckCircle2
-                    className="h-4 w-4 text-[#087F66] shrink-0 mt-0.5"
-                    aria-hidden="true"
-                  />
-                  <span>{out}</span>
+              {config.deliverablesOutputs.map((del) => (
+                <li key={del} className="flex items-start gap-2">
+                  <CheckCircle2 className="h-4 w-4 text-[#087F66] shrink-0 mt-0.5" />
+                  <span>{del}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="lg:col-span-4 rounded-xl border border-[#D7E0E4] bg-[#10263A] text-white p-6">
+          <div className="lg:col-span-4 rounded-xl bg-[#10263A] text-white p-6">
             <div className="flex items-center gap-2 text-[#2DD4BF] mb-3">
               <ShieldCheck className="h-5 w-5" aria-hidden="true" />
               <h2 className="font-heading text-lg font-bold text-white">
-                Referenced Standards
+                Applicable Guidelines
               </h2>
             </div>
             <div className="space-y-3">
@@ -282,33 +275,28 @@ export function SpecializedValidationPage({
                   <div className="font-mono text-xs font-bold text-[#2DD4BF]">
                     {std.code}
                   </div>
-                  <p className="mt-1 text-xs text-white/80 leading-relaxed">
+                  <p className="mt-0.5 text-xs text-white/80 leading-relaxed">
                     {std.note}
                   </p>
                 </div>
               ))}
             </div>
-            <p className="mt-4 text-[11px] text-white/60 leading-relaxed">
-              Execution aligns with client-approved protocols and site quality systems.
-            </p>
           </div>
         </div>
       </section>
 
-      {/* 4. Practical FAQs */}
+      {/* FAQs */}
       {config.faqs.length > 0 && (
-        <section className="py-14 bg-[#F7F6F1] border-t border-[#D7E0E4]">
+        <section className="py-14 lg:py-20 bg-[#F4F7F8] border-t border-[#D7E0E4]">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <div className="flex items-center gap-2 mb-3">
-              <HelpCircle className="h-5 w-5 text-[#075985]" aria-hidden="true" />
-              <span className="text-xs font-semibold uppercase tracking-wider text-[#075985]">
-                Technical Clarifications
-              </span>
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#075985] mb-2">
+              <HelpCircle className="h-4 w-4" aria-hidden="true" />
+              <span>Technical FAQs</span>
             </div>
-            <h2 className="font-heading text-2xl sm:text-3xl font-bold text-[#18222C] mb-6">
+            <h2 className="font-heading text-2xl sm:text-3xl font-bold text-[#18222C] mb-7">
               Frequently Asked Questions
             </h2>
-            <div className="space-y-3">
+            <div className="space-y-4">
               {config.faqs.map((faq) => (
                 <details
                   key={faq.question}
@@ -330,41 +318,43 @@ export function SpecializedValidationPage({
         </section>
       )}
 
-      {/* 5. Related Validation Services */}
+      {/* Related Services */}
       {related.length > 0 && (
-        <section className="py-14 bg-white border-t border-[#D7E0E4]">
+        <section className="py-12 bg-white border-t border-[#D7E0E4]">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between mb-6">
-              <h2 className="font-heading text-xl sm:text-2xl font-bold text-[#18222C]">
-                Related Qualification Services
+              <h2 className="font-heading text-xl font-bold text-[#18222C]">
+                Related Approved Services
               </h2>
               <Link
-                href="/services/validation-qualification"
-                className="text-sm font-semibold text-[#075985] hover:text-[#087F66] inline-flex items-center gap-1"
+                href="/services"
+                className="text-sm font-semibold text-[#075985] hover:underline"
               >
-                <span>All Validation Services</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                All 10 Services &rarr;
               </Link>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {related.map((item) => (
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+              {related.map((rel) => (
                 <Link
-                  key={item.id}
-                  href={item.href}
-                  className="group rounded-xl border border-[#D7E0E4] bg-[#F4F7F8] hover:bg-white hover:border-[#087F66] p-6 transition-colors flex flex-col justify-between"
+                  key={rel.id}
+                  href={rel.href}
+                  className="rounded-xl border border-[#D7E0E4] bg-[#F4F7F8] hover:bg-white hover:border-[#087F66] p-5 flex flex-col justify-between transition-colors"
                 >
                   <div>
-                    <h3 className="font-heading text-lg font-bold text-[#18222C] group-hover:text-[#075985]">
-                      {item.title}
+                    <span className="font-mono text-[10px] font-bold uppercase text-[#087F66]">
+                      {rel.number} • {rel.groupLabel}
+                    </span>
+                    <h3 className="mt-1 font-heading text-base font-bold text-[#18222C]">
+                      {rel.title}
                     </h3>
-                    <p className="mt-2 text-sm text-[#475569] leading-relaxed">
-                      {item.summary}
+                    <p className="mt-1.5 text-xs text-[#475569] leading-relaxed">
+                      {rel.summary}
                     </p>
                   </div>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#087F66]">
-                    <span>Explore Scope</span>
-                    <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
-                  </span>
+                  <div className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#075985]">
+                    <span>Explore Service</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </div>
                 </Link>
               ))}
             </div>

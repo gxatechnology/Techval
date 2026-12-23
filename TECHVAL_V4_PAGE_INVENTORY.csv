@@ -1,0 +1,30 @@
+Serial,Page Name,Category,Path,HTTP Status,Page Title,Meta Description Length,Sitemap Included,Functionality Status
+1,Complete Solutions for Pharmaceutical Excellence,Main Corporate,/,200,"Techval™ Services | Pharmaceutical Validation, CQV, GMP Support & Turnkey",290,Yes,Verified Operational
+2,A Focused Technical Services Partner for Regulated Environments,Corporate & Credibility,/about,200,"About Us — Pharmaceutical Validation, CQV & GMP Compliance | Techval™ Services",211,Yes,Verified Operational
+3,Why Choose Techval™ Services,Corporate & Credibility,/why-techval,200,Why Choose Techval — Six Core Execution Strengths | Techval™ Services,223,Yes,Verified Operational
+4,Industries We Serve,Industry,/industries,200,"Industries We Serve — Pharma, Biotech, Medical Devices & Healthcare | Techval™ Services",241,Yes,Verified Operational
+5,"Pharmaceutical Validation, CQV, GMP Support & Turnkey Services",Service Overview,/services,200,"Services — 10 Core Pharmaceutical Validation, CQV, GMP & Turnkey Divisions | Techval™ Services",272,Yes,Verified Operational
+6,Airflow Visualization Studies (AFVS),Approved Service (01),/services/airflow-visualization,200,Airflow Visualization Studies (AFVS / Smoke Studies) — GMP Cleanrooms | Techval™ Services,176,Yes,Verified Operational
+7,Computer System Validation (CSV/CSA/PLC),Approved Service (02),/services/computer-system-validation,200,Computer System Validation (CSV/CSA/PLC) — GAMP 5 & 21 CFR Part 11 | Techval™ Services,188,Yes,Verified Operational
+8,Pure Steam Quality Testing (PSQT),Approved Service (03),/services/pure-steam-quality-testing,200,Pure Steam Quality Testing (PSQT) — EN 285 & HTM 01-01 | Techval™ Services,196,Yes,Verified Operational
+9,Thermal Validation,Approved Service (04),/services/thermal-validation,200,"Thermal Validation Services — Autoclaves, Ovens, Tunnels & Chambers | Techval™ Services",174,Yes,Verified Operational
+10,Temperature Mapping (Thermal Mapping),Approved Service (05),/services/temperature-mapping,200,Warehouse & Cold Room Temperature Mapping Services — WHO TRS 961 | Techval™ Services,183,Yes,Verified Operational
+11,Compressed Air & Gases Testing,Approved Service (06),/services/compressed-air-gas-validation,200,"Compressed Air, Nitrogen & Process Gas Testing Services — ISO 8573 | Techval™ Services",187,Yes,Verified Operational
+12,HVAC Validation & Qualification,Approved Service (07),/services/hvac-cleanroom-validation,200,HVAC Validation & Qualification Services — ISO 14644 & EU GMP | Techval™ Services,172,Yes,Verified Operational
+13,"Commissioning, Qualification & Validation (CQV)",Approved Service (08),/services/commissioning-qualification-validation,200,"CQV Services — Facilities, Clean Utilities, Process & Lab Equipment | Techval™ Services",180,Yes,Verified Operational
+14,GMP Support Services,Approved Service (09),/services/gmp-support-services,200,"GMP Support Services — Pharma Consulting, Training & Third-Party Audits | Techval™ Services",188,Yes,Verified Operational
+15,Turnkey Pharmaceutical Projects,Approved Service (10),/services/turnkey-pharmaceutical-projects,200,Turnkey Pharmaceutical Projects — End-to-End Engineering & Compliance | Techval™ Services,186,Yes,Verified Operational
+16,Projects & Case Studies,Corporate & Credibility,/projects,200,Projects & Case Studies — Capability & Execution Framework | Techval™ Services,227,Yes,Verified Operational
+17,Clients & Core Partners,Corporate & Credibility,/clients-partners,200,Clients and Core Partners | Techval™ Services,144,Yes,Verified Operational
+18,Quality & Regulatory Compliance Alignment,Corporate & Credibility,/quality-compliance,200,"Quality and Compliance — GMP, GAMP 5 & Data Integrity Alignment | Techval™ Services",173,Yes,Verified Operational
+19,Certifications & Registrations,Corporate & Credibility,/certifications,200,Certifications and Registrations | Techval™ Services,188,Yes,Verified Operational
+20,Company Profile & Capabilities Brochure,Resource,/company-brochure,200,Company Profile & Brochure (PDF Download) | Techval™ Services,228,Yes,Verified Operational
+21,Careers at Techval™ Services,Corporate & Credibility,/careers,200,Careers — Join Our Engineering & Validation Team | Techval™ Services,176,Yes,Verified Operational
+22,Engineering & Compliance Insights,Insights,/insights,200,Blog and Insights — Pharmaceutical Validation & GMP Technical Briefs | Techval™ Services,195,Yes,Verified Operational
+23,Risk-Based Computer System Validation (CSV/CSA/PLC) for SCADA & GxP Environments,Dynamic Article,/insights/gamp-5-risk-based-csv-for-plc-scada-systems,200,Risk-Based Computer System Validation (CSV/CSA/PLC) for SCADA & GxP Environments | Techval™ Services,172,Yes,Verified Operational
+24,Integrating HVAC Qualification with Airflow Visualization (Smoke Studies) in GMP Suites,Dynamic Article,/insights/hvac-cleanroom-qualification-and-smoke-studies,200,Integrating HVAC Qualification with Airflow Visualization (Smoke Studies) in GMP Suites | Techval™ Services,153,Yes,Verified Operational
+25,Operationalizing ALCOA+ Data Integrity Across Hybrid and Electronic Quality Systems,Dynamic Article,/insights/alcoa-plus-data-integrity-audit-readiness,200,Operationalizing ALCOA+ Data Integrity Across Hybrid and Electronic Quality Systems | Techval™ Services,170,Yes,Verified Operational
+26,Best Practices for Warehouse Temperature Mapping and Cold Storage Qualification,Dynamic Article,/insights/thermal-mapping-warehouses-and-cold-chains,200,Best Practices for Warehouse Temperature Mapping and Cold Storage Qualification | Techval™ Services,164,Yes,Verified Operational
+27,Contact Techval™ Services,Contact & Enquiry,/contact,200,"Contact Us — Rudrapur Office, Phone, WhatsApp & Email | Techval™ Services",169,Yes,Verified Operational
+28,Request a Technical Quotation,Contact & Enquiry,/request-quote,200,Request a Quote — Technical Proposal & Consultation | Techval™ Services,195,Yes,Verified Operational
+29,Privacy Policy & Terms of Use,Legal,/privacy-terms,200,Privacy Policy and Terms of Use | Techval™ Services,130,Yes,Verified Operational

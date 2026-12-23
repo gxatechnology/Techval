@@ -25,7 +25,7 @@ export default function ContactPage() {
             Contact {COMPANY_INFO.brandName}
           </h1>
           <p className="mt-4 text-base sm:text-lg text-white/85 max-w-3xl leading-relaxed">
-            Reach our engineering, validation, equipment supply, and compliance consulting team directly by phone, WhatsApp, email, or the enquiry form below.
+            Reach our pharmaceutical validation, CQV, GMP support, and turnkey engineering team directly by phone, WhatsApp, email, or the enquiry form below.
           </p>
         </div>
       </section>

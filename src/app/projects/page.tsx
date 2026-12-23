@@ -9,7 +9,7 @@ import { ConsultationBand } from "@/components/ConsultationBand";
 export const metadata: Metadata = {
   title: "Projects & Case Studies — Capability & Execution Framework",
   description:
-    "Explore Techval™ Services project execution model across turnkey pharmaceutical facilities, cleanroom equipment, HVAC qualification, and Computer System Validation. Client-approved case studies published upon authorization.",
+    "Explore Techval™ Services project execution model across turnkey pharmaceutical facilities, cleanroom & utility CQV, HVAC qualification, and Computer System Validation. Client-approved case studies published upon authorization.",
   alternates: { canonical: "/projects" },
 };
 

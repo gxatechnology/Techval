@@ -4,7 +4,7 @@ import Image from "next/image";
 import { CheckCircle2, ArrowRight, Layers, HelpCircle } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ConsultationBand } from "@/components/ConsultationBand";
-import { PRIMARY_SERVICES, type ServiceCategory } from "@/data/services";
+import { PRIMARY_SERVICES, type ApprovedService } from "@/data/services";
 import { INDUSTRIES } from "@/data/company";
 
 export interface FaqItem {
@@ -13,7 +13,7 @@ export interface FaqItem {
 }
 
 interface ServicePageShellProps {
-  service: ServiceCategory;
+  service: ApprovedService;
   overviewParagraphs: string[];
   capabilities: string[];
   faqs: FaqItem[];
@@ -65,7 +65,7 @@ export function ServicePageShell({
               />
 
               <div className="inline-flex flex-wrap items-center gap-2 rounded-md bg-white/10 border border-white/15 px-3 py-1 text-xs font-mono font-semibold text-[#2DD4BF] mb-4">
-                <span>{serviceNumberOverride ?? service.familyLabel.toUpperCase()}</span>
+                <span>{serviceNumberOverride ?? service.groupLabel.toUpperCase()}</span>
                 <span aria-hidden="true">•</span>
                 <span className="font-sans uppercase tracking-wider text-white/90">{service.tagline}</span>
               </div>
@@ -281,7 +281,7 @@ export function ServicePageShell({
                 >
                   <div>
                     <span className="font-mono text-xs font-semibold text-[#087F66]">
-                      {rel.familyLabel}
+                      {rel.number} • {rel.groupLabel}
                     </span>
                     <h3 className="mt-2 font-heading text-lg font-bold text-[#18222C] group-hover:text-[#075985]">
                       {rel.title}

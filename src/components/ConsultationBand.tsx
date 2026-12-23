@@ -11,8 +11,8 @@ interface ConsultationBandProps {
 
 export function ConsultationBand({
   title = "Let’s Build Compliant, Reliable & Future-Ready Facilities",
-  subtitle = "Discuss your pharmaceutical validation, HVAC qualification, Computer System Validation, equipment supply, or turnkey project scope directly with our technical team.",
-  serviceInterest = "Pharmaceutical Validation & Engineering",
+  subtitle = "Discuss your Airflow Visualization (AFVS), CSV/CSA/PLC, Pure Steam Quality Testing, HVAC qualification, Thermal Validation, Temperature Mapping, Compressed Air & Gases, CQV, GMP Support, or Turnkey Pharma Project scope directly with our technical team.",
+  serviceInterest = "Pharmaceutical Validation & CQV",
 }: ConsultationBandProps) {
   const quoteHref = serviceInterest
     ? `/request-quote?service=${encodeURIComponent(serviceInterest)}`

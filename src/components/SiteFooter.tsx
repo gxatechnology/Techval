@@ -4,13 +4,12 @@ import Image from "next/image";
 import { Phone, Mail, MapPin, FileDown, MessageSquare } from "lucide-react";
 import { LinkedInIcon } from "@/components/BrandIcons";
 import { COMPANY_INFO, buildWhatsAppLink } from "@/data/company";
-import { PRIMARY_SERVICES, VALIDATION_DIVISIONS } from "@/data/services";
+import { APPROVED_SERVICES } from "@/data/services";
 
 export function SiteFooter() {
   const currentYear = new Date().getFullYear();
-  const engineeringAndDigital = PRIMARY_SERVICES.filter(
-    (s) => s.id !== "validation-qualification" && s.id !== "computer-system-validation"
-  );
+  const validationTesting = APPROVED_SERVICES.filter((s) => s.group === "validation-testing");
+  const cqvAndTurnkey = APPROVED_SERVICES.filter((s) => s.group === "cqv-gmp-turnkey");
 
   return (
     <footer className="bg-[#10263A] text-white border-t border-[#0A1A29] pb-20 md:pb-0">
@@ -39,7 +38,7 @@ export function SiteFooter() {
             </Link>
 
             <p className="text-sm text-white/80 leading-relaxed max-w-sm">
-              {COMPANY_INFO.legalDisplayName} supports pharmaceutical, biotechnology, medical device, and healthcare organizations with validation, qualification, engineering, and GMP compliance solutions.
+              {COMPANY_INFO.legalDisplayName} supports pharmaceutical, biotechnology, medical device, and healthcare organizations with validation, CQV, GMP support, and turnkey engineering solutions.
             </p>
 
             <div className="flex flex-wrap gap-3 pt-1">
@@ -63,37 +62,29 @@ export function SiteFooter() {
             </div>
           </div>
 
-          {/* Primary Validation Divisions */}
+          {/* Core Validation & Testing Services (01–07) */}
           <div className="lg:col-span-3">
             <h2 className="font-heading text-xs font-bold uppercase tracking-wider text-[#2DD4BF] mb-4">
-              Validation & Qualification
+              Validation & Testing Services
             </h2>
             <ul className="space-y-2 text-xs sm:text-sm text-white/80">
-              {VALIDATION_DIVISIONS.slice(0, 9).map((div) => (
-                <li key={div.id}>
-                  <Link href={div.href} className="hover:text-white transition-colors">
-                    {div.title}
+              {validationTesting.map((svc) => (
+                <li key={svc.id}>
+                  <Link href={svc.href} className="hover:text-white transition-colors">
+                    {svc.title}
                   </Link>
                 </li>
               ))}
-              <li>
-                <Link
-                  href="/services/validation-qualification"
-                  className="font-semibold text-[#2DD4BF] hover:underline"
-                >
-                  All 12 Validation Divisions &rarr;
-                </Link>
-              </li>
             </ul>
           </div>
 
-          {/* Engineering, Consulting & Company */}
+          {/* CQV, GMP Support, Turnkey & Company */}
           <div className="lg:col-span-2">
             <h2 className="font-heading text-xs font-bold uppercase tracking-wider text-[#2DD4BF] mb-4">
-              Engineering & Company
+              CQV, Turnkey & Company
             </h2>
             <ul className="space-y-2 text-xs sm:text-sm text-white/80">
-              {engineeringAndDigital.slice(0, 5).map((svc) => (
+              {cqvAndTurnkey.map((svc) => (
                 <li key={svc.id}>
                   <Link href={svc.href} className="hover:text-white transition-colors">
                     {svc.shortTitle}

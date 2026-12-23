@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import { LinkedInIcon } from "@/components/BrandIcons";
 import { COMPANY_INFO, buildWhatsAppLink } from "@/data/company";
-import { PRIMARY_SERVICES, VALIDATION_DIVISIONS } from "@/data/services";
+import { APPROVED_SERVICES } from "@/data/services";
 
 const RESOURCE_LINKS = [
   { label: "Why Choose Techval", href: "/why-techval", desc: "Six pillars of engineering & compliance execution" },
@@ -25,8 +25,8 @@ const RESOURCE_LINKS = [
   { label: "Certifications & Registrations", href: "/certifications", desc: "ISO 9001:2015, Udyam & verification status" },
   { label: "Clients & Core Partners", href: "/clients-partners", desc: "Brochure-listed organizations & authorization posture" },
   { label: "Company Brochure (PDF)", href: "/company-brochure", desc: "Preview or download the official brochure" },
-  { label: "Insights & Technical Briefs", href: "/insights", desc: "CSV, HVAC smoke studies, ALCOA+ & thermal mapping" },
-  { label: "Careers", href: "/careers", desc: "Engineering & validation career enquiries" },
+  { label: "Insights & Technical Briefs", href: "/insights", desc: "CSV/CSA, HVAC smoke studies, ALCOA+ & thermal mapping" },
+  { label: "Careers", href: "/careers", desc: "Validation & engineering career enquiries" },
 ];
 
 type OpenMenu = "services" | "resources" | "mobile" | null;
@@ -38,8 +38,7 @@ export function SiteHeader() {
     path: pathname,
   });
   const [mobileValidationOpen, setMobileValidationOpen] = useState(true);
-  const [mobileEngineeringOpen, setMobileEngineeringOpen] = useState(false);
-  const [mobileDigitalOpen, setMobileDigitalOpen] = useState(false);
+  const [mobileCqvTurnkeyOpen, setMobileCqvTurnkeyOpen] = useState(true);
   const [mobileResourcesOpen, setMobileResourcesOpen] = useState(false);
 
   const activeMenu: OpenMenu = menuState.path === pathname ? menuState.menu : null;
@@ -51,8 +50,12 @@ export function SiteHeader() {
   const servicesOpenedByHover = useRef<boolean>(false);
   const resourcesOpenedByHover = useRef<boolean>(false);
 
-  const engineeringServices = PRIMARY_SERVICES.filter((s) => s.family === "engineering");
-  const digitalServices = PRIMARY_SERVICES.filter((s) => s.family === "digital");
+  const validationTestingServices = APPROVED_SERVICES.filter(
+    (s) => s.group === "validation-testing"
+  );
+  const cqvTurnkeyServices = APPROVED_SERVICES.filter(
+    (s) => s.group === "cqv-gmp-turnkey"
+  );
 
   useEffect(() => {
     function handleOutside(e: MouseEvent) {
@@ -177,7 +180,7 @@ export function SiteHeader() {
               About Us
             </Link>
 
-            {/* Grouped Services Mega Menu */}
+            {/* Strict 10-Service Mega Menu */}
             <div
               className="relative"
               onMouseEnter={() => {
@@ -222,94 +225,102 @@ export function SiteHeader() {
               {servicesOpen && (
                 <div className="fixed left-0 right-0 top-[92px] pt-3 z-50 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                   <div className="bg-white border border-[#D7E0E4] rounded-xl shadow-2xl overflow-hidden grid grid-cols-12">
-                    {/* Col 1: Primary Specialist Pillar — Validation & Qualification */}
+                    {/* Col 1: Core Validation & Testing Services (01–07) */}
                     <div className="col-span-5 p-6 bg-white border-r border-[#D7E0E4]">
                       <div className="flex items-center justify-between border-b border-[#D7E0E4] pb-2.5 mb-3">
                         <span className="text-[11px] font-bold uppercase tracking-wider text-[#087F66]">
-                          Pharmaceutical Validation & Qualification
-                        </span>
-                        <Link
-                          href="/services/validation-qualification"
-                          className="text-xs font-semibold text-[#075985] hover:underline"
-                        >
-                          Overview
-                        </Link>
-                      </div>
-                      <div className="grid grid-cols-2 gap-1.5">
-                        {VALIDATION_DIVISIONS.map((div) => (
-                          <Link
-                            key={div.id}
-                            href={div.href}
-                            className={`rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors ${
-                              pathname === div.href
-                                ? "bg-[#EAF6F3] text-[#066652] font-semibold"
-                                : "text-[#18222C] hover:bg-[#F4F7F8] hover:text-[#075985]"
-                            }`}
-                          >
-                            {div.title}
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-
-                    {/* Col 2: GMP Consulting & Facility Engineering */}
-                    <div className="col-span-4 p-6 bg-[#F4F7F8]/60 border-r border-[#D7E0E4]">
-                      <div className="flex items-center justify-between border-b border-[#D7E0E4] pb-2.5 mb-3">
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#075985]">
-                          GMP Consulting & Engineering
+                          Validation & Utility Testing (01–07)
                         </span>
                         <Link
                           href="/services"
-                          className="text-xs font-semibold text-[#087F66] hover:underline inline-flex items-center gap-1"
+                          className="text-xs font-semibold text-[#075985] hover:underline"
                         >
-                          All Services <ArrowRight className="h-3 w-3" />
+                          All 10 Services
                         </Link>
                       </div>
                       <div className="space-y-1.5">
-                        {engineeringServices.map((svc) => (
+                        {validationTestingServices.map((svc) => (
                           <Link
                             key={svc.id}
                             href={svc.href}
-                            className={`block rounded-md px-3 py-2 transition-colors ${
+                            className={`flex items-start justify-between gap-2 rounded-md px-3 py-2 transition-colors ${
                               pathname === svc.href
                                 ? "bg-[#EAF6F3] text-[#066652]"
-                                : "hover:bg-white text-[#18222C]"
+                                : "hover:bg-[#F4F7F8] text-[#18222C]"
                             }`}
                           >
-                            <div className="text-xs font-semibold">{svc.title}</div>
-                            <div className="text-[11px] text-[#475569] truncate">{svc.tagline}</div>
+                            <div>
+                              <div className="text-xs font-semibold">{svc.title}</div>
+                              <div className="text-[11px] text-[#475569] line-clamp-1">{svc.tagline}</div>
+                            </div>
+                            <span className="font-mono text-[10px] font-bold text-[#075985] shrink-0 pt-0.5">
+                              {svc.number}
+                            </span>
                           </Link>
                         ))}
                       </div>
                     </div>
 
-                    {/* Col 3: Secondary Digital & Consultation */}
-                    <div className="col-span-3 bg-[#10263A] text-white p-6 flex flex-col justify-between">
+                    {/* Col 2: CQV, GMP Support & Turnkey Pharma Projects (08–10) */}
+                    <div className="col-span-4 p-6 bg-[#F4F7F8]/60 border-r border-[#D7E0E4] flex flex-col justify-between">
                       <div>
-                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#2DD4BF] mb-2">
-                          Digital & Business Solutions
-                        </p>
-                        <div className="space-y-2 mb-5">
-                          {digitalServices.map((svc) => (
+                        <div className="flex items-center justify-between border-b border-[#D7E0E4] pb-2.5 mb-3">
+                          <span className="text-[11px] font-bold uppercase tracking-wider text-[#075985]">
+                            CQV, GMP Support & Turnkey (08–10)
+                          </span>
+                          <Link
+                            href="/services"
+                            className="text-xs font-semibold text-[#087F66] hover:underline inline-flex items-center gap-1"
+                          >
+                            Directory <ArrowRight className="h-3 w-3" />
+                          </Link>
+                        </div>
+                        <div className="space-y-2.5">
+                          {cqvTurnkeyServices.map((svc) => (
                             <Link
                               key={svc.id}
                               href={svc.href}
-                              className="block rounded-md bg-white/5 hover:bg-white/15 border border-white/10 px-3 py-2 transition-colors"
+                              className={`block rounded-lg border p-3.5 transition-colors ${
+                                pathname === svc.href
+                                  ? "bg-[#EAF6F3] border-[#087F66] text-[#066652]"
+                                  : "bg-white border-[#D7E0E4] hover:border-[#075985] text-[#18222C]"
+                              }`}
                             >
-                              <div className="text-xs font-semibold text-white">{svc.shortTitle}</div>
-                              <div className="text-[11px] text-white/70 line-clamp-1">{svc.tagline}</div>
+                              <div className="flex items-center justify-between gap-2">
+                                <span className="text-xs font-bold">{svc.title}</span>
+                                <span className="font-mono text-[10px] font-bold text-[#087F66]">
+                                  {svc.number}
+                                </span>
+                              </div>
+                              <p className="mt-1 text-[11px] text-[#475569] line-clamp-2 leading-relaxed">
+                                {svc.tagline}
+                              </p>
                             </Link>
                           ))}
                         </div>
+                      </div>
 
-                        <div className="pt-4 border-t border-white/15">
-                          <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#2DD4BF] mb-1.5">
+                      <div className="mt-4 pt-3 border-t border-[#D7E0E4] text-[11px] text-[#475569]">
+                        Includes integrated cleanroom, utility, process & lab equipment CQV and regulatory consulting coverage.
+                      </div>
+                    </div>
+
+                    {/* Col 3: Direct Scoping */}
+                    <div className="col-span-3 bg-[#10263A] text-white p-6 flex flex-col justify-between">
+                      <div className="space-y-4">
+                        <div>
+                          <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#2DD4BF] mb-2">
                             <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-                            <span>Need Scope Guidance?</span>
+                            <span>Focused 10-Service Portfolio</span>
                           </div>
-                          <p className="text-xs text-white/80 leading-relaxed">
-                            Share your cleanroom class, equipment list, or CSV systems for a structured proposal.
+                          <p className="text-xs text-white/85 leading-relaxed">
+                            Share your cleanroom classification, thermal equipment list, gas points, or GxP CSV/CSA/PLC scope for a tailored proposal.
                           </p>
+                        </div>
+
+                        <div className="rounded-lg bg-white/5 border border-white/10 p-3.5 space-y-1.5 text-[11px] text-white/80">
+                          <div className="font-semibold text-[#2DD4BF]">Compliance Standards</div>
+                          <p>EU GMP Annex 1/11/15, FDA 21 CFR Part 11 & CSA, WHO-GMP & TRS 961, ISO 14644, ISO 8573, EN 285 / HTM 01-01, GAMP® 5.</p>
                         </div>
                       </div>
 
@@ -471,7 +482,7 @@ export function SiteHeader() {
               About Us
             </Link>
 
-            {/* Family 1: Validation & Qualification */}
+            {/* Group 1: Core Validation & Testing (7) */}
             <div className="border border-[#D7E0E4] rounded-lg overflow-hidden">
               <button
                 type="button"
@@ -479,7 +490,7 @@ export function SiteHeader() {
                 aria-expanded={mobileValidationOpen}
                 className="w-full min-h-[44px] flex items-center justify-between px-3 py-2.5 text-sm font-semibold text-[#10263A] bg-[#EAF6F3] cursor-pointer"
               >
-                <span>Validation & Qualification (12)</span>
+                <span>Validation & Testing Services (7)</span>
                 <ChevronDown
                   className={`h-4 w-4 transition-transform ${mobileValidationOpen ? "rotate-180" : ""}`}
                 />
@@ -487,40 +498,12 @@ export function SiteHeader() {
               {mobileValidationOpen && (
                 <div className="p-2 space-y-1 bg-white">
                   <Link
-                    href="/services/validation-qualification"
+                    href="/services"
                     className="flex items-center min-h-[40px] px-3 py-1.5 rounded-md text-xs font-bold text-[#075985] bg-[#EEF6FB]"
                   >
-                    Validation & Qualification Overview
+                    All 10 Approved Services Overview
                   </Link>
-                  {VALIDATION_DIVISIONS.map((div) => (
-                    <Link
-                      key={div.id}
-                      href={div.href}
-                      className="flex items-center min-h-[40px] px-3 py-1.5 rounded-md text-sm text-[#18222C] hover:bg-[#F4F7F8]"
-                    >
-                      {div.title}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
-
-            {/* Family 2: GMP Consulting & Facility Engineering */}
-            <div className="border border-[#D7E0E4] rounded-lg overflow-hidden">
-              <button
-                type="button"
-                onClick={() => setMobileEngineeringOpen((p) => !p)}
-                aria-expanded={mobileEngineeringOpen}
-                className="w-full min-h-[44px] flex items-center justify-between px-3 py-2.5 text-sm font-semibold text-[#18222C] bg-[#F4F7F8] cursor-pointer"
-              >
-                <span>GMP Consulting & Engineering (6)</span>
-                <ChevronDown
-                  className={`h-4 w-4 transition-transform ${mobileEngineeringOpen ? "rotate-180" : ""}`}
-                />
-              </button>
-              {mobileEngineeringOpen && (
-                <div className="p-2 space-y-1 bg-white">
-                  {engineeringServices.map((svc) => (
+                  {validationTestingServices.map((svc) => (
                     <Link
                       key={svc.id}
                       href={svc.href}
@@ -533,22 +516,22 @@ export function SiteHeader() {
               )}
             </div>
 
-            {/* Family 3: Digital & Business Solutions */}
+            {/* Group 2: CQV, GMP Support & Turnkey (3) */}
             <div className="border border-[#D7E0E4] rounded-lg overflow-hidden">
               <button
                 type="button"
-                onClick={() => setMobileDigitalOpen((p) => !p)}
-                aria-expanded={mobileDigitalOpen}
+                onClick={() => setMobileCqvTurnkeyOpen((p) => !p)}
+                aria-expanded={mobileCqvTurnkeyOpen}
                 className="w-full min-h-[44px] flex items-center justify-between px-3 py-2.5 text-sm font-semibold text-[#18222C] bg-[#F4F7F8] cursor-pointer"
               >
-                <span>Digital & Business Solutions (2)</span>
+                <span>CQV, GMP Support & Turnkey (3)</span>
                 <ChevronDown
-                  className={`h-4 w-4 transition-transform ${mobileDigitalOpen ? "rotate-180" : ""}`}
+                  className={`h-4 w-4 transition-transform ${mobileCqvTurnkeyOpen ? "rotate-180" : ""}`}
                 />
               </button>
-              {mobileDigitalOpen && (
+              {mobileCqvTurnkeyOpen && (
                 <div className="p-2 space-y-1 bg-white">
-                  {digitalServices.map((svc) => (
+                  {cqvTurnkeyServices.map((svc) => (
                     <Link
                       key={svc.id}
                       href={svc.href}

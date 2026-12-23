@@ -8,7 +8,7 @@ import { EnquiryForm } from "@/components/EnquiryForm";
 export const metadata: Metadata = {
   title: "Request a Quote — Technical Proposal & Consultation",
   description:
-    "Request a technical quotation or project consultation from Techval™ Services across turnkey projects, pharmaceutical equipment, validation, CSV, regulatory consulting, IT, and flooring solutions.",
+    "Request a technical quotation from Techval™ Services across AFVS, CSV/CSA/PLC, PSQT, Thermal Validation, Temperature Mapping, Compressed Air & Gases, HVAC, CQV, GMP Support, and Turnkey Projects.",
   alternates: { canonical: "/request-quote" },
 };
 

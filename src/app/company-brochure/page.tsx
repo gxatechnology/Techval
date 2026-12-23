@@ -10,7 +10,7 @@ import { ConsultationBand } from "@/components/ConsultationBand";
 export const metadata: Metadata = {
   title: "Company Profile & Brochure (PDF Download)",
   description:
-    "Preview and download the official Techval™ Services corporate brochure covering pharmaceutical turnkey projects, cleanroom & process equipment, validation, CSV, and regulatory consulting.",
+    "Preview and download the updated Techval™ Services capabilities brochure covering AFVS, CSV/CSA/PLC, PSQT, Thermal Validation, Temperature Mapping, Compressed Air & Gases, HVAC Qualification, CQV, GMP Support & Turnkey Projects.",
   alternates: { canonical: "/company-brochure" },
 };
 
@@ -24,10 +24,10 @@ export default function CompanyBrochurePage() {
             Official Corporate Document
           </p>
           <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white max-w-3xl leading-tight">
-            Company Profile & Corporate Brochure
+            Company Profile & Capabilities Brochure
           </h1>
           <p className="mt-4 text-base sm:text-lg text-white/85 max-w-3xl leading-relaxed">
-            Preview or download the official Techval™ Services brochure detailing all nine technical service divisions, equipment lines, and compliance capabilities.
+            Preview or download the updated Techval™ Services capabilities brochure detailing our 10 approved pharmaceutical validation, CQV, GMP support, and turnkey project divisions.
           </p>
 
           <div className="mt-7 flex flex-wrap gap-3">

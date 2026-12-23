@@ -13,7 +13,13 @@ export interface SpecializedValidationConfig {
   supportingImage: string;
   supportingAlt: string;
   isIllustrativePeople: boolean;
-  diagramType: "pressure-cascade" | "logger-grid" | "cqv-vmodel" | "gas-sampling" | "utility-loop" | "thermal-cycle";
+  diagramType:
+    | "pressure-cascade"
+    | "logger-grid"
+    | "cqv-vmodel"
+    | "gas-sampling"
+    | "utility-loop"
+    | "thermal-cycle";
   whatAndWhy: string[];
   scopeAndParameters: string[];
   supportedSystemsAndAreas: string[];
@@ -29,755 +35,654 @@ export const SPECIALIZED_VALIDATION_PAGES: Record<string, SpecializedValidationC
   "airflow-visualization": {
     slug: "airflow-visualization",
     href: "/services/airflow-visualization",
-    badgeCode: "AFVS / SMOKE STUDY",
-    title: "Airflow Visualization Studies (Smoke Studies)",
-    tagline: "Static & Dynamic Airflow Pattern Verification for Critical Clean Zones",
-    metaTitle: "Airflow Visualization Studies (AFVS / Smoke Study) — GMP Cleanrooms",
+    badgeCode: "01 / AFVS • SMOKE STUDY",
+    title: "Airflow Visualization Studies (AFVS)",
+    tagline: "Visualizing Airflow. Ensuring First-Air Product Protection.",
+    metaTitle: "Airflow Visualization Studies (AFVS / Smoke Studies) — GMP Cleanrooms",
     metaDescription:
-      "Static and dynamic Airflow Visualization (Smoke Study) services in India for Grade A/B laminar flow hoods, RABS, isolators, pass boxes, and sterile cleanrooms.",
+      "Static and dynamic Airflow Visualization Studies (AFVS) in India for Grade A–D cleanrooms, sterile filling lines, RABS, isolators, LAF, BSCs, dispensing booths, and pass boxes.",
     heroImage: "/assets/images/v3/airflow-smoke-study.svg",
     heroAlt:
-      "Illustrative visual: Cleanroom airflow visualization tracer fog test inside an ISO laminar airflow hood observed by a gowned Indian engineer",
+      "Illustrative schematic: Cleanroom airflow visualization tracer fog test inside an ISO laminar airflow hood",
     supportingImage: "/assets/images/v3/afvs-detail.svg",
     supportingAlt:
-      "Illustrative visual: Unidirectional cleanroom airflow visualization pattern across stainless filling zone",
+      "Illustrative schematic: Unidirectional cleanroom airflow visualization pattern across sterile filling zone",
     isIllustrativePeople: true,
     diagramType: "pressure-cascade",
     whatAndWhy: [
-      "Airflow Visualization Studies (AFVS)—commonly referred to as Smoke Studies—provide direct visual evidence of air movement direction, uniformity, and protection around open-product operations and classified cleanroom boundaries.",
-      "Under static (at-rest) and dynamic (operational) conditions, tracer fog testing reveals whether unidirectional airflow sweeps particulates cleanly away from critical surfaces or whether equipment geometry and operator interventions create turbulence, dead zones, or back-streaming.",
+      "Airflow Visualization Studies (AFVS)—commonly called Smoke Studies—provide direct visual proof of air movement direction, unidirectional uniformity, and first-air protection across critical and non-critical cleanroom zones.",
+      "Using cleanroom-compatible neutrally buoyant tracer fog, studies evaluate airflow behavior under static (at-rest), dynamic (operational), and worst-case conditions—capturing routine and simulated operator interventions, door openings, and equipment movement across new commissioning, routine requalification, facility modifications, and equipment upgrades.",
     ],
     scopeAndParameters: [
-      "Static (at-rest) airflow pattern visualization across critical zones and room interfaces",
-      "Dynamic (operational) smoke studies simulating routine aseptic interventions and material transfers",
-      "Evaluation of turbulence, eddy currents, dead zones, and potential airflow reflux",
-      "Door opening & pressure-cascade directionality checks across airlocks and pass boxes",
-      "High-resolution multi-angle video documentation synchronized with protocol test points",
+      "Static and Dynamic Smoke Studies (routine & worst-case operational conditions)",
+      "Aseptic Process Simulation Support & Operator Intervention Studies",
+      "Unidirectional Airflow Verification & First Air Assessment",
+      "Airflow Recovery Studies & HVAC Airflow Pattern Evaluation",
+      "Identification of turbulence, eddy currents, dead zones, stagnation, and reflux risks",
+      "Multi-angle HD videography and photographic documentation synchronized with protocol points",
+      "Clear traceable protocols, observation sheets, deviations/CAPA, and audit mitigation support",
     ],
     supportedSystemsAndAreas: [
-      "Grade A / ISO Class 5 Laminar Air Flow (LAF) Workstations",
-      "Sterile Filling Lines, Vial & Ampoule Zones, RABS & Isolators",
-      "Reverse Laminar Air Flow (RLAF) Sampling & Dispensing Booths",
-      "Class II Biosafety Cabinets (BSC)",
-      "Dynamic & Static Pass Boxes and Material Airlocks",
-      "Grade B, C & D Cleanroom Corridors and Gowning Rooms",
+      "Cleanrooms (Grades A, B, C & D)",
+      "Sterile Filling Lines, Vial & Ampoule Filling Machines & PFS Machines",
+      "Isolators and RABS (Restricted Access Barrier Systems)",
+      "Laminar Air Flow (LAF) Units & Biosafety Cabinets (BSCs)",
+      "Sampling Booths, Dispensing Booths & Weighing Booths",
+      "Dynamic & Static Pass Boxes and Sterilization / Material Transfer Zones",
     ],
     workflowSteps: [
-      { step: "01", title: "Protocol & Camera Mapping", detail: "Define critical intervention points, smoke release positions, and camera angles." },
-      { step: "02", title: "Pre-Study HVAC Check", detail: "Verify HVAC differential pressures, velocities, and HEPA status prior to study." },
-      { step: "03", title: "Static & Dynamic Capture", detail: "Execute controlled tracer fog tests at rest and during simulated operator interventions." },
-      { step: "04", title: "Review & Final Report", detail: "Evaluate video evidence against acceptance criteria and compile signed AFVS dossier." },
+      {
+        step: "01",
+        title: "Study Planning & Protocol",
+        detail: "Identify critical airflow zones, operator interventions, smoke release points, and camera angles.",
+      },
+      {
+        step: "02",
+        title: "HVAC Readiness Check",
+        detail: "Confirm pressure cascades, diffuser air velocity, and HEPA status prior to tracer release.",
+      },
+      {
+        step: "03",
+        title: "Static & Dynamic Capture",
+        detail: "Generate cleanroom-safe neutrally buoyant fog during static, intervention, and equipment cycles with multi-angle HD video.",
+      },
+      {
+        step: "04",
+        title: "Assessment & Final Report",
+        detail: "Compile annotated HD videos, photographic stills, observation sheets, CAPA notes, and signed validation report.",
+      },
     ],
     inputsRequired: [
-      "Approved room layout & equipment placement drawings",
-      "Current HVAC qualification status & room pressure cascade table",
-      "List of routine aseptic/operational interventions for dynamic scenarios",
+      "Approved room & equipment layout drawings showing filling/open-product zones",
+      "Current HVAC qualification status and room differential pressure cascade table",
+      "List of routine aseptic/operator interventions and equipment motion scenarios",
     ],
     deliverablesOutputs: [
-      "Approved Airflow Visualization Protocol (static & dynamic)",
-      "Time-stamped raw & annotated study video recordings",
-      "Observation sheets detailing flow direction, dead zones, or turbulence checks",
-      "Final AFVS Summary Report with deviation/remediation notes if observed",
+      "Approved Airflow Visualization Protocol (static, dynamic & intervention matrices)",
+      "High-Definition Smoke Study Video Recordings & Photographic Documentation",
+      "Detailed Observation Sheets & Airflow Assessment Summary",
+      "Deviations, CAPA Recommendations (if applicable) & Final Validation Report",
     ],
     applicableStandards: [
-      { code: "EU GMP Annex 1", note: "Supports visualization of unidirectional airflow and Grade A/B airlock protection." },
-      { code: "US FDA Sterile Guidance", note: "In-situ airflow pattern verification under dynamic operational conditions." },
-      { code: "ISO 14644-3", note: "Cleanroom metrology and airflow visualization test methods." },
-      { code: "WHO-GMP", note: "Sterile and controlled environment contamination control alignment." },
+      { code: "EU GMP Annex 1", note: "Unidirectional airflow, first-air protection, and Grade A/B airlock verification." },
+      { code: "US FDA Sterile Guidance", note: "In-situ dynamic airflow pattern documentation during aseptic processing." },
+      { code: "WHO-GMP & ISO 14644-3", note: "Cleanroom metrology and airflow direction visualization test procedures." },
+      { code: "ASTM E3379-25 & CETA CAG-014", note: "Dedicated airflow visualization methodology and smoke study best practices." },
     ],
     faqs: [
       {
-        question: "Why are both static and dynamic smoke studies conducted?",
+        question: "What equipment and areas are covered under Airflow Visualization Studies?",
         answer:
-          "Static studies verify baseline airflow behavior with equipment at rest, while dynamic studies verify that equipment motion and simulated operator interventions do not disrupt unidirectional protection.",
+          "Studies cover Grade A–D cleanrooms, sterile filling lines, vial/ampoule and PFS machines, RABS, isolators, LAF units, Biosafety Cabinets, sampling/dispensing/weighing booths, pass boxes, and sterilization/material transfer airlocks.",
       },
       {
-        question: "Do you provide video recordings as part of the AFVS deliverable?",
+        question: "When should an AFVS smoke study be scheduled?",
         answer:
-          "Yes. Traceable video evidence captured from clear angles is compiled alongside observation sheets and the final signed study report.",
+          "AFVS is performed during new facility commissioning, routine periodic requalification, facility layout modifications, or following equipment installations/upgrades affecting airflow geometry.",
       },
     ],
-    relatedHrefs: ["/services/hvac-cleanroom-validation", "/services/validation-qualification", "/services/commissioning-qualification-validation"],
+    relatedHrefs: [
+      "/services/hvac-cleanroom-validation",
+      "/services/commissioning-qualification-validation",
+      "/services/turnkey-pharmaceutical-projects",
+    ],
   },
 
-  "hvac-cleanroom-validation": {
-    slug: "hvac-cleanroom-validation",
-    href: "/services/hvac-cleanroom-validation",
-    badgeCode: "HVAC & CLEANROOM",
-    title: "HVAC and Cleanroom Validation",
-    tagline: "Environmental Performance & ISO Classification Qualification",
-    metaTitle: "HVAC and Cleanroom Validation Services — ISO 14644 & GMP",
+  "pure-steam-quality-testing": {
+    slug: "pure-steam-quality-testing",
+    href: "/services/pure-steam-quality-testing",
+    badgeCode: "03 / PSQT • PURE STEAM",
+    title: "Pure Steam Quality Testing (PSQT)",
+    tagline: "Non-Condensable Gas, Dryness Fraction & Degree of Superheat Verification",
+    metaTitle: "Pure Steam Quality Testing (PSQT) — EN 285 & HTM 01-01",
     metaDescription:
-      "Pharmaceutical HVAC and cleanroom validation services: airflow velocity, ACPH, pressure differential balancing, HEPA integrity (PAO/DOP), particle count, recovery, and temp/RH testing.",
-    heroImage: "/assets/images/v3/hvac-cleanroom.svg",
+      "Pure Steam Quality Testing (PSQT) in India per EN 285 and HTM 2010 / HTM 01-01: Non-Condensable Gas (NCG), Dryness Fraction, and Degree of Superheat for SIP, autoclaves, and pure steam generators.",
+    heroImage: "/assets/images/v3/pure-steam-quality.svg",
     heroAlt:
-      "Illustrative visual: Gowned Indian cleanroom technician measuring airflow below a terminal HEPA diffuser",
-    supportingImage: "/assets/images/v3/hvac-detail.svg",
+      "Conceptual engineering schematic: Pure Steam Quality Testing point-of-use sampling for NCG, dryness fraction, and superheat",
+    supportingImage: "/assets/images/v3/eq-cip-sip.svg",
     supportingAlt:
-      "Illustrative visual: Controlled cleanroom HVAC metrology testing context inside a GMP suite",
-    isIllustrativePeople: true,
-    diagramType: "pressure-cascade",
+      "Conceptual engineering schematic: Pharmaceutical clean steam and SIP distribution skid",
+    isIllustrativePeople: false,
+    diagramType: "utility-loop",
     whatAndWhy: [
-      "HVAC systems maintain the environmental barriers—cleanliness class, pressure cascades, temperature, and relative humidity—that protect pharmaceutical products from airborne particulate and microbial cross-contamination.",
-      "Techval™ Services structures HVAC and cleanroom qualification protocols across installation checks, operational verification, and performance classification aligned with client SOPs and ISO 14644 / GMP guidelines.",
+      "Pure Steam Quality Testing (PSQT) establishes documented physical verification that clean/pure steam feeding sterilizers, autoclaves, and SIP loops contains minimal non-condensable gases, proper moisture saturation (dryness), and safe superheat limits.",
+      "Excessive non-condensable gases create insulating air pockets inside porous loads, wet steam increases residual condensate wetting, and excessive superheat prevents rapid latent heat transfer during sterilization cycles. Structured PSQT testing aligns utility performance with EN 285, HTM 2010 / HTM 01-01, EU GMP, WHO-GMP, and FDA expectations.",
     ],
     scopeAndParameters: [
-      "Airflow Velocity & Volume measurement at supply HEPA/terminal diffusers",
-      "Air Changes Per Hour (ACPH) calculation against room volume & classification",
-      "Room Differential Pressure balancing and pressure cascade verification",
-      "HEPA Filter Integrity Testing (PAO / DOP aerosol challenge where in scope)",
-      "Non-Viable Airborne Particulate Classification (At-Rest & Operational)",
-      "Cleanroom Recovery / Clean-up Time, Temperature, Relative Humidity, Light & Sound checks as scoped",
+      "Non-Condensable Gas (NCG) Test — evaluating entrained non-condensable gas percentage",
+      "Dryness Fraction Test — evaluating saturated steam moisture quality",
+      "Degree of Superheat Test — verifying steam expansion temperature stability at point-of-use",
+      "Sampling at Pure Steam Generator outlet, distribution header drops, and sterilizer feeds",
+      "Protocol preparation, raw observation recording, formal calculations, and CAPA review",
     ],
     supportedSystemsAndAreas: [
-      "ISO Class 5 to ISO Class 8 / Grade A–D Cleanrooms",
-      "Air Handling Units (AHUs) & Terminal HEPA Filter Modules",
-      "Sterile Formulation, OSD, Packaging & API Controlled Areas",
-      "QC Microbiology Labs, Sterility Suites & Stability Areas",
-      "LAF, RLAF Dispensing Booths, BSCs & Pass Boxes",
+      "SIP Systems (Steam-in-Place)",
+      "Steam Autoclaves & Sterilizers",
+      "Pure Steam Generators & Clean Steam Distribution Systems",
+      "Bioreactors & Formulation Vessels",
+      "Filling Machines & Lyophilizers (SIP Circuits)",
     ],
     workflowSteps: [
-      { step: "01", title: "AHU & Duct Review", detail: "Verify mechanical installation, filter grades, and pressure gauge calibration (IQ)." },
-      { step: "02", title: "Airflow & Filter Integrity", detail: "Execute velocity, ACPH, room differential pressure, and PAO/DOP integrity tests." },
-      { step: "03", title: "Classification & Recovery", detail: "Conduct particle counts, recovery studies, and temp/RH verification." },
-      { step: "04", title: "Qualification Dossier", detail: "Compile raw printouts, instrument calibration certificates, and IQ/OQ/PQ summary." },
+      {
+        step: "01",
+        title: "Header & Point Mapping",
+        detail: "Identify pure steam generator output, furthest drops, autoclaves, and SIP tie-in ports.",
+      },
+      {
+        step: "02",
+        title: "Condensate & Sampling Setup",
+        detail: "Connect sanitary sampling apparatus cleanly under stabilized operating steam pressure.",
+      },
+      {
+        step: "03",
+        title: "NCG, Dryness & Superheat Runs",
+        detail: "Execute physical steam quality measurements recording raw volumes, masses, and temperatures.",
+      },
+      {
+        step: "04",
+        title: "Calculations & Final Dossier",
+        detail: "Compile traceable calculation sheets, calibration records, deviations, and signed PSQT report.",
+      },
     ],
     inputsRequired: [
-      "Approved HVAC zoning, AHU schematic, and pressure cascade layout",
-      "Room dimensions and target ISO / GMP cleanliness classifications",
-      "Filter design data and BMS/EMS alarm setpoints",
+      "Pure steam / clean steam distribution P&ID and point-of-use sampling valve list",
+      "Operating header pressure, boiler/PSG feedwater status, and trap maintenance status",
+      "Target acceptance criteria aligned with EN 285 / HTM 01-01 / site SOPs",
     ],
     deliverablesOutputs: [
-      "HVAC IQ / OQ / PQ qualification protocols and execution records",
-      "Test data sheets with reference instrument calibration traceability",
-      "Cleanroom classification summary table and non-conformance evaluation",
+      "Approved PSQT Test Protocol & Raw Observation Sheets",
+      "Non-Condensable Gas (NCG), Dryness Fraction & Degree of Superheat Calculation Sheets",
+      "Reference Instrument Calibration Certificates",
+      "Deviations (if any), Corrective Action Recommendations & Final Validation Report",
     ],
     applicableStandards: [
-      { code: "ISO 14644-1 / -3", note: "Cleanroom airborne particle classification and metrology test procedures." },
-      { code: "EU GMP Annex 1 & 15", note: "Sterile cleanroom grading, pressure cascades, and qualification lifecycle." },
-      { code: "WHO-GMP", note: "HVAC design and periodic requalification expectations for pharmaceutical plants." },
+      { code: "EN 285", note: "European standard criteria for steam sterilizers and physical pure steam quality." },
+      { code: "HTM 2010 / HTM 01-01", note: "Health Technical Memorandum test methods for NCG, dryness, and superheat." },
+      { code: "EU GMP / WHO GMP / FDA", note: "Sterile utility control, SIP sterilization readiness, and ISPE Good Practice alignment." },
     ],
     faqs: [
       {
-        question: "What tests are typically included in annual cleanroom requalification?",
+        question: "What three core physical parameters are evaluated in Pure Steam Quality Testing?",
         answer:
-          "Routine requalification typically verifies airflow velocity/ACPH, room differential pressures, HEPA filter integrity, non-viable particle counts, and airflow visualization where required by site SOPs.",
+          "PSQT evaluates Non-Condensable Gases (NCG), Dryness Fraction, and Degree of Superheat—verifying reliable latent heat transfer and steam quality prior to or alongside sterilization qualification.",
       },
       {
-        question: "Are reference test instruments traceable during qualification?",
+        question: "Which equipment systems require PSQT?",
         answer:
-          "Yes. Valid calibration certificates for anemometers, particle counters, aerosol photometers, and differential pressure meters are attached to the qualification dossier.",
+          "Pure Steam Quality Testing is applied to Pure Steam Generators, Clean Steam distribution headers, Autoclaves, Sterilizers, Steam-in-Place (SIP) systems, Formulation Vessels, Bioreactors, Filling Machines, and Lyophilizers.",
       },
     ],
-    relatedHrefs: ["/services/airflow-visualization", "/services/temperature-mapping", "/services/commissioning-qualification-validation"],
+    relatedHrefs: [
+      "/services/thermal-validation",
+      "/services/compressed-air-gas-validation",
+      "/services/commissioning-qualification-validation",
+    ],
   },
 
   "thermal-validation": {
     slug: "thermal-validation",
     href: "/services/thermal-validation",
-    badgeCode: "THERMAL VALIDATION",
+    badgeCode: "04 / THERMAL VALIDATION",
     title: "Thermal Validation",
-    tagline: "Heat Distribution & Penetration Studies for Thermal Equipment",
+    tagline: "Heat Distribution, Heat Penetration & F₀ Lethality Verification",
     metaTitle: "Thermal Validation Services — Autoclaves, Ovens, Tunnels & Chambers",
     metaDescription:
-      "Thermal validation services for pharmaceutical autoclaves, dry heat ovens, depyrogenation tunnels, stability chambers, incubators, and cold chambers.",
+      "Pharmaceutical thermal validation for steam autoclaves, dry heat sterilizers, depyrogenation tunnels, ovens, stability chambers, incubators, refrigerators, and deep freezers.",
     heroImage: "/assets/images/v3/thermal-validation.svg",
     heroAlt:
-      "Illustrative visual: Indian validation engineer inspecting thermal probe leads on a pharmaceutical steam autoclave",
-    supportingImage: "/assets/images/v3/sterilization-validation.svg",
+      "Illustrative schematic: Indian validation engineer inspecting thermal probe leads on a pharmaceutical steam autoclave",
+    supportingImage: "/assets/images/v3/eq-sterile-vessels.svg",
     supportingAlt:
-      "Illustrative visual: Closed stainless pharmaceutical autoclave chamber monitored for thermal qualification",
+      "Conceptual engineering schematic: Sanitary stainless pharmaceutical chamber and vessels prepared for thermal qualification",
     isIllustrativePeople: true,
     diagramType: "thermal-cycle",
     whatAndWhy: [
-      "Thermal Validation establishes documented evidence that temperature-controlled processing equipment—such as autoclaves, dry heat ovens, depyrogenation tunnels, and stability chambers—achieves uniform, reproducible thermal profiles across empty and loaded conditions.",
-      "Unlike facility room mapping, equipment thermal validation evaluates chamber heat distribution, slowest-to-heat load penetration points, lethality (F₀ / FH) calculations where applicable, and door/power recovery challenges.",
+      "Thermal Validation provides documented scientific evidence that thermal processing, sterilization, and controlled storage chambers achieve reproducible uniformity and target lethality across empty and loaded conditions.",
+      "From IQ, OQ, and PQ through empty-chamber distribution, loaded penetration, cold-spot identification, F₀ lethality calculations, and sterilization cycle verification, studies utilize calibrated thermocouples/data loggers and 21 CFR Part 11-aligned analysis records.",
     ],
     scopeAndParameters: [
-      "Empty Chamber Heat Distribution studies identifying chamber cold and hot zones",
-      "Loaded Chamber Heat Penetration studies across minimum and maximum load configurations",
-      "Equilibration time, dwell uniformity, and Lethality (F₀) evaluation where applicable",
-      "Door-open recovery and power-interruption challenge tests for climatic/stability chambers",
-      "Pre- and post-study sensor calibration verification against traceable references",
+      "Installation Qualification (IQ), Operational Qualification (OQ) & Performance Qualification (PQ)",
+      "Empty Chamber Heat Distribution & Loaded Heat Distribution Studies",
+      "Loaded Heat Penetration Studies & Cold Spot Identification",
+      "F₀ Lethality Calculation, Lethality Verification & Sterilization Cycle Development",
+      "Requalification Studies, Annual Validation & After-Maintenance Revalidation",
+      "Door-open recovery, power-loss simulation, and pre/post sensor calibration checks",
     ],
     supportedSystemsAndAreas: [
-      "Steam Sterilizers / Autoclaves & SIP Process Vessels",
-      "Dry Heat Sterilizers, Ovens & Depyrogenation Tunnels",
-      "Stability Chambers & Walk-In Climatic Chambers",
-      "BOD Incubators & Microbiology Incubators",
-      "Laboratory Refrigerators (2–8°C), Deep Freezers (-20°C / -40°C / -80°C)",
+      "Steam Sterilizers (Autoclaves) & SIP Thermal Process Equipment",
+      "Dry Heat Sterilizers, Depyrogenation Tunnels, Dry Heat Ovens & Hot Air Ovens",
+      "Stability Chambers, Walk-in Stability Chambers, Environmental & Climatic Chambers",
+      "BOD Incubators, Incubators & Water Baths",
+      "Refrigerators (2–8°C), Cold Rooms & Freezers (-20°C / -40°C / -80°C Deep Freezers)",
     ],
     workflowSteps: [
-      { step: "01", title: "Sensor Calibration Check", detail: "Verify thermal probes/data loggers at target setpoints before deployment." },
-      { step: "02", title: "Chamber Probe Placement", detail: "Position sensors across chamber corners, center, drain/exhaust, and load cores." },
-      { step: "03", title: "Cycle Execution", detail: "Run empty and loaded thermal cycles capturing high-frequency temperature logs." },
-      { step: "04", title: "Post-Cal & Reporting", detail: "Perform post-study calibration check and compile profile graphs & summary report." },
+      {
+        step: "01",
+        title: "Pre-Study Probe Calibration",
+        detail: "Verify thermocouples/data loggers against traceable reference standards across operating range.",
+      },
+      {
+        step: "02",
+        title: "Multi-Point Distribution & Penetration",
+        detail: "Position probes across chamber geometry corners, exhaust/drain, and worst-case load cores.",
+      },
+      {
+        step: "03",
+        title: "Cycle & Lethality Execution",
+        detail: "Capture empty, min/max load, recovery, and sterilization cycle runs with high-frequency logging.",
+      },
+      {
+        step: "04",
+        title: "Post-Cal, F₀ & Final Report",
+        detail: "Perform post-study verification and release profile graphs, F₀ tables, deviations, and VSR.",
+      },
     ],
     inputsRequired: [
-      "Equipment URS, OEM manual, and cycle setpoint specifications",
-      "Loading pattern diagrams (minimum/maximum container configurations)",
-      "Site acceptance limits for uniformity and recovery times",
+      "Equipment URS, OEM schematic, cycle recipes, and setpoint tolerances",
+      "Approved load patterns (minimum/maximum garment, glassware, liquid, or tray loads)",
+      "Biological Indicator (BI) coordination details where sterilization cycle checks apply",
     ],
     deliverablesOutputs: [
-      "Equipment Thermal Qualification Protocol (IQ/OQ/PQ)",
-      "Sensor layout schematic and pre/post calibration records",
-      "Raw temperature logs, thermal profile charts, and min/max/F₀ evaluation",
-      "Signed Thermal Validation Summary Report",
+      "Validation Protocol, Risk Assessment (if applicable) & Sensor Layout Map",
+      "Pre/Post Instrument Calibration Certificates & Raw Secure Data",
+      "Graphical Temperature Profiles, Heat Distribution Maps & F₀ Calculation Sheets",
+      "Statistical Analysis, Deviations & Investigations & Final Validation Report",
     ],
     applicableStandards: [
-      { code: "EU GMP Annex 1 & 15", note: "Sterilization and controlled thermal equipment qualification requirements." },
-      { code: "WHO TRS & PIC/S", note: "Thermal validation and stability equipment qualification expectations." },
-      { code: "21 CFR Part 11", note: "Electronic thermal data logging integrity and audit trail alignment." },
+      { code: "EU GMP Annex 1 & 15", note: "Sterilization and controlled thermal equipment qualification lifecycle." },
+      { code: "US FDA & WHO TRS", note: "Moist heat, dry heat, stability equipment, and thermal validation expectations." },
+      { code: "PIC/S, ISPE & 21 CFR Part 11", note: "Electronic logging integrity, audit trails, and cycle verification." },
     ],
     faqs: [
       {
-        question: "How does Thermal Validation differ from Warehouse Temperature Mapping?",
+        question: "What range of thermal chambers and cycles are covered?",
         answer:
-          "Thermal Validation focuses on active process or laboratory chambers (autoclaves, ovens, tunnels, stability chambers, freezers) including heat penetration into loads, whereas Temperature Mapping focuses on spatial storage rooms and warehouses.",
+          "Studies cover steam autoclaves, SIP loops, dry heat ovens/tunnels, stability and climatic chambers, BOD incubators, water baths, 2–8°C refrigerators, and ultra-low freezers down to -80°C—including F₀ lethality and cycle development support.",
       },
       {
-        question: "Are pre- and post-study logger calibrations documented?",
+        question: "When is After-Maintenance Revalidation required?",
         answer:
-          "Yes. Pre- and post-study verification records are included to confirm sensor accuracy remained within tolerance throughout the study.",
+          "Following heating element, steam trap, gasket, PLC/sensor, or chamber baffle repairs, targeted distribution/penetration requalification confirms thermal uniformity remains within validated limits.",
       },
     ],
-    relatedHrefs: ["/services/temperature-mapping", "/services/sterilization-validation", "/services/commissioning-qualification-validation"],
+    relatedHrefs: [
+      "/services/temperature-mapping",
+      "/services/pure-steam-quality-testing",
+      "/services/commissioning-qualification-validation",
+    ],
   },
 
   "temperature-mapping": {
     slug: "temperature-mapping",
     href: "/services/temperature-mapping",
-    badgeCode: "TEMPERATURE MAPPING",
-    title: "Temperature Mapping Services",
-    tagline: "Spatial Distribution Studies for Warehouses, Cold Rooms & Controlled Storage",
+    badgeCode: "05 / TEMPERATURE MAPPING",
+    title: "Temperature Mapping (Thermal Mapping)",
+    tagline: "Ensure Product Quality with Reliable 3D Thermal Mapping Solutions",
     metaTitle: "Warehouse & Cold Room Temperature Mapping Services — WHO TRS 961",
     metaDescription:
-      "Multi-point pharmaceutical warehouse, cold room, refrigerator, and controlled storage temperature mapping identifying hot/cold spots and permanent EMS sensor placement.",
+      "Multi-point pharmaceutical Temperature Mapping (Thermal Mapping) for warehouses, cold storage, controlled chambers, vaccine storage, blood banks, clinical trial stores, and transport.",
     heroImage: "/assets/images/v3/temperature-mapping.svg",
     heroAlt:
-      "Illustrative visual: Pharmaceutical cold storage warehouse shelving equipped with distributed temperature data loggers",
+      "Illustrative schematic: Pharmaceutical cold storage warehouse shelving equipped with distributed temperature data loggers",
     supportingImage: "/assets/images/v3/thermal-mapping-detail.svg",
     supportingAlt:
-      "Illustrative visual: Representative calibrated temperature data loggers positioned across storage racking",
+      "Illustrative schematic: Calibrated temperature data loggers positioned across storage racking",
     isIllustrativePeople: false,
     diagramType: "logger-grid",
     whatAndWhy: [
-      "Temperature Mapping evaluates 3D spatial temperature (and relative humidity where required) across pharmaceutical raw material stores, finished-goods warehouses, cold rooms, and controlled storage chambers.",
-      "Single-point thermostats miss vertical stratification, HVAC diffuser dead zones, loading dock drafts, and exterior wall heat gain. Mapping identifies true worst-case hot and cold spots to validate storage compliance and justify permanent EMS monitoring sensor placement.",
+      "Temperature Mapping (Thermal Mapping) evaluates 3D spatial temperature—and relative humidity where scoped—across pharmaceutical storage environments, cold rooms, vaccine/blood bank vaults, laboratory stores, and distribution stages.",
+      "Because single-point room sensors miss ceiling thermal stratification, dock-door drafts, diffuser dead zones, and solar-exposed exterior walls, mapping identifies true worst-case hot spots and cold spots to validate compliance and scientifically justify permanent Environmental Monitoring System (EMS) probe locations.",
     ],
     scopeAndParameters: [
-      "3D multi-tier data logger grid mapping (top, middle, bottom rack elevations)",
-      "Empty and loaded storage condition studies over defined monitoring intervals",
-      "Door-open recovery and simulated power-off thermal excursion challenges",
-      "Hot spot, cold spot, Mean Kinetic Temperature (MKT), and RH uniformity analysis",
-      "Technical rationale for routine Environmental Monitoring System (EMS) probe locations",
+      "3D multi-tier data logger grid mapping (top, middle, bottom elevations and structural boundaries)",
+      "Empty and loaded storage condition studies over defined evaluation periods",
+      "Door-open recovery and power-interruption / excursion challenge studies",
+      "Hot Spot, Cold Spot, Mean Kinetic Temperature (MKT) & statistical uniformity evaluation",
+      "Seasonal summer/winter re-mapping & continuous monitoring sensor location rationale",
     ],
     supportedSystemsAndAreas: [
-      "Ambient & Controlled Room Temperature Warehouses (15–25°C / <25°C / <30°C)",
-      "Cold Rooms (2–8°C) & Walk-In Coolers / Freezers",
-      "Vaccine, Clinical Trial & Biological Storage Rooms",
-      "Stability Storage & Quarantine Areas",
-      "Distribution Staging & Packing Zones",
+      "Ambient & Controlled Warehouses (15–25°C / <25°C / <30°C)",
+      "Cold Storage, Cold Rooms (2–8°C) & Freezer Storage Rooms",
+      "Controlled Chambers & Manufacturing Areas",
+      "Vaccine Storage, Blood Bank Storage & Clinical Trial Material Storage",
+      "Laboratory Storage & Pharmaceutical Transportation Qualification",
     ],
     workflowSteps: [
-      { step: "01", title: "Facility Risk Survey", detail: "Assess ceiling height, racking layout, doors, diffusers, and exterior walls." },
-      { step: "02", title: "Grid Deployment", detail: "Install calibrated data loggers per approved 3D sensor layout map." },
-      { step: "03", title: "Continuous Logging & Challenges", detail: "Record normal storage plus door-open and seasonal worst-case profiles." },
-      { step: "04", title: "Hot/Cold Spot Analysis", detail: "Analyze excursions, MKT, and define permanent EMS sensor points in final report." },
+      {
+        step: "01",
+        title: "Spatial Risk Survey",
+        detail: "Evaluate racking height, HVAC supply/return vents, dock doors, and ambient heat exposure.",
+      },
+      {
+        step: "02",
+        title: "3D Logger Grid Installation",
+        detail: "Deploy calibrated data loggers at approved coordinates across top, middle, and lower zones.",
+      },
+      {
+        step: "03",
+        title: "Logging & Challenge Tests",
+        detail: "Capture steady storage profiles plus door-open and simulated power-loss thermal challenges.",
+      },
+      {
+        step: "04",
+        title: "Hot/Cold Spot & MKT Report",
+        detail: "Compile statistical analysis, graphical profiles, EMS probe recommendations, and final dossier.",
+      },
     ],
     inputsRequired: [
-      "Warehouse or cold-room floor plan with racking heights and HVAC diffuser locations",
-      "Defined storage temperature & humidity acceptance limits",
-      "Seasonal mapping schedule (summer/winter worst-case cycles if applicable)",
+      "Warehouse or storage layout drawings with racking tiers, HVAC vents, and doorways",
+      "Defined temperature & humidity acceptance ranges for stored materials",
+      "Storage occupancy condition (empty, partial, operational) and seasonal timing",
     ],
     deliverablesOutputs: [
-      "Approved Temperature Mapping Protocol and 3D logger layout diagram",
-      "Pre/post calibration certificates and secure raw logger exports",
-      "Graphical time-series plots, hot/cold spot tables, and MKT summary",
-      "Final Mapping Report with recommended continuous monitoring locations",
+      "Approved Mapping Protocol & 3D Sensor Location Layout Diagram",
+      "Calibration Certificates & Tamper-Evident Raw Logger Data Exports",
+      "Graphical Temperature Profiles, Hot Spot / Cold Spot & Statistical Evaluation",
+      "Deviations (if any), Final Qualification Report & Monitoring Recommendations",
     ],
     applicableStandards: [
-      { code: "WHO TRS 961 Annex 9", note: "Model guidance for temperature mapping of pharmaceutical storage areas." },
-      { code: "WHO / EU / PIC/S GDP", note: "Good Distribution Practice temperature-controlled storage requirements." },
-      { code: "EU GMP Annex 15 & USP", note: "Storage qualification and Mean Kinetic Temperature principles." },
+      { code: "WHO TRS 961 Annex 9", note: "Model technical guidance for temperature mapping of pharmaceutical storage areas." },
+      { code: "WHO / EU / PIC/S GDP", note: "Good Distribution Practice temperature-controlled warehousing and transport." },
+      { code: "EU GMP Annex 15 & USP", note: "Controlled storage qualification and Mean Kinetic Temperature evaluation." },
+      { code: "ICH Q1A(R2) & ISPE", note: "Climatic/stability storage alignment and good engineering mapping practice." },
     ],
     faqs: [
       {
-        question: "How does temperature mapping help decide where to place permanent EMS sensors?",
+        question: "What facilities are covered under Temperature Mapping?",
         answer:
-          "Mapping identifies the actual warmest and coldest locations inside the storage volume, providing documented justification for placing permanent EMS monitoring probes at worst-case points.",
+          "Studies cover raw/finished warehouses, cold storage rooms, controlled chambers, manufacturing areas, vaccine storage, blood bank rooms, laboratory storage, clinical trial material stores, and transportation routes.",
       },
       {
-        question: "Are seasonal re-mapping studies supported?",
+        question: "How does mapping guide continuous EMS sensor placement?",
         answer:
-          "Yes. Mapping protocols can be structured for initial commissioning as well as peak summer and winter seasonal verification.",
+          "Statistical evaluation pinpoints the warmest and coldest locations within the mapped volume, supplying objective documented justification for permanent monitoring probe placement.",
       },
     ],
-    relatedHrefs: ["/services/thermal-validation", "/services/hvac-cleanroom-validation", "/services/engineering-it"],
+    relatedHrefs: [
+      "/services/thermal-validation",
+      "/services/hvac-cleanroom-validation",
+      "/services/commissioning-qualification-validation",
+    ],
   },
 
   "compressed-air-gas-validation": {
     slug: "compressed-air-gas-validation",
     href: "/services/compressed-air-gas-validation",
-    badgeCode: "COMPRESSED AIR & GAS",
-    title: "Compressed Air and Gas Validation",
-    tagline: "Point-of-Use Purity, Moisture, Oil & Microbial Qualification",
-    metaTitle: "Compressed Air & Process Gas Validation Services — Pharma GMP",
+    badgeCode: "06 / COMPRESSED AIR & GASES",
+    title: "Compressed Air & Gases Testing",
+    tagline: "Ensuring Clean, Compliant & Contamination-Free Utility Gases",
+    metaTitle: "Compressed Air, Nitrogen & Process Gas Testing Services — ISO 8573",
     metaDescription:
-      "Pharmaceutical compressed air and process gas qualification evaluating particulate matter, moisture/dew point, oil aerosol/vapor, and microbiological quality at point-of-use.",
+      "GMP Compressed Air, Nitrogen (N₂), Oxygen (O₂), Carbon Dioxide (CO₂), CDA, Process Air, Instrument Air & Medical Gases testing: particles, oil aerosol/vapor, dew point & microbial checks.",
     heroImage: "/assets/images/v3/compressed-air-gas.svg",
     heroAlt:
-      "Illustrative visual: Point-of-use pharmaceutical compressed air utility line with monitoring instrumentation",
+      "Illustrative schematic: Point-of-use pharmaceutical compressed air and Nitrogen gas testing manifold",
     supportingImage: "/assets/images/v3/compressed-air-detail.svg",
     supportingAlt:
-      "Illustrative visual: Clean point-of-use compressed air quality sampling manifold arrangement",
+      "Illustrative schematic: Clean point-of-use utility gas quality sampling manifold arrangement",
     isIllustrativePeople: true,
     diagramType: "gas-sampling",
     whatAndWhy: [
-      "Compressed air and process gases frequently contact pharmaceutical products, primary packaging, or sterile equipment directly. Contamination from compressor oil, condensed moisture, line particulates, or viable microbes poses direct product quality risk.",
-      "Techval™ Services supports compressed air and process gas qualification across sampling point selection, quality parameter evaluation, and documented reporting against site acceptance criteria.",
+      "Compressed air and process gases directly contact sterile formulations, primary packaging, lyophilizers, autoclaves, and granulation streams. Moisture condensation, compressor oil aerosol/vapor, particulate shedding, or microbial contamination introduces critical product risk.",
+      "Techval™ Services executes point-of-use gas qualification across Compressed Air, Nitrogen (N₂), Oxygen (O₂), Carbon Dioxide (CO₂), Clean Dry Air (CDA), Process Air, Instrument Air, and Medical Gases aligned with ISO 8573, EU GMP Annex 1, USP, PIC/S, and ISPE guidance.",
     ],
     scopeAndParameters: [
-      "Non-viable Particulate Matter assessment at defined points of use",
-      "Moisture / Pressure Dew Point verification",
-      "Oil Aerosol and Oil Vapor assessment where applicable",
-      "Microbiological (viable) air/gas sampling support as scoped",
-      "Point-of-use sampling grid review and installation/operational utility checks",
+      "Compressed Air Validation (Clean Dry Air CDA, Process Air, Instrument Air)",
+      "Nitrogen (N₂) Gas Validation (point-of-use purity, moisture, particulate & microbial)",
+      "Oxygen (O₂), Carbon Dioxide (CO₂) & Medical Gases Testing",
+      "Particle Contamination (Viable & Non-Viable particulate sizing)",
+      "Oil Aerosol & Oil Vapour evaluation against ISO 8573 purity classes",
+      "Moisture / Pressure Dew Point verification & Microbiological (viable) air/gas sampling",
     ],
     supportedSystemsAndAreas: [
-      "Oil-Free & Instrument Compressed Air Distribution Loops",
-      "Sterile Filtration & Packaging Point-of-Use Drops",
-      "Process Air Lines supplying Tablet Coating, Granulation & Filling Equipment",
-      "Process Gas Utility Points (subject to confirmed gas scope & limits)",
+      "Sterile Production Areas & Clean Utilities Distribution Systems",
+      "Filling Machines, Blow-Fill-Seal (BFS) Systems & Packaging Machines",
+      "Autoclaves & CIP / SIP Systems",
+      "Tablet Compression Machines, Fluid Bed Dryers (FBD) & Granulation Equipment",
+      "Nitrogen Blanketing, Sparging & Vial/Ampoule Purging Lines",
     ],
     workflowSteps: [
-      { step: "01", title: "P&ID & Drop Mapping", detail: "Identify compressor room, dryers, filters, and critical point-of-use drops." },
-      { step: "02", title: "System Depressurization / Prep", detail: "Set up clean, sanitized point-of-use sampling manifolds safely." },
-      { step: "03", title: "Parameter Assessment", detail: "Measure particulate, dew point, oil vapor, and microbial indicators per protocol." },
-      { step: "04", title: "Qualification Reporting", detail: "Compare test records against defined acceptance limits and compile final report." },
+      {
+        step: "01",
+        title: "P&ID & Gas Drop Mapping",
+        detail: "Identify generation skids, dryers, sterile/HEPA filters, and critical point-of-use drops.",
+      },
+      {
+        step: "02",
+        title: "Clean Manifold & Purge Prep",
+        detail: "Connect sanitized sampling manifolds at regulated pressure without introducing line moisture.",
+      },
+      {
+        step: "03",
+        title: "Multi-Parameter Gas Testing",
+        detail: "Evaluate particle counts, oil aerosol/vapor, pressure dew point, and viable/microbial loads.",
+      },
+      {
+        step: "04",
+        title: "ISO 8573 Compliance Report",
+        detail: "Compile raw printouts, microbial results, calibration certificates, and CAPA summary.",
+      },
     ],
     inputsRequired: [
-      "Compressed air / process gas P&ID and list of product-contact vs non-contact drops",
-      "Required purity class / client URS limits (e.g., ISO 8573 target classes)",
-      "Preventive filter change history for point-of-use sterilizing/membrane filters",
+      "Utility gas P&IDs and list of product-contact vs non-contact point-of-use locations",
+      "Target ISO 8573 class, USP monograph, or site specification limits",
+      "Preventive maintenance and sterile membrane filter change records",
     ],
     deliverablesOutputs: [
-      "Compressed Air & Gas Qualification Protocol (IQ/OQ/PQ)",
-      "Point-of-use sampling schematic and observation records",
-      "Instrument calibration traceability and final Qualification Report",
+      "Approved Test Protocol (if applicable) & Sampling Location Layout",
+      "Raw Data Records, ISO 8573 Classification Results & Microbiological Test Summary",
+      "Instrument Calibration Certificates & Final Comprehensive Compliance Report",
+      "Corrective Action Recommendations (if out-of-specification observed)",
     ],
     applicableStandards: [
-      { code: "ISO 8573 Series", note: "Compressed air purity classes for particles, water/dew point, and oil." },
-      { code: "EU GMP Annex 1", note: "Point-of-use gas filtration and contamination control expectations." },
-      { code: "ISPE Good Practice", note: "Process gas system qualification and sampling methodology." },
+      { code: "ISO 8573 Series", note: "Compressed air purity classification for particles, dew point/water, and oil." },
+      { code: "EU GMP Annex 1", note: "Sterile product-contact gas filtration and contamination control expectations." },
+      { code: "USP, PIC/S & ISPE", note: "Pharmacopeial process/medical gas criteria and sampling methodology." },
     ],
     faqs: [
       {
-        question: "Do all process gases share the same acceptance limits?",
+        question: "Which gases are covered under Compressed Air & Gases Testing?",
         answer:
-          "No. Acceptance criteria depend on the specific gas, whether it is product-contact or instrument-only, and client pharmacopeial or ISO 8573 specifications.",
+          "Coverage spans Compressed Air, Nitrogen (N₂), Oxygen (O₂), Carbon Dioxide (CO₂), Clean Dry Air (CDA), Process Air, Instrument Air, and Medical Gases.",
       },
       {
-        question: "Are Nitrogen (N₂) purity and specialized gas tests supported?",
+        question: "What test parameters are evaluated at each gas point of use?",
         answer:
-          "Brochure scope covers compressed air and process gases generally; dedicated Nitrogen (N₂) purity/oxygen-analyzer scope is confirmed per project requirements prior to engagement.",
+          "Each point of use is tested per protocol for Non-Viable Particle Contamination, Oil Aerosol & Oil Vapour, Moisture / Pressure Dew Point, and Viable Microbiological quality against ISO 8573 or site pharmacopeial limits.",
       },
     ],
-    relatedHrefs: ["/services/utility-qualification", "/services/hvac-cleanroom-validation", "/services/calibration"],
+    relatedHrefs: [
+      "/services/pure-steam-quality-testing",
+      "/services/hvac-cleanroom-validation",
+      "/services/commissioning-qualification-validation",
+    ],
+  },
+
+  "hvac-cleanroom-validation": {
+    slug: "hvac-cleanroom-validation",
+    href: "/services/hvac-cleanroom-validation",
+    badgeCode: "07 / HVAC VALIDATION",
+    title: "HVAC Validation & Qualification",
+    tagline: "ISO Class 5–9 Cleanroom Qualification, Filter Integrity & Balancing",
+    metaTitle: "HVAC Validation & Qualification Services — ISO 14644 & EU GMP",
+    metaDescription:
+      "Pharmaceutical HVAC Validation & Qualification (IQ/OQ/PQ): air velocity, ACPH, PAO/DOP HEPA integrity, pressure balancing, particle count, recovery, temp/RH, light & sound.",
+    heroImage: "/assets/images/v3/hvac-cleanroom.svg",
+    heroAlt:
+      "Illustrative schematic: Gowned technician measuring airflow below a cleanroom terminal HEPA diffuser",
+    supportingImage: "/assets/images/v3/hvac-detail.svg",
+    supportingAlt:
+      "Illustrative schematic: Controlled cleanroom HVAC metrology testing inside a GMP suite",
+    isIllustrativePeople: true,
+    diagramType: "pressure-cascade",
+    whatAndWhy: [
+      "HVAC systems establish the cleanroom environmental barriers—air cleanliness class, pressure cascades, air change rates, temperature, and relative humidity—essential for sterile and non-sterile manufacturing.",
+      "Techval™ Services executes full HVAC Installation Qualification (IQ), Operational Qualification (OQ), Performance Qualification (PQ), and periodic Requalification across ISO Class 5–9 suites, laboratories, containment cabinets, and AHUs.",
+    ],
+    scopeAndParameters: [
+      "Installation Qualification (IQ), Operational Qualification (OQ) & Performance Qualification (PQ)",
+      "Air Velocity Measurement, Air Change Rate (ACPH) & Area Pressure Balancing",
+      "HEPA Filter Integrity Test (PAO / DOP aerosol challenge) & Airflow Direction Verification",
+      "Non-Viable Airborne Particle Count monitoring (Static and Dynamic states)",
+      "Cleanroom Recovery / Clean-up Test, Room Pressurization & Airflow Visualization (Smoke Studies)",
+      "Temperature Mapping, Relative Humidity Verification, Light Intensity & Sound/Noise Measurement",
+      "Periodic Requalification Studies following modifications or scheduled intervals",
+    ],
+    supportedSystemsAndAreas: [
+      "Cleanrooms (ISO Class 5–9 / Grades A–D), Sterile & Non-Sterile Manufacturing Areas",
+      "QC Laboratories, Microbiology Laboratories & Controlled Storage Areas",
+      "Sampling Rooms, Dispensing Areas & Weighing Booths",
+      "Laminar Airflow (LAF) Units, Reverse Laminar Airflow (RLAF) Units & Biosafety Cabinets (BSC)",
+      "Dynamic Pass Boxes, Static Pass Boxes, Air Handling Units (AHUs) & Terminal HEPA Filters",
+    ],
+    workflowSteps: [
+      {
+        step: "01",
+        title: "AHU & Schematic IQ",
+        detail: "Verify duct installation, filter grades, gauge calibration, and AHU mechanical completion.",
+      },
+      {
+        step: "02",
+        title: "Airflow, Pressure & PAO Test",
+        detail: "Measure supply velocity/ACPH, balance room pressure differentials, and run HEPA integrity scans.",
+      },
+      {
+        step: "03",
+        title: "Particle Count, Recovery & Temp/RH",
+        detail: "Execute static/dynamic particle counts, clean-up recovery, AFVS smoke, noise, and lux checks.",
+      },
+      {
+        step: "04",
+        title: "HVAC Qualification Dossier",
+        detail: "Compile raw data printouts, test layout drawings, calibration certificates, and final report.",
+      },
+    ],
+    inputsRequired: [
+      "Approved HVAC zoning layout, AHU schematic, filter schedule, and room volumes",
+      "Target ISO Class / GMP Grade limits and differential pressure matrix",
+      "Static vs dynamic test schedule and BMS/EMS alarm setpoints",
+    ],
+    deliverablesOutputs: [
+      "Validation Protocol, Risk Assessment & Test Layout Drawings",
+      "Instrument Calibration Certificates & Raw Data Records",
+      "HEPA Integrity, Air Velocity, ACPH, Differential Pressure & Particle Count Reports",
+      "Smoke Study Cross-Reference, Deviations/Investigations & Final HVAC Validation Report",
+    ],
+    applicableStandards: [
+      { code: "ISO 14644 Series", note: "Airborne particle classification, testing procedures, and cleanroom metrology." },
+      { code: "EU GMP Annex 1 & 15", note: "Sterile grading (A–D), pressure cascades, recovery, and qualification lifecycle." },
+      { code: "WHO, PIC/S, FDA, ISPE & ASHRAE", note: "Global pharmaceutical HVAC design and requalification standards." },
+    ],
+    faqs: [
+      {
+        question: "Which tests are included in Cleanstep-aligned HVAC Validation?",
+        answer:
+          "HVAC qualification includes IQ/OQ/PQ, air velocity, ACPH calculation, PAO/DOP HEPA integrity testing, static and dynamic non-viable particle counts, area pressure balancing, recovery time, temp/RH verification, airflow direction/smoke studies, noise level, and illumination checks.",
+      },
+      {
+        question: "Does HVAC qualification cover containment units like LAF, RLAF, BSC, and Pass Boxes?",
+        answer:
+          "Yes. Standalone laminar airflow benches, reverse laminar airflow sampling/dispensing booths, biosafety cabinets, dynamic/static pass boxes, AHUs, and terminal HEPA modules are covered within HVAC qualification.",
+      },
+    ],
+    relatedHrefs: [
+      "/services/airflow-visualization",
+      "/services/temperature-mapping",
+      "/services/commissioning-qualification-validation",
+    ],
   },
 
   "commissioning-qualification-validation": {
     slug: "commissioning-qualification-validation",
     href: "/services/commissioning-qualification-validation",
-    badgeCode: "CQV & IQ/OQ/PQ",
-    title: "CQV & Equipment Qualification (DQ/IQ/OQ/PQ)",
-    tagline: "Commissioning, Installation, Operational & Performance Qualification",
-    metaTitle: "CQV & Pharmaceutical Equipment Qualification (IQ/OQ/PQ) Services",
+    badgeCode: "08 / CQV • FACILITIES, UTILITIES & EQUIPMENT",
+    title: "Commissioning, Qualification & Validation (CQV)",
+    tagline: "DQ, FAT/SAT, IQ, OQ & PQ Across Facilities, Utilities, Process & Lab Equipment",
+    metaTitle: "CQV Services — Facilities, Clean Utilities, Process & Lab Equipment",
     metaDescription:
-      "Commissioning, Qualification & Validation (CQV) and Equipment Qualification (DQ/IQ/OQ/PQ) for sterile vessels, filling lines, OSD machinery, and QC lab instruments.",
+      "Commissioning, Qualification & Validation (CQV) for cleanrooms, PW/WFI/Pure Steam/gas utilities, pharma process & containment equipment, QC lab instruments & vent filter integrity.",
     heroImage: "/assets/images/v3/cqv-equipment.svg",
     heroAlt:
-      "Illustrative visual: Indian validation engineer reviewing IQ/OQ checklist beside a stainless pharmaceutical process skid",
+      "Illustrative schematic: Validation engineer reviewing IQ/OQ checklist beside stainless pharmaceutical vessels",
     supportingImage: "/assets/images/v3/equipment-supply.svg",
     supportingAlt:
-      "Illustrative visual: Sanitary stainless process vessels prepared for equipment qualification",
+      "Illustrative schematic: Cleanroom containment and sanitary stainless steel pharmaceutical process equipment",
     isIllustrativePeople: true,
     diagramType: "cqv-vmodel",
     whatAndWhy: [
-      "Commissioning, Qualification & Validation (CQV) bridges mechanical installation and GMP operational release—verifying that every manufacturing and laboratory asset is specified, installed, functionally tested, and performing consistently under real production conditions.",
-      "Techval™ Services executes structured Design Qualification (DQ), Factory/Site Acceptance support (FAT/SAT), Installation Qualification (IQ), Operational Qualification (OQ), and Performance Qualification (PQ) aligned with client quality systems.",
+      "Commissioning, Qualification & Validation (CQV) provides a unified science- and risk-based bridge from engineering installation through GMP operational handover—following ASTM E2500, ISPE Baseline Guides, ICH Q9, EU GMP Annex 15, and GAMP 5.",
+      "Our CQV scope integrates four complete asset domains—Facilities, Critical Utilities, Process & Cleanroom Equipment (plus Vent Filter Integrity Testing), and Analytical Laboratory Equipment—from Commissioning Plan and DQ/FAT/SAT through IQ, OQ, PQ, Traceability Matrix, and Final Summary Report.",
     ],
     scopeAndParameters: [
-      "User Requirements Specification (URS) and Design Qualification (DQ) review",
-      "Commissioning & FAT / SAT verification checklists",
-      "Installation Qualification (IQ): P&ID verification, utility hookups, MOC & calibration checks",
-      "Operational Qualification (OQ): interlocks, alarms, speed/temp ranges, HMI security",
-      "Performance Qualification (PQ): sustained operation with placebo or product runs",
+      "Facilities: Cleanrooms, Laboratories, Warehouses & Controlled Storage Areas",
+      "Utilities: Purified Water (PW), Water for Injection (WFI), Pure Steam, Compressed Air & Process Gases, Nitrogen, Vacuum, Chilled Water & Boiler Systems",
+      "Process Equipment: Reactors, Mixing & Storage Vessels, Manufacturing/Sterile Tanks, CIP & SIP Systems, Autoclaves, Dry Heat Sterilizers, Depyrogenation Tunnels, Ovens, Fluid Bed Dryers, Granulators, Tablet Compression, Coating & Filling Machines",
+      "Cleanroom & Containment Coverage: AHUs, LAF, RLAF, Biosafety Cabinets, Dynamic/Static Pass Boxes, Air Showers, Terminal HEPA Modules, Cleanroom Panels & Sanitary SS Piping",
+      "Laboratory Equipment: HPLC, GC, UV-Visible Spectrophotometers, FTIR, TOC Analyzers, Stability Chambers, Refrigerators & Freezers",
+      "Vent Filter Integrity Testing: Bubble point, diffusion flow, pressure decay & forward flow (EU GMP Annex 1, WHO TRS 961, PDA TR 26)",
     ],
     supportedSystemsAndAreas: [
-      "Sterile Manufacturing Equipment (Vessels, CIP/SIP, Filling, Isolators, Autoclaves)",
-      "Oral Solid Dosage (OSD) Lines (Granulators, Dryers, Compression, Coating, Blister)",
-      "Cleanroom Containment Equipment (AHU, LAF, RLAF, BSC, Pass Boxes, Air Showers)",
-      "QC Laboratory Analytical Instruments (HPLC, GC, UV-Vis, FTIR, Stability Chambers)",
+      "Sterile Injectable, Oral Solid Dosage (OSD), Liquid & API Production Lines",
+      "Clean Utility Loops (PW, WFI, Pure Steam, Gases, Vacuum, Chilled Water, Boilers)",
+      "Quality Control (QC) Analytical & Microbiology Laboratories",
+      "Containment & Cleanroom Equipment Assemblies (integrated with DQ/IQ/OQ/PQ)",
     ],
     workflowSteps: [
-      { step: "01", title: "URS & DQ Alignment", detail: "Review equipment specifications against process and GMP compliance needs." },
-      { step: "02", title: "Commissioning & IQ", detail: "Verify physical installation, components, wiring, utilities, and OEM dossiers." },
-      { step: "03", title: "Operational Verification (OQ)", detail: "Challenge functional limits, safety interlocks, alarms, and failure modes." },
-      { step: "04", title: "Performance Release (PQ)", detail: "Demonstrate repeatable performance and release Equipment Qualification Report." },
+      {
+        step: "01",
+        title: "Commissioning & Validation Plan",
+        detail: "Define Risk Assessment, URS review, Design Qualification (DQ), and Traceability Matrix.",
+      },
+      {
+        step: "02",
+        title: "FAT / SAT & Installation (IQ)",
+        detail: "Verify drawings, P&IDs, MOC/weld logs, electrical/utility hookups, and instrument calibration.",
+      },
+      {
+        step: "03",
+        title: "Operational Qualification (OQ)",
+        detail: "Test functional controls, interlocks, alarms, vent filter integrity, and operating ranges.",
+      },
+      {
+        step: "04",
+        title: "Performance (PQ) & Final VSR",
+        detail: "Verify repeatable process/utility performance, close CAPAs, and release Summary Report.",
+      },
     ],
     inputsRequired: [
-      "Approved URS, OEM GA drawings, P&IDs, and electrical schematics",
-      "Material certificates, weld logs (where sanitary), and instrument calibration list",
-      "Site SOP numbering and QMS deviation procedure",
+      "Approved URS, OEM GA drawings, P&IDs, electrical schematics & MOC dossiers",
+      "Instrument calibration register, weld/passivation logs, and utility availability schedule",
+      "Site SOP numbering, quality risk methodology, and deviation/CAPA procedures",
     ],
     deliverablesOutputs: [
-      "Signed DQ, IQ, OQ, and PQ protocols with objective test evidence",
-      "Traceability Matrix linking URS requirements to executed tests",
-      "Deviation logs, closure documentation, and Qualification Summary Report",
+      "Commissioning Plan, Validation Plan, Risk Assessment, Design Review & DQ Report",
+      "FAT/SAT Review & Signed IQ, OQ, PQ Protocols & Execution Reports",
+      "Traceability Matrix, Calibration Certificates & Raw Data Binders",
+      "Deviations & CAPA Records & Final CQV Summary Report",
     ],
     applicableStandards: [
-      { code: "EU GMP Annex 15", note: "Qualification and validation lifecycle from URS/DQ through PQ." },
-      { code: "ASTM E2500 / ISPE", note: "Science- and risk-based specification, verification, and CQV practices." },
-      { code: "WHO-GMP & US FDA", note: "Equipment qualification and process readiness documentation." },
+      { code: "EU GMP Annex 1 & 15", note: "Qualification and validation lifecycle from URS/DQ through PQ handover." },
+      { code: "ASTM E2500 & ISPE Guides", note: "Science- and risk-based specification, verification, and commissioning." },
+      { code: "ICH Q9, GAMP 5 & 21 CFR 11", note: "Quality risk management and computerized equipment PLC/HMI integration." },
+      { code: "WHO TRS 961 & PDA TR 26", note: "Vent filter integrity testing and critical pharmaceutical utility compliance." },
     ],
     faqs: [
       {
-        question: "Can Techval handle both new greenfield equipment and legacy equipment requalification?",
+        question: "Are Cleanroom & Process Equipment units covered under CQV rather than a separate sales page?",
         answer:
-          "Yes. We execute full DQ/IQ/OQ/PQ for newly installed machinery as well as retrospective assessment and periodic requalification for existing plant equipment.",
+          "Yes. Cleanroom units (AHUs, LAF, RLAF, BSC, Pass Boxes, Air Showers, Terminal HEPA Modules, Panels) and Process Equipment (Sterile/Mixing/Filtration Vessels, CIP/SIP, Transfer Skids, SS Piping) are integrated directly into our CQV and Turnkey Pharmaceutical Projects scope.",
       },
       {
-        question: "Do you integrate CSV for equipment with PLC/HMI controllers?",
+        question: "Does CQV include Clean Utilities and Analytical Lab Instruments?",
         answer:
-          "Yes. Equipment Qualification (IQ/OQ/PQ) can be integrated smoothly with our Computer System Validation (CSV) team for PLC/HMI and SCADA compliance.",
+          "Yes. CQV covers Purified Water (PW), WFI, Pure Steam, Gases, Nitrogen, Vacuum, Chilled Water, and Boilers alongside QC instruments including HPLC, GC, UV-Vis, FTIR, TOC analyzers, stability chambers, refrigerators, and freezers.",
       },
     ],
-    relatedHrefs: ["/services/computer-system-validation", "/services/pharmaceutical-equipment", "/services/utility-qualification"],
-  },
-
-  "utility-qualification": {
-    slug: "utility-qualification",
-    href: "/services/utility-qualification",
-    badgeCode: "UTILITY QUALIFICATION",
-    title: "Pharmaceutical Utility Qualification",
-    tagline: "Purified Water, WFI, Clean Steam & Critical Plant Utilities",
-    metaTitle: "Pharmaceutical Utility Qualification — PW, WFI & Clean Steam",
-    metaDescription:
-      "Utility qualification services for Purified Water (PW), Water for Injection (WFI), clean steam distribution, and critical pharmaceutical utilities (IQ/OQ/PQ).",
-    heroImage: "/assets/images/v3/utility-qualification.svg",
-    heroAlt:
-      "Illustrative visual: Pharmaceutical purified water utility generation skid and orbital-welded sanitary piping",
-    supportingImage: "/assets/images/v3/eq-ss-piping.svg",
-    supportingAlt:
-      "Illustrative visual: Stainless steel pharmaceutical water and utility distribution loop",
-    isIllustrativePeople: false,
-    diagramType: "utility-loop",
-    whatAndWhy: [
-      "Critical pharmaceutical utilities—especially Purified Water (PW), Water for Injection (WFI), and clean steam—directly contact active ingredients, formulations, and product-contact surfaces.",
-      "Utility Qualification verifies system design, sanitary installation, loop velocity and sanitization performance, and multi-phase PQ sampling performance over defined operational windows.",
+    relatedHrefs: [
+      "/services/turnkey-pharmaceutical-projects",
+      "/services/computer-system-validation",
+      "/services/hvac-cleanroom-validation",
     ],
-    scopeAndParameters: [
-      "Design & P&ID verification, dead-leg checks, slope/drainability review (IQ)",
-      "Generation skid & distribution loop operational controls, TOC/conductivity alarms, sanitization cycles (OQ)",
-      "Three-phase Water System Performance Qualification (PQ) sampling plan coordination",
-      "Clean steam utility loop operational qualification and sampling documentation",
-    ],
-    supportedSystemsAndAreas: [
-      "Purified Water (PW) Generation & Distribution Loops",
-      "Water for Injection (WFI) Stills & Hot/Ambient Loops",
-      "Clean Steam Generators & Distribution Headers",
-      "Chilled Water, Cooling & Critical Plant Utility Support",
-    ],
-    workflowSteps: [
-      { step: "01", title: "Installation & Weld Review", detail: "Inspect P&ID conformance, orbital weld/passivation records, and instrumentation (IQ)." },
-      { step: "02", title: "Sanitization & Loop OQ", detail: "Verify flow velocity, return pressure, temperature control, and alarm responses." },
-      { step: "03", title: "Phased PQ Sampling", detail: "Support Phase 1, Phase 2, and Phase 3 water sampling matrices and trending." },
-      { step: "04", title: "Handover & Routine Control", detail: "Issue Utility Qualification Report supporting ongoing sampling SOPs." },
-    ],
-    inputsRequired: [
-      "Approved utility P&IDs, isometric loop drawings, and passivation/weld dossiers",
-      "User point-of-use list and pharmacopeial specification targets",
-      "QC laboratory analytical support schedule for chemical/microbial samples",
-    ],
-    deliverablesOutputs: [
-      "Utility IQ, OQ, and PQ protocols and execution binders",
-      "Point-of-use sampling schedules and trend review summaries",
-      "Final Utility Qualification Summary Report",
-    ],
-    applicableStandards: [
-      { code: "WHO-GMP & EU-GMP", note: "Pharmaceutical water and critical utility qualification lifecycle." },
-      { code: "USP / IP / Ph. Eur.", note: "Pharmacopeial conductivity, TOC, endotoxin, and microbial reference limits." },
-    ],
-    faqs: [
-      {
-        question: "Does Utility Qualification include Pure Steam Quality Testing (NCG, Dryness, Superheat)?",
-        answer:
-          "Routine clean steam utility qualification verifies system installation, distribution operation, and condensate/operational checks. Specialized standalone Pure Steam Quality Testing (PSQT) scope is confirmed separately based on project requirements.",
-      },
-      {
-        question: "How are water PQ sampling phases structured?",
-        answer:
-          "Water system PQ protocols typically follow structured intensive initial phases transitioning into extended seasonal monitoring aligned with client QC laboratory schedules.",
-      },
-    ],
-    relatedHrefs: ["/services/compressed-air-gas-validation", "/services/commissioning-qualification-validation", "/services/turnkey-pharmaceutical-projects"],
-  },
-
-  "process-validation": {
-    slug: "process-validation",
-    href: "/services/process-validation",
-    badgeCode: "PROCESS VALIDATION",
-    title: "Process Validation",
-    tagline: "Establishing Consistent Product Quality Across Manufacturing Batches",
-    metaTitle: "Pharmaceutical Process Validation Services — CPP & CQA Control",
-    metaDescription:
-      "Pharmaceutical process validation services covering process risk assessment, protocol authoring, critical process parameter (CPP) evaluation, and batch data documentation.",
-    heroImage: "/assets/images/v3/process-validation.svg",
-    heroAlt:
-      "Illustrative visual: Indian process engineers reviewing manufacturing parameters in a controlled pharma suite",
-    supportingImage: "/assets/images/v3/validation-overview.svg",
-    supportingAlt:
-      "Illustrative visual: Pharmaceutical process skid parameter inspection",
-    isIllustrativePeople: true,
-    diagramType: "cqv-vmodel",
-    whatAndWhy: [
-      "Process Validation provides documented scientific evidence that a manufacturing process—operating within established critical process parameters (CPPs)—consistently delivers products meeting predetermined quality attributes (CQAs).",
-      "Techval™ Services supports cross-functional QA, Production, and QC teams in structuring process risk assessments, validation protocols, sampling matrices, and batch evaluation reports.",
-    ],
-    scopeAndParameters: [
-      "Process Flow & Criticality Risk Assessment (CPP / CQA / CMA mapping)",
-      "Process Validation Protocol authoring aligned with master batch records",
-      "In-process and finished-product sampling plan verification",
-      "Statistical & trend evaluation of consecutive validation batches",
-      "Ongoing process verification documentation framework",
-    ],
-    supportedSystemsAndAreas: [
-      "Oral Solid Dosage (Granulation, Blending, Compression, Coating)",
-      "Liquid Orals, Semi-Solids & Topical Manufacturing",
-      "Sterile Liquid & Parenteral Formulation Stages",
-      "Packaging & Serialization Line Process Verification",
-    ],
-    workflowSteps: [
-      { step: "01", title: "Risk & Parameter Mapping", detail: "Identify critical process parameters and sampling checkpoints from BMR." },
-      { step: "02", title: "Protocol Approval", detail: "Define batch count, test acceptance limits, and sampling responsibilities." },
-      { step: "03", title: "Batch Monitoring & Review", detail: "Document process parameters, deviations, and QC analytical results." },
-      { step: "04", title: "Validation Report", detail: "Compile comparative batch evaluation and release Process Validation Report." },
-    ],
-    inputsRequired: [
-      "Master Formula Record (MFR) / Batch Manufacturing Record (BMR)",
-      "Qualified status of manufacturing equipment, HVAC, and utilities",
-      "Validated analytical test methods from client QC",
-    ],
-    deliverablesOutputs: [
-      "Process Risk Assessment & Validation Protocol",
-      "Batch-wise parameter compilation & deviation evaluation",
-      "Final Process Validation Summary Report",
-    ],
-    applicableStandards: [
-      { code: "US FDA Process Validation", note: "Lifecycle alignment across process design, qualification, and verification." },
-      { code: "EU GMP Annex 15", note: "Traditional, continuous, and hybrid process validation principles." },
-      { code: "ICH Q8 / Q9 / Q10", note: "Quality risk management and pharmaceutical quality system alignment." },
-    ],
-    faqs: [
-      {
-        question: "What prerequisites are needed before starting Process Validation?",
-        answer:
-          "Equipment Qualification (IQ/OQ/PQ), supporting Utility & HVAC Qualification, and analytical method readiness should be completed before executing Process Validation batches.",
-      },
-    ],
-    relatedHrefs: ["/services/cleaning-validation", "/services/commissioning-qualification-validation", "/services/regulatory-compliance"],
-  },
-
-  "cleaning-validation": {
-    slug: "cleaning-validation",
-    href: "/services/cleaning-validation",
-    badgeCode: "CLEANING VALIDATION",
-    title: "Cleaning Validation",
-    tagline: "Reproducible Residue & Contamination Control Across Shared Equipment",
-    metaTitle: "Pharmaceutical Cleaning Validation Services — Swab & Rinse Protocols",
-    metaDescription:
-      "Cleaning validation services for pharmaceutical manufacturing equipment: worst-case product grouping, MACO residue limits, swab/rinse sampling plans, and documentation.",
-    heroImage: "/assets/images/v3/cleaning-validation.svg",
-    heroAlt:
-      "Illustrative visual: Gowned Indian technician performing controlled swab sampling near stainless process equipment",
-    supportingImage: "/assets/images/v3/equipment-supply.svg",
-    supportingAlt:
-      "Illustrative visual: Clean stainless steel process vessels prepared for cleaning verification",
-    isIllustrativePeople: true,
-    diagramType: "cqv-vmodel",
-    whatAndWhy: [
-      "Cleaning Validation demonstrates that equipment cleaning procedures consistently reduce active pharmaceutical ingredient (API) residues, cleaning agents, and bioburden below scientifically justified acceptance limits—preventing product cross-contamination.",
-      "Techval™ Services assists pharmaceutical QA and production teams with bracketing/worst-case matrix rationale, residue limit calculations, swab & rinse sampling plans, and protocol/report documentation.",
-    ],
-    scopeAndParameters: [
-      "Equipment train grouping & worst-case marker product selection",
-      "Maximum Allowable Carryover (MACO) & health-based exposure limit (PDE/ADE) rationale support",
-      "Swab & final-rinse sampling location selection (hard-to-clean surface mapping)",
-      "Dirty Hold Time (DHT) & Clean Hold Time (CHT) study structuring",
-      "Cleaning Validation Protocol and final multi-run evaluation reporting",
-    ],
-    supportedSystemsAndAreas: [
-      "Multi-product Granulation, Compression & Coating Equipment",
-      "Sterile Formulation Vessels, Transfer Lines & CIP Skids",
-      "Liquid Oral Mixing & Holding Tanks",
-      "Product-Contact Tooling, Hoppers & Filling Nozzles",
-    ],
-    workflowSteps: [
-      { step: "01", title: "Matrix & MACO Setup", detail: "Group equipment trains, identify worst-case markers, and calculate limits." },
-      { step: "02", title: "Sampling Map & Protocol", detail: "Define swab locations, rinse points, and visual inspection criteria." },
-      { step: "03", title: "Consecutive Cleaning Runs", detail: "Support sampling execution across defined consecutive campaign runs." },
-      { step: "04", title: "Analytical Review & Report", detail: "Evaluate client QC lab recovery & residue results into final report." },
-    ],
-    inputsRequired: [
-      "Product list, batch sizes, toxicological/PDE data, and cleaning SOPs",
-      "Equipment surface area calculations and product-contact drawings",
-      "Client/partner QC analytical method validation (swab recovery factors)",
-    ],
-    deliverablesOutputs: [
-      "Cleaning Validation Master Plan / Matrix & MACO Calculation Sheet",
-      "Approved Cleaning Validation Protocol with visual swab maps",
-      "Final Cleaning Validation Summary Report",
-    ],
-    applicableStandards: [
-      { code: "EU GMP Annex 15", note: "Cleaning validation lifecycle, PDE limits, and hold-time verification." },
-      { code: "WHO-GMP & PIC/S", note: "Contamination control and shared-facility carryover expectations." },
-    ],
-    faqs: [
-      {
-        question: "Does Techval perform the analytical laboratory testing of swabs in-house?",
-        answer:
-          "Cleaning Validation execution covers risk assessment, MACO/matrix authoring, sampling protocols, and result documentation; chemical and microbiological swab analyses are performed by the client's QC laboratory or an approved analytical partner.",
-      },
-    ],
-    relatedHrefs: ["/services/process-validation", "/services/regulatory-compliance", "/services/commissioning-qualification-validation"],
-  },
-
-  "sterilization-validation": {
-    slug: "sterilization-validation",
-    href: "/services/sterilization-validation",
-    badgeCode: "STERILIZATION",
-    title: "Sterilization Validation",
-    tagline: "Physical, Thermal & Biological Indicator Qualification for Sterile Cycles",
-    metaTitle: "Sterilization Validation Services — Autoclaves & SIP Processes",
-    metaDescription:
-      "Pharmaceutical sterilization validation services for steam autoclaves and SIP systems: cycle parameter verification, biological/physical indicators, and qualification documentation.",
-    heroImage: "/assets/images/v3/sterilization-validation.svg",
-    heroAlt:
-      "Illustrative visual: Closed stainless steel pharmaceutical steam autoclave with Indian engineer reviewing cycle status",
-    supportingImage: "/assets/images/v3/thermal-validation.svg",
-    supportingAlt:
-      "Illustrative visual: Thermal thermocouple placement for sterilization validation",
-    isIllustrativePeople: true,
-    diagramType: "thermal-cycle",
-    whatAndWhy: [
-      "Sterilization Validation establishes documented assurance that moist-heat autoclaves, dry-heat sterilizers, and Steam-in-Place (SIP) circuits reliably achieve required sterility assurance levels across worst-case load configurations.",
-      "Techval™ Services structures sterilization validation protocols integrating physical thermal mapping with Biological Indicator (BI) placement and post-cycle verification.",
-    ],
-    scopeAndParameters: [
-      "Vacuum Leak Rate & Bowie-Dick / Air Removal verification support",
-      "Empty & Loaded Chamber Heat Distribution and Heat Penetration studies",
-      "Biological Indicator (BI) & Chemical Indicator placement alongside thermal probes",
-      "F₀ lethality calculation and slowest-to-heat point verification",
-      "SIP circuit sterilization cycle qualification for vessels and filter housings",
-    ],
-    supportedSystemsAndAreas: [
-      "Steam Sterilizers / Double-Door Cleanroom Autoclaves",
-      "Steam-in-Place (SIP) Process Tanks & Transfer Piping",
-      "Dry Heat Sterilizers & Depyrogenation Equipment",
-      "Hospital CSSD & Microbiology Media/Waste Autoclaves",
-    ],
-    workflowSteps: [
-      { step: "01", title: "Load Pattern Definition", detail: "Define garment, glassware, porous, liquid, or hard-goods load matrices." },
-      { step: "02", title: "Probe & BI Placement", detail: "Position calibrated thermocouples and Biological Indicators at cold spots." },
-      { step: "03", title: "Triplicate Cycle Execution", detail: "Execute consecutive qualification runs capturing pressure, time, temp, and F₀." },
-      { step: "04", title: "BI Recovery & Reporting", detail: "Incorporate incubated BI results and release Sterilization Validation Report." },
-    ],
-    inputsRequired: [
-      "Sterilizer OEM specs, cycle recipes, and chamber P&ID",
-      "Approved load diagrams and BI certificate of analysis (D-value / population)",
-      "Microbiology lab BI incubation & control testing schedule",
-    ],
-    deliverablesOutputs: [
-      "Sterilization Qualification Protocol (IQ/OQ/PQ)",
-      "Thermal penetration charts, F₀ summaries, and BI placement maps",
-      "Final Sterilization Validation Report",
-    ],
-    applicableStandards: [
-      { code: "EU GMP Annex 1", note: "Moist heat, dry heat, and SIP sterilization qualification requirements." },
-      { code: "ISO 17665 / EN 285", note: "Moist heat sterilization cycle validation and performance criteria." },
-    ],
-    faqs: [
-      {
-        question: "How does Sterilization Validation relate to Thermal Validation?",
-        answer:
-          "Thermal Validation covers temperature uniformity across all thermal equipment (ovens, stability chambers, freezers, autoclaves), while Sterilization Validation specifically combines thermal penetration, F₀ lethality, and Biological Indicator challenge testing for sterilizing cycles.",
-      },
-    ],
-    relatedHrefs: ["/services/thermal-validation", "/services/utility-qualification", "/services/commissioning-qualification-validation"],
-  },
-
-  "calibration": {
-    slug: "calibration",
-    href: "/services/calibration",
-    badgeCode: "CALIBRATION",
-    title: "Calibration Services",
-    tagline: "Traceable Instrument Calibration Supporting GMP Measurement Integrity",
-    metaTitle: "Pharmaceutical Calibration Services — Process & Cleanroom Instruments",
-    metaDescription:
-      "Calibration support for pharmaceutical temperature, humidity, pressure, differential pressure, and process instrumentation aligned with site quality systems.",
-    heroImage: "/assets/images/v3/calibration.svg",
-    heroAlt:
-      "Illustrative visual: Indian instrumentation technician performing precision sensor calibration at a cleanroom bench",
-    supportingImage: "/assets/images/v3/engineering-it.svg",
-    supportingAlt:
-      "Illustrative visual: Process instrumentation and control cabinet calibration support",
-    isIllustrativePeople: true,
-    diagramType: "cqv-vmodel",
-    whatAndWhy: [
-      "Accurate, calibrated instrumentation is a prerequisite for every GMP manufacturing batch, cleanroom pressure cascade, and validation study. Uncalibrated gauges or transmitters compromise product decisions and audit integrity.",
-      "Techval™ Services provides organized instrument calibration and maintenance support integrated with plant qualification and periodic review schedules.",
-    ],
-    scopeAndParameters: [
-      "Temperature sensors, RTDs, thermocouples, and digital temperature indicators",
-      "Relative Humidity (RH) transmitters and cleanroom ambient indicators",
-      "Magnehelic / Digital Differential Pressure gauges across cleanroom airlocks",
-      "Process Pressure gauges, vacuum gauges, and sanitary pressure transmitters",
-      "As-Found / As-Left tolerance documentation and calibration sticker/schedule tracking",
-    ],
-    supportedSystemsAndAreas: [
-      "Cleanroom Wall-Mounted Differential Pressure & Temp/RH Indicators",
-      "HVAC / AHU Duct Sensors and BMS / EMS Monitoring Probes",
-      "Process Vessel Pressure, Temperature & Level Instrumentation",
-      "Utility Skid Gauges (PW, WFI, Compressed Air & Clean Steam Loops)",
-    ],
-    workflowSteps: [
-      { step: "01", title: "Master Instrument Register", detail: "Review plant instrument tag list, operating ranges, and acceptance tolerances." },
-      { step: "02", title: "Traceable Reference Setup", detail: "Prepare calibrated master reference standards matched to required accuracy." },
-      { step: "03", title: "Multi-Point Calibration", detail: "Execute rising/falling multi-point checks recording As-Found & As-Left data." },
-      { step: "04", title: "Certificates & OOT Handling", detail: "Issue calibration records and flag any Out-of-Tolerance (OOT) impact for QA." },
-    ],
-    inputsRequired: [
-      "Plant instrument master list with tag IDs, locations, and accuracy criteria",
-      "Site calibration SOP and Out-of-Tolerance escalation rules",
-      "Planned shutdown or line availability window for loop/field sensors",
-    ],
-    deliverablesOutputs: [
-      "Instrument Calibration Report sheets with As-Found / As-Left readings",
-      "Reference standard traceability documentation",
-      "Updated calibration schedule & Out-of-Tolerance observation summary",
-    ],
-    applicableStandards: [
-      { code: "WHO-GMP & EU-GMP", note: "Periodic calibration requirements for critical GxP measuring instruments." },
-      { code: "ISO 9001 Discipline", note: "Documented measurement traceability and calibration interval control." },
-    ],
-    faqs: [
-      {
-        question: "Is Techval claiming NABL laboratory accreditation on this page?",
-        answer:
-          "No. We represent calibration and maintenance support honestly as part of our engineering and GMP support services, using traceable reference standards without claiming NABL lab accreditation unless independently certified and verified.",
-      },
-    ],
-    relatedHrefs: ["/services/engineering-it", "/services/hvac-cleanroom-validation", "/services/temperature-mapping"],
   },
 };

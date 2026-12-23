@@ -36,22 +36,22 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(COMPANY_INFO.website),
   title: {
-    default: "Techval™ Services | Pharmaceutical Validation, Engineering & GMP Compliance",
+    default: "Techval™ Services | Pharmaceutical Validation, CQV, GMP Support & Turnkey",
     template: "%s | Techval™ Services",
   },
   description:
-    "Techval™ Services supports Indian and global pharmaceutical facilities with Computer System Validation (CSV), HVAC & cleanroom validation, AFVS smoke studies, thermal mapping, compressed air/gas validation, CQV, equipment supply, and regulatory consulting.",
+    "Techval™ Services delivers Airflow Visualization (AFVS), Computer System Validation (CSV/CSA/PLC), Pure Steam Quality Testing (PSQT), Thermal Validation, Temperature Mapping, Compressed Air & Gases Testing, HVAC Qualification, CQV, GMP Support Services, and Turnkey Pharmaceutical Projects.",
   keywords: [
-    "Pharmaceutical Validation Services India",
-    "Computer System Validation Services India",
-    "HVAC and Cleanroom Validation",
-    "Airflow Visualization Smoke Study",
-    "Temperature Mapping Services",
-    "Compressed Air and Gas Validation",
-    "CQV Equipment Qualification IQ OQ PQ",
-    "Turnkey Pharmaceutical Projects",
-    "GMP Compliance Consulting",
-    "Techval Services Rudrapur",
+    "Airflow Visualization Studies AFVS India",
+    "Computer System Validation CSV CSA PLC India",
+    "Pure Steam Quality Testing PSQT EN 285",
+    "Thermal Validation Autoclaves Chambers",
+    "Temperature Mapping Warehouses Cold Rooms",
+    "Compressed Air and Nitrogen Gas Validation",
+    "HVAC Validation and Qualification ISO 14644",
+    "Commissioning Qualification and Validation CQV",
+    "GMP Support Services Audits Training",
+    "Turnkey Pharmaceutical Projects India",
   ],
   alternates: {
     canonical: "/",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     siteName: COMPANY_INFO.brandName,
     title: "Techval™ Services — Complete Solutions for Pharmaceutical Excellence",
     description:
-      "Pharmaceutical Validation, Qualification, Engineering, Equipment Supply, and GMP Compliance solutions.",
+      "Pharmaceutical Validation, CSV/CSA/PLC, PSQT, Thermal & Mapping, Compressed Air & Gases, HVAC Qualification, CQV, GMP Support, and Turnkey Projects.",
     images: [
       {
         url: "/assets/images/v3/og-techval-v3.jpg",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Techval™ Services — Complete Solutions for Pharmaceutical Excellence",
     description:
-      "Validation, Qualification, Engineering & GMP Compliance for Pharmaceutical, Biotech, Medical Device & Healthcare facilities.",
+      "AFVS, CSV/CSA/PLC, PSQT, Thermal Validation, Temperature Mapping, Compressed Air & Gases, HVAC, CQV, GMP Support & Turnkey Projects.",
     images: ["/assets/images/v3/og-techval-v3.jpg"],
   },
   icons: {

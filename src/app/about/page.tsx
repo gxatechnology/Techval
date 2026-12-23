@@ -12,9 +12,9 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ConsultationBand } from "@/components/ConsultationBand";
 
 export const metadata: Metadata = {
-  title: "About Us — Pharmaceutical Engineering, Validation & Compliance",
+  title: "About Us — Pharmaceutical Validation, CQV & GMP Compliance",
   description:
-    "Established in 2023, Techval™ Services brings 10–15 years of combined team experience in pharmaceutical engineering, CSV, equipment qualification, HVAC validation, and GMP compliance.",
+    "Established in 2023, Techval™ Services brings 10–15 years of combined team experience in pharmaceutical validation, CSV/CSA/PLC, HVAC qualification, PSQT, thermal mapping, CQV, GMP support, and turnkey projects.",
   alternates: { canonical: "/about" },
 };
 

@@ -1,18 +1,12 @@
 export const APPROVAL_FLAGS = {
   /**
-   * Client-confirmed brochure claims vs pending third-party / scope authorizations.
-   * Set to true ONLY upon written client confirmation & supporting evidence.
+   * Governance gates for third-party authorizations and public credential seals.
+   * Set to true ONLY upon written client confirmation & supporting documentation.
    */
   partnerLogosApproved: false,
   certificatesVerified: false,
   caseStudiesApproved: false,
   activeVacanciesPublished: false,
-  // V3 Reference & Scope Approval Gates
-  pureSteamQualityTestingApproved: false,
-  nitrogenSpecificValidationApproved: false,
-  csaApproved: false,
-  testingLabScopeApproved: false,
-  cmMaintenanceScopeConfirmed: false,
   teamGalleryPhotosApproved: false,
 } as const;
 
@@ -23,11 +17,11 @@ export const COMPANY_INFO = {
   established: "2023",
   tagline: "Where Technology Meets Trust.",
   positioning: "Complete Solutions for Pharmaceutical Excellence",
-  subHeadline: "Validation. Qualification. Engineering. Compliance.",
+  subHeadline: "Validation. Qualification. Engineering. GMP Compliance.",
   summary:
-    "Techval™ Services was established in 2023 to provide pharmaceutical engineering, validation and compliance support to organizations operating in regulated industries. Our team brings 10–15 years of industry experience, combining practical technical knowledge with structured documentation and customer-focused project execution.",
+    "Techval™ Services was established in 2023 to provide pharmaceutical validation, qualification, engineering, and GMP compliance services to organizations operating in regulated life-sciences industries. Our team brings 10–15 years of industry experience, combining practical plant knowledge with structured documentation.",
   extendedSummary:
-    "We support clients across computerized systems, equipment qualification, cleanroom and HVAC systems, thermal validation, calibration, automation and related engineering requirements. Our approach is based on clear scope definition, documented evidence, risk-based execution and alignment with applicable regulations and each client's quality system.",
+    "We support clients across Airflow Visualization Studies (AFVS), Computer System Validation (CSV/CSA/PLC), Pure Steam Quality Testing (PSQT), Thermal Validation, Temperature Mapping, Compressed Air & Gases Testing, HVAC Qualification, CQV, GMP Support Services, and Turnkey Pharmaceutical Projects—aligned with applicable global regulatory expectations and client quality systems.",
   website: "https://www.techval.in",
   websiteDisplay: "www.techval.in",
   phone: "+91 9759301333",
@@ -63,28 +57,28 @@ export const CREDENTIALS: CredentialItem[] = [
     value: "2023",
     brochureClaim: "Established 2023",
     verificationStatus: "verified-fact",
-    note: "Year of establishment stated in the official Techval™ Services corporate brochure.",
+    note: "Year of establishment stated in the official Techval™ Services corporate profile.",
   },
   {
     label: "Team Experience",
     value: "10–15 Years",
     brochureClaim: "10+ Years (10–15 years across engineering & validation team)",
     verificationStatus: "verified-fact",
-    note: "Combined domain experience across pharmaceutical engineering, validation, and compliance.",
+    note: "Combined domain experience across pharmaceutical validation, qualification, engineering, and GMP compliance.",
   },
   {
     label: "Quality Management",
     value: "ISO 9001:2015",
-    brochureClaim: "ISO 9001:2015 (Brochure-Listed)",
+    brochureClaim: "ISO 9001:2015 (Corporate Profile Reference)",
     verificationStatus: "pending-documentation",
-    note: "Listed in the corporate brochure; certificate copy and registration number pending client verification prior to displaying formal certification seal artwork.",
+    note: "Referenced in corporate background materials; formal certificate copy and registration number remain pending verification prior to displaying certification seal artwork.",
   },
   {
     label: "Business Registration",
     value: "Udyam Registered",
-    brochureClaim: "Udyam Registered (Brochure-Listed)",
+    brochureClaim: "Udyam Registered (Corporate Profile Reference)",
     verificationStatus: "pending-documentation",
-    note: "Listed in the corporate brochure; Udyam registration certificate and number pending client verification.",
+    note: "Referenced in corporate background materials; Udyam registration certificate and number remain pending verification.",
   },
 ];
 
@@ -108,13 +102,13 @@ export const INDUSTRIES: IndustrySector[] = [
     image: "/assets/images/v3/pharma-industry.svg",
     alt: "Illustrative visual: Indian pharmaceutical sterile manufacturing line with stainless process vessels and cleanroom partitions",
     summary:
-      "End-to-end facility engineering, cleanroom HVAC validation, utility & process qualification, thermal mapping, and GAMP 5 computer system validation across sterile, non-sterile, and API manufacturing environments.",
+      "End-to-end validation, HVAC qualification, airflow visualization, pure steam testing, thermal mapping, CSV/CSA/PLC, GMP support, and turnkey project execution across sterile formulations, OSD, and API facilities.",
     subSegments: ["Sterile Formulations", "Oral Solid Dosage (OSD)", "API Manufacturing", "Quality Control Labs"],
-    regulatoryFocus: ["FDA 21 CFR Part 11", "EU-GMP", "WHO-GMP", "MHRA"],
+    regulatoryFocus: ["FDA 21 CFR Part 11", "EU-GMP Annex 1 & 15", "WHO-GMP", "MHRA"],
     keyServices: [
-      { label: "Validation & Qualification", href: "/services/validation-qualification" },
-      { label: "Computer System Validation (CSV)", href: "/services/computer-system-validation" },
-      { label: "HVAC & Cleanroom Validation", href: "/services/hvac-cleanroom-validation" },
+      { label: "Airflow Visualization Studies (AFVS)", href: "/services/airflow-visualization" },
+      { label: "Computer System Validation (CSV/CSA/PLC)", href: "/services/computer-system-validation" },
+      { label: "HVAC Validation & Qualification", href: "/services/hvac-cleanroom-validation" },
       { label: "Turnkey Pharmaceutical Projects", href: "/services/turnkey-pharmaceutical-projects" },
     ],
   },
@@ -125,14 +119,14 @@ export const INDUSTRIES: IndustrySector[] = [
     image: "/assets/images/v3/biotech-industry.svg",
     alt: "Illustrative visual: Modern Indian biotechnology bioprocess laboratory with stainless bioreactor skids and monitoring panels",
     summary:
-      "Containment biosafety equipment supply, sterile utility qualification, airflow visualization studies, and automated SCADA/EMS computer system validation supporting bioprocess operations.",
-    subSegments: ["Upstream & Downstream Bioprocess", "Biosafety Labs", "Clean Utilities (PW/WFI)", "Cold Chain Storage"],
-    regulatoryFocus: ["GAMP 5", "EU Annex 11", "ALCOA+ Data Integrity", "WHO-GMP"],
+      "Cleanroom qualification, pure steam quality testing (PSQT), thermal validation of bioreactors and autoclaves, CQV, cold storage temperature mapping, and GAMP 5 CSV/CSA support for biopharma operations.",
+    subSegments: ["Biopharmaceuticals", "Upstream & Downstream Suites", "Biosafety Containment Labs", "Cold Chain Storage"],
+    regulatoryFocus: ["GAMP 5", "EU Annex 11", "EN 285 / HTM 01-01", "ALCOA+ Data Integrity"],
     keyServices: [
-      { label: "Airflow Visualization (Smoke Studies)", href: "/services/airflow-visualization" },
-      { label: "Utility Qualification", href: "/services/utility-qualification" },
-      { label: "Pharmaceutical Equipment Supply", href: "/services/pharmaceutical-equipment" },
-      { label: "Temperature Mapping", href: "/services/temperature-mapping" },
+      { label: "Pure Steam Quality Testing (PSQT)", href: "/services/pure-steam-quality-testing" },
+      { label: "Thermal Validation", href: "/services/thermal-validation" },
+      { label: "Commissioning, Qualification & Validation (CQV)", href: "/services/commissioning-qualification-validation" },
+      { label: "GMP Support Services", href: "/services/gmp-support-services" },
     ],
   },
   {
@@ -142,14 +136,14 @@ export const INDUSTRIES: IndustrySector[] = [
     image: "/assets/images/v3/medical-device-industry.svg",
     alt: "Illustrative visual: Controlled ISO-classified medical device assembly and inspection cleanroom in India",
     summary:
-      "ISO-classified cleanroom HVAC qualification, compressed air & gas validation, sterilization validation, calibration support, and quality system documentation tailored for medical device manufacturing.",
-    subSegments: ["ISO Classified Assembly", "Sterile Packaging & Autoclaves", "QC Inspection Rooms", "Controlled Warehousing"],
-    regulatoryFocus: ["ISO 14644", "ISO Standards", "QMS Documentation", "Data Integrity"],
+      "ISO-classified cleanroom HVAC qualification, compressed air & medical gas testing, equipment CQV, thermal sterilization validation, and structured QMS/GMP support for medical device manufacturing.",
+    subSegments: ["ISO Class 5–8 Assembly", "Sterilization & Autoclave Cycles", "QC Inspection Suites", "Controlled Warehousing"],
+    regulatoryFocus: ["ISO 14644 Series", "ISO 8573 Series", "QMS Compliance", "FDA cGMP"],
     keyServices: [
-      { label: "HVAC & Cleanroom Validation", href: "/services/hvac-cleanroom-validation" },
-      { label: "Sterilization Validation", href: "/services/sterilization-validation" },
-      { label: "Calibration Services", href: "/services/calibration" },
-      { label: "Regulatory & Compliance Consulting", href: "/services/regulatory-compliance" },
+      { label: "HVAC Validation & Qualification", href: "/services/hvac-cleanroom-validation" },
+      { label: "Compressed Air & Gases Testing", href: "/services/compressed-air-gas-validation" },
+      { label: "Commissioning, Qualification & Validation (CQV)", href: "/services/commissioning-qualification-validation" },
+      { label: "GMP Support Services", href: "/services/gmp-support-services" },
     ],
   },
   {
@@ -159,14 +153,14 @@ export const INDUSTRIES: IndustrySector[] = [
     image: "/assets/images/v3/healthcare-industry.svg",
     alt: "Illustrative visual: Hospital sterile compounding pharmacy cleanroom corridor with pass-through boxes and HEPA ceiling",
     summary:
-      "Controlled sterile compounding areas, laminar airflow & biosafety cabinets, HVAC balancing, cold-storage temperature mapping, and compliant workspace interiors for healthcare institutions.",
-    subSegments: ["Sterile Compounding", "Hospital CSSD & Autoclaves", "Cold Storage & Vaccine Refrigerators", "Cleanroom Interiors"],
-    regulatoryFocus: ["HVAC Classification", "Temperature Mapping", "Sterilization Validation", "QMS Support"],
+      "Controlled sterile compounding areas, cleanroom HVAC validation, pure steam quality testing for hospital sterilizers, medical gas & compressed air testing, and vaccine/blood-bank temperature mapping.",
+    subSegments: ["Sterile Compounding Suites", "Hospital CSSD & Autoclaves", "Vaccine & Blood Bank Cold Storage", "Research Laboratories"],
+    regulatoryFocus: ["WHO TRS 961 Annex 9", "EN 285 / HTM 01-01", "ISO 14644", "EU GMP Annex 1"],
     keyServices: [
-      { label: "Temperature Mapping", href: "/services/temperature-mapping" },
-      { label: "Cleanroom Equipment Supply", href: "/services/pharmaceutical-equipment" },
-      { label: "Sterilization Validation", href: "/services/sterilization-validation" },
-      { label: "Interior & Workspace Solutions", href: "/services/interior-workspace" },
+      { label: "Temperature Mapping (Thermal Mapping)", href: "/services/temperature-mapping" },
+      { label: "HVAC Validation & Qualification", href: "/services/hvac-cleanroom-validation" },
+      { label: "Pure Steam Quality Testing (PSQT)", href: "/services/pure-steam-quality-testing" },
+      { label: "Compressed Air & Gases Testing", href: "/services/compressed-air-gas-validation" },
     ],
   },
 ];
@@ -175,7 +169,7 @@ export const CORE_STRENGTHS = [
   {
     title: "Regulatory Expertise",
     description:
-      "Solutions aligned with FDA, WHO-GMP, EU-GMP, MHRA, GAMP 5, and applicable ALCOA+ data-integrity principles.",
+      "Solutions aligned with FDA, WHO-GMP, EU-GMP, MHRA, PIC/S, GAMP 5, ISO 14644, and ALCOA+ data-integrity principles.",
   },
   {
     title: "Quality-Driven Approach",
@@ -185,12 +179,12 @@ export const CORE_STRENGTHS = [
   {
     title: "Turnkey Execution",
     description:
-      "Single-point technical partner from initial facility concept and GMP engineering through qualification handover.",
+      "Coordinated technical partner from initial facility concept and cleanroom/utility engineering through CQV handover.",
   },
   {
     title: "Inspection-Ready Documentation",
     description:
-      "Comprehensive, traceable validation protocols, raw observation records, and summary reports aligned with global standards.",
+      "Traceable validation protocols, raw observation records, and summary reports structured for regulatory scrutiny.",
   },
   {
     title: "Industry Experience",
@@ -205,13 +199,14 @@ export const CORE_STRENGTHS = [
 ] as const;
 
 export const REGULATORY_FRAMEWORKS = [
-  { code: "FDA 21 CFR Part 11", scope: "Electronic records, electronic signatures, audit trails, and role-based access controls" },
-  { code: "EU Annex 11 & 15", scope: "Computerized system lifecycle governance, qualification, and risk-based validation" },
-  { code: "GAMP 5", scope: "Risk-based lifecycle approach to compliant GxP computerized systems" },
-  { code: "WHO-GMP & TRS", scope: "Good Manufacturing Practices for pharmaceutical facilities, utilities, and thermal mapping" },
-  { code: "EU-GMP Annex 1", scope: "Sterile manufacturing cleanroom qualification, airflow visualization, and contamination control" },
-  { code: "US FDA & MHRA", scope: "Inspection readiness, ALCOA+ data integrity, and documented qualification evidence" },
-  { code: "ISO 14644 / ISO 8573", scope: "Cleanroom classification, compressed air & gas purity parameters, and calibration discipline" },
+  { code: "FDA 21 CFR Part 11 & CSA", scope: "Electronic records, electronic signatures, audit trails, and risk-based FDA Computer Software Assurance" },
+  { code: "EU GMP Annex 1, 11 & 15", scope: "Sterile cleanroom qualification, AFVS smoke studies, computerized systems, and CQV lifecycle" },
+  { code: "GAMP® 5", scope: "Risk-based lifecycle approach for compliant GxP computerized, PLC, SCADA, and SaaS systems" },
+  { code: "WHO-GMP & TRS 961", scope: "Good Manufacturing Practices for pharma facilities, utilities, storage mapping, and filter integrity" },
+  { code: "EN 285 & HTM 01-01", scope: "Pure steam quality testing parameters (NCG, dryness fraction, superheat) and sterilization" },
+  { code: "ISO 14644 & ISO 8573", scope: "Cleanroom airborne classification and compressed air / process gas purity verification" },
+  { code: "ASTM E2500 / ICH Q9", scope: "Science- and risk-based specification, CQV verification, and quality risk management" },
+  { code: "ALCOA+ Data Integrity", scope: "Attributable, legible, contemporaneous, original, accurate, complete, and auditable GxP data" },
 ] as const;
 
 export const BROCHURE_PARTNERS = [

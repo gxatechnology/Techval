@@ -9,7 +9,7 @@ import { ConsultationBand } from "@/components/ConsultationBand";
 export const metadata: Metadata = {
   title: "Industries We Serve — Pharma, Biotech, Medical Devices & Healthcare",
   description:
-    "Techval™ Services delivers specialized validation, qualification, equipment supply, and regulatory compliance across Pharmaceutical, Biotechnology, Medical Devices, and Hospitals & Healthcare facilities.",
+    "Techval™ Services delivers specialized validation, CSV/CSA/PLC, PSQT, HVAC qualification, thermal mapping, gas testing, CQV, GMP support, and turnkey projects across Pharmaceutical, Biotechnology, Medical Devices, and Hospitals & Healthcare.",
   alternates: { canonical: "/industries" },
 };
 
@@ -26,7 +26,7 @@ export default function IndustriesPage() {
             Industries We Serve
           </h1>
           <p className="mt-4 text-base sm:text-lg text-white/85 max-w-3xl leading-relaxed">
-            Tailored validation, qualification, equipment supply, and quality system support across four core regulated life-sciences and healthcare sectors.
+            Tailored validation, qualification, CQV, GMP support, and turnkey compliance execution across four core regulated life-sciences and healthcare sectors.
           </p>
         </div>
       </section>

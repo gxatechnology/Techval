@@ -13,20 +13,20 @@ export const metadata: Metadata = {
 
 const PRACTICE_AREAS = [
   {
-    area: "Computer System Validation (CSV)",
-    focus: "GAMP 5, PLC/SCADA/EMS/BMS validation, 21 CFR Part 11, and Data Integrity reviews.",
+    area: "Computer System Validation (CSV/CSA/PLC)",
+    focus: "GAMP 5, FDA CSA, PLC/SCADA/EMS/BMS/LIMS/ERP validation, 21 CFR Part 11, and ALCOA+ reviews.",
   },
   {
-    area: "Equipment & Utility Qualification",
-    focus: "IQ/OQ/PQ execution, HVAC cleanroom testing, thermal mapping, and smoke studies.",
+    area: "Cleanroom, Thermal & Utility Validation",
+    focus: "AFVS smoke studies, HVAC IQ/OQ/PQ, PSQT, thermal validation, temperature mapping, and compressed air & gas testing.",
   },
   {
-    area: "Turnkey Projects & Instrumentation",
-    focus: "GMP facility layout, cleanroom installation, sanitary SS piping, and automation engineering.",
+    area: "CQV & Turnkey Pharmaceutical Projects",
+    focus: "Facilities, PW/WFI/steam utilities, process & containment equipment DQ/IQ/OQ/PQ, and cleanroom turnkey builds.",
   },
   {
-    area: "Regulatory & QA Consulting",
-    focus: "SOP/VMP authoring, QMS documentation, gap assessments, and audit readiness support.",
+    area: "GMP Support, Audits & Training",
+    focus: "SOP/QMS documentation, LIMS/eBMR data compliance, gap assessments, mock audits, and GMP/ALCOA+ workshops.",
   },
 ];
 

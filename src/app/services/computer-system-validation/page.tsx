@@ -1,110 +1,188 @@
 import type { Metadata } from "next";
-import { CheckCircle2, Cpu, ShieldCheck, ShieldAlert } from "lucide-react";
+import { CheckCircle2, Cpu, ShieldCheck, Layers } from "lucide-react";
 import {
+  APPROVED_SERVICES,
   CSV_SYSTEMS_SUPPORTED,
   CSV_TECHNICAL_SCOPE,
-  type ServiceCategory,
 } from "@/data/services";
-import { APPROVAL_FLAGS, REGULATORY_FRAMEWORKS } from "@/data/company";
+import { REGULATORY_FRAMEWORKS } from "@/data/company";
 import { ServicePageShell } from "@/components/ServicePageShell";
 
-const csvService: ServiceCategory = {
-  id: "computer-system-validation",
-  number: "01A",
-  slug: "computer-system-validation",
-  href: "/services/computer-system-validation",
-  family: "validation",
-  familyLabel: "Validation & Qualification",
-  title: "Computer System Validation (CSV)",
-  shortTitle: "Computer System Validation",
-  tagline: "GAMP 5 Risk-Based Validation for GMP Computerized Systems",
-  summary:
-    "Comprehensive Computer System Validation supporting compliance with FDA 21 CFR Part 11, EU Annex 11, WHO-GMP, EU-GMP, US FDA requirements, and ALCOA+ data integrity principles.",
-  heroImage: "/assets/images/v3/csv.svg",
-  heroAlt: "Conceptual schematic of GAMP 5 Computer System Validation lifecycle for PLC, SCADA, EMS and GxP systems",
-  isIllustrativePeople: false,
-  subServices: [...CSV_TECHNICAL_SCOPE],
-  industries: ["Pharmaceuticals", "Biotechnology", "Medical Devices", "Hospitals & Healthcare"],
-  relatedHrefs: [
-    "/services/validation-qualification",
-    "/services/regulatory-compliance",
-    "/services/engineering-it",
-  ],
-};
+const csvService = APPROVED_SERVICES.find(
+  (s) => s.id === "computer-system-validation"
+)!;
 
 export const metadata: Metadata = {
-  title: "Computer System Validation (CSV) — GAMP 5 & 21 CFR Part 11 Services",
+  title: "Computer System Validation (CSV/CSA/PLC) — GAMP 5 & 21 CFR Part 11",
   description:
-    "GAMP 5 Computer System Validation (CSV) in India for PLC-HMI, SCADA, EMS, BMS, LIMS, QMS, DMS, TMS, and ERP. URS/FRS/HDS/SDS, IQ/OQ/PQ, audit trail, backup/restore, and ALCOA+ data integrity support.",
+    "Computer System Validation (CSV), Computer Software Assurance (CSA), and PLC/SCADA Automation Validation for ERP, LIMS, QMS, DMS, TMS, MES, BMS, and EMS across on-premise, cloud, and SaaS.",
   alternates: { canonical: csvService.href },
 };
+
+const CSV_PRACTICE_BLOCKS = [
+  {
+    title: "Enterprise & GxP Software Validation (CSV)",
+    points: [
+      "ERP, LIMS, QMS, DMS, TMS, BMS, EMS, MES & eBMR systems",
+      "Custom-built and configurable software platforms",
+      "On-premise, cloud, hybrid, and SaaS GxP deployments",
+      "Used across QA, QC, Manufacturing, Engineering, IT, R&D, Supply Chain & Regulatory",
+    ],
+  },
+  {
+    title: "PLC & Automation System Validation",
+    points: [
+      "PLC, HMI, SCADA, DCS & BMS automated control systems",
+      "Manufacturing process equipment & clean utility skids",
+      "IO verification & functional logic/sequence testing",
+      "Alarm, interlock, fail-safe & MES/ERP integration checks",
+    ],
+  },
+  {
+    title: "Computer Software Assurance (CSA)",
+    points: [
+      "Criticality and risk-based FDA CSA system assessment",
+      "Streamlined, non-scripted / ad-hoc testing for lower-risk functions",
+      "Assurance activities focused directly on patient safety & product quality",
+      "SaaS/cloud update assurance & inspection-ready summary records",
+    ],
+  },
+  {
+    title: "Gap & Risk Assessments",
+    points: [
+      "21 CFR Part 11 & EU GMP Annex 11 compliance gap reviews",
+      "Data Integrity (ALCOA+) controls & hybrid record assessment",
+      "System impact, intended use & functional risk assessment",
+      "Remediation roadmap, action plan & periodic review discipline",
+    ],
+  },
+] as const;
 
 export default function ComputerSystemValidationPage() {
   return (
     <ServicePageShell
       service={csvService}
-      serviceNumberOverride="02 / CSV"
+      serviceNumberOverride="02 / CSV • CSA • PLC"
       overviewParagraphs={[
-        "Techval™ Services provides end-to-end Computer System Validation (CSV) using a structured, risk-based GAMP 5 approach for computerized and automated systems operating in regulated life-sciences facilities.",
-        "From initial CSV Master Plan and URS/FRS/HDS/SDS authoring to IQ/OQ/PQ execution, audit trail checks, user access security verification, backup & restore testing, and periodic review, our deliverables are structured to support your quality system across FDA 21 CFR Part 11, EU Annex 11, WHO-GMP, EU-GMP, and US FDA compliance expectations.",
+        "Techval™ Services delivers risk-based Computer System Validation (CSV), FDA Computer Software Assurance (CSA), and PLC/SCADA Automation Validation aligned with GAMP® 5, FDA 21 CFR Part 11, EU GMP Annex 11, WHO-GMP, and ALCOA+ data integrity principles.",
+        "From GxP enterprise applications (ERP, LIMS, QMS, DMS, TMS, MES) across on-premise, cloud, and SaaS architectures to shop-floor PLC, HMI, SCADA, DCS, EMS, and BMS automation, we structure lifecycle deliverables—from URS/FRS/HDS/SDS and Traceability Matrix through IQ/OQ/PQ, IO/interlock verification, audit trails, backup/restore, and periodic review.",
       ]}
       capabilities={[
-        "Complete lifecycle documentation: CSV Master Plan, Validation Plan, URS, FRS, HDS, SDS, Risk & Impact Assessment, and Functional Risk Assessment.",
-        "Rigorous verification of Audit Trails, Role-Based User Access & Security, Electronic Records & Electronic Signatures (ERES), and Backup & Restore procedures.",
-        "Dedicated validation execution across PLC, HMI, SCADA, EMS, BMS, LIMS, QMS, DMS, TMS, and ERP platforms.",
-        "Structured Deviation Handling, Validation Summary Reports (VSR), and Periodic Review & Revalidation programs aligned with ALCOA+ principles.",
+        "Full GAMP 5 CSV lifecycle: Validation Plan, System Impact & Risk Assessment, URS/FRS/HDS/SDS, Traceability Matrix, IQ/OQ/PQ, and Validation Summary Reports.",
+        "PLC & Automation Validation covering IO point verification, alarm & safety interlocks, fail-safe responses, and MES/ERP integration.",
+        "Risk-based Computer Software Assurance (CSA) matching verification rigor to patient, product, and data integrity risk.",
+        "21 CFR Part 11 & ALCOA+ Gap Assessments covering electronic signatures, audit trails, role-based security, and backup/restore validation.",
       ]}
       faqs={[
         {
-          question: "Which computerized systems does Techval validate?",
+          question: "Which computerized and automated systems does Techval validate?",
           answer:
-            "Our CSV practice supports PLC-HMI equipment control panels, SCADA supervisory systems, Environmental Monitoring Systems (EMS), Building Management Systems (BMS), LIMS, QMS, DMS, TMS, and ERP environments.",
+            "Coverage includes PLC-HMI equipment panels, SCADA, DCS, EMS, BMS, MES/eBMR, LIMS, QMS, DMS, TMS, and ERP platforms across on-premise, cloud, hybrid, and SaaS installations.",
         },
         {
-          question: "How do you address 21 CFR Part 11 and EU Annex 11 requirements?",
+          question: "How do CSV and Computer Software Assurance (CSA) work together?",
           answer:
-            "We verify technical and procedural controls including unique user authentication, privilege segregation, immutable time-stamped audit trails, electronic signature linking, record retention, and verified backup/restore processes—supporting compliance alignment within your site quality system.",
+            "High-risk product-impact and data-integrity functions receive rigorous scripted OQ/PQ verification, while lower-risk or out-of-the-box functions utilize streamlined CSA critical-thinking and risk-based testing—eliminating low-value paperwork while strengthening inspection defensibility.",
         },
         {
-          question: "Can Techval perform retrospective validation or periodic reviews for existing systems?",
+          question: "Do you validate QMS, DMS, and TMS software platforms?",
           answer:
-            "Yes. We perform gap assessments, functional risk evaluations, retrospective documentation remediation where appropriate, and scheduled periodic reviews to maintain ongoing validated status.",
+            "Yes. Software validation for Document Management (DMS), Quality Management (QMS), Training Management (TMS), LIMS, and ERP workflows is delivered inside our CSV/CSA practice without selling unrelated standalone software.",
         },
       ]}
     >
-      {/* Supported Systems + Regulatory Alignment */}
-      <section className="py-16 lg:py-20 bg-[#F6F5EF] border-t border-[#DBE4E2]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
-          {/* 9 Supported Systems */}
-          <div className="lg:col-span-6 bg-white border border-[#DBE4E2] rounded-xl p-6 sm:p-8">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#075985] mb-2">
-              <Cpu className="h-4 w-4 text-[#0A9B65]" aria-hidden="true" />
-              <span>Systems Supported</span>
+      {/* CSV / CSA / PLC 4 Practice Pillars */}
+      <section className="py-16 lg:py-20 bg-[#F4F7F8] border-t border-[#D7E0E4]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="max-w-2xl">
+            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#087F66] mb-2">
+              <Layers className="h-4 w-4" aria-hidden="true" />
+              <span>CSV / CSA / PLC Architecture</span>
             </div>
-            <h2 className="font-heading text-2xl font-bold text-[#20282D] mb-5">
-              Automated & Enterprise GxP Systems
+            <h2 className="font-heading text-2xl sm:text-3xl font-bold text-[#18222C]">
+              Software, Automation & Data Integrity Scope
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {CSV_SYSTEMS_SUPPORTED.map((sys) => (
-                <div
-                  key={sys.code}
-                  className="rounded-lg border border-[#DBE4E2] bg-[#F4F8F7] p-4"
-                >
-                  <div className="font-mono text-sm font-bold text-[#075985]">
-                    {sys.code}
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {CSV_PRACTICE_BLOCKS.map((blk) => (
+              <div
+                key={blk.title}
+                className="rounded-xl border border-[#D7E0E4] bg-white p-6 sm:p-7"
+              >
+                <h3 className="font-heading text-lg font-bold text-[#18222C] mb-4">
+                  {blk.title}
+                </h3>
+                <ul className="space-y-2.5">
+                  {blk.points.map((pt) => (
+                    <li
+                      key={pt}
+                      className="flex items-start gap-2.5 text-sm text-[#475569]"
+                    >
+                      <CheckCircle2
+                        className="h-4 w-4 text-[#087F66] shrink-0 mt-0.5"
+                        aria-hidden="true"
+                      />
+                      <span>{pt}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Supported Systems + 17 Lifecycle Deliverables + Regulatory Alignment */}
+      <section className="py-16 lg:py-20 bg-[#F7F6F1] border-t border-[#D7E0E4]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div className="lg:col-span-6 space-y-6">
+            <div className="bg-white border border-[#D7E0E4] rounded-xl p-6 sm:p-8">
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#075985] mb-2">
+                <Cpu className="h-4 w-4 text-[#087F66]" aria-hidden="true" />
+                <span>Systems Supported</span>
+              </div>
+              <h2 className="font-heading text-2xl font-bold text-[#18222C] mb-5">
+                Automated & Enterprise GxP Platforms
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {CSV_SYSTEMS_SUPPORTED.map((sys) => (
+                  <div
+                    key={sys.code}
+                    className="rounded-lg border border-[#D7E0E4] bg-[#F4F7F8] p-4"
+                  >
+                    <div className="font-mono text-sm font-bold text-[#075985]">
+                      {sys.code}
+                    </div>
+                    <div className="mt-1 text-xs text-[#475569] leading-snug">
+                      {sys.name}
+                    </div>
                   </div>
-                  <div className="mt-1 text-xs text-[#46545D] leading-snug">
-                    {sys.name}
-                  </div>
-                </div>
-              ))}
+                ))}
+              </div>
+            </div>
+
+            <div className="bg-white border border-[#D7E0E4] rounded-xl p-6 sm:p-8">
+              <h3 className="font-heading text-lg font-bold text-[#18222C] mb-4">
+                Complete 17-Point CSV Lifecycle Deliverables
+              </h3>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {CSV_TECHNICAL_SCOPE.map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-2 text-xs text-[#18222C]"
+                  >
+                    <CheckCircle2 className="h-3.5 w-3.5 text-[#087F66] shrink-0 mt-0.5" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
 
-          {/* Regulatory Alignment */}
           <div className="lg:col-span-6 bg-[#10263A] text-white rounded-xl p-6 sm:p-8 flex flex-col justify-between">
             <div>
-              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#6EE7B7] mb-2">
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#2DD4BF] mb-2">
                 <ShieldCheck className="h-4 w-4" aria-hidden="true" />
                 <span>Compliance Support Areas</span>
               </div>
@@ -118,7 +196,7 @@ export default function ComputerSystemValidationPage() {
                     className="rounded-lg border border-white/15 bg-white/5 px-4 py-3 flex items-start gap-3"
                   >
                     <CheckCircle2
-                      className="h-4 w-4 text-[#6EE7B7] shrink-0 mt-0.5"
+                      className="h-4 w-4 text-[#2DD4BF] shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                     <div>
@@ -133,23 +211,8 @@ export default function ComputerSystemValidationPage() {
             </div>
 
             <p className="mt-6 pt-4 border-t border-white/15 text-[11px] text-white/70 leading-relaxed">
-              Note: Validation activities are executed to support alignment with applicable regulatory guidelines and the client’s approved quality management system; regulatory inspection outcomes remain the responsibility of the regulated organization.
+              Note: CSV/CSA/PLC deliverables are executed to support alignment with regulatory expectations and each client’s Quality Management System; inspection readiness remains governed by client operational controls.
             </p>
-          </div>
-        </div>
-
-        {/* CSA Governance Note */}
-        <div id="csa-staging" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-8">
-          <div className="rounded-xl border border-[#D7E0E4] bg-white p-5 flex items-start gap-3">
-            <ShieldAlert className="h-5 w-5 text-[#075985] shrink-0 mt-0.5" aria-hidden="true" />
-            <div className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-              <strong className="text-[#18222C]">
-                Computer Software Assurance (CSA) Scope Status:
-              </strong>{" "}
-              {APPROVAL_FLAGS.csaApproved
-                ? "Risk-based FDA Computer Software Assurance (CSA) execution is supported alongside traditional GAMP 5 CSV."
-                : "Techval™ Services delivers risk-based GAMP 5 CSV. Standalone FDA Computer Software Assurance (CSA) consulting scope is pending client confirmation prior to formal service listing."}
-            </div>
           </div>
         </div>
       </section>

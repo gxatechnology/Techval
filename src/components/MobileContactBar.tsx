@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Phone, MessageSquare, FileText } from "lucide-react";
 import { COMPANY_INFO, buildWhatsAppLink } from "@/data/company";
-import { PRIMARY_SERVICES, VALIDATION_DIVISIONS } from "@/data/services";
+import { APPROVED_SERVICES } from "@/data/services";
 
 export function MobileContactBar() {
   const pathname = usePathname();
@@ -21,7 +21,6 @@ export function MobileContactBar() {
       }
     }
     function handleFocusOut() {
-      // Small delay so switching between form fields does not flash bar
       setTimeout(() => {
         const active = document.activeElement?.tagName;
         if (active !== "INPUT" && active !== "TEXTAREA" && active !== "SELECT") {
@@ -37,11 +36,9 @@ export function MobileContactBar() {
     };
   }, []);
 
-  // Derive contextual service label for WhatsApp & Quote prefill
   const matchedService =
-    VALIDATION_DIVISIONS.find((v) => v.href === pathname)?.title ||
-    PRIMARY_SERVICES.find((s) => s.href === pathname)?.title ||
-    "Pharmaceutical Engineering & Validation";
+    APPROVED_SERVICES.find((s) => s.href === pathname)?.title ||
+    "Pharmaceutical Validation & Engineering";
 
   const quoteHref =
     pathname === "/request-quote"

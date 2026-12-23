@@ -58,10 +58,10 @@ export default function PrivacyTermsPage() {
 
           <div className="space-y-3">
             <h2 className="font-heading text-xl font-bold text-[#20282D]">
-              4. Third-Party Brand & Material References
+              4. Third-Party Organizations & Brand References
             </h2>
             <p>
-              Any reference to third-party industrial material systems (such as Sika, BASF, or Fosroc) or brochure-listed organizations reflects factual scope or prior brochure disclosures and does not imply unauthorized OEM dealership, endorsement, or certification beyond written agreements.
+              Any reference to organizations listed in prior corporate brochures reflects historical capabilities and does not imply unauthorized OEM dealership, endorsement, or certification beyond written agreements.
             </p>
           </div>
 

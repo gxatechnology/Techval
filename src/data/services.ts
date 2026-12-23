@@ -1,12 +1,12 @@
-export type ServiceFamily = "validation" | "engineering" | "digital";
+export type ServiceGroup = "validation-testing" | "cqv-gmp-turnkey";
 
-export interface ServiceCategory {
+export interface ApprovedService {
   id: string;
   number: string;
   slug: string;
   href: string;
-  family: ServiceFamily;
-  familyLabel: string;
+  group: ServiceGroup;
+  groupLabel: string;
   title: string;
   shortTitle: string;
   tagline: string;
@@ -19,36 +19,35 @@ export interface ServiceCategory {
   relatedHrefs: string[];
 }
 
-export const PRIMARY_SERVICES: ServiceCategory[] = [
+/**
+ * STRICT V4 CLIENT SERVICE PORTFOLIO — 10 APPROVED SERVICES ONLY
+ * Derived strictly from https://cleanstep.in/ and client-provided PharmaGenics screenshot.
+ * Do not introduce additional service categories.
+ */
+export const APPROVED_SERVICES: ApprovedService[] = [
   {
-    id: "validation-qualification",
+    id: "airflow-visualization",
     number: "01",
-    slug: "validation-qualification",
-    href: "/services/validation-qualification",
-    family: "validation",
-    familyLabel: "Validation & Qualification",
-    title: "Validation and Qualification Services",
-    shortTitle: "Validation & Qualification",
-    tagline: "Supporting Documented, Reliable & Compliant Operations",
+    slug: "airflow-visualization",
+    href: "/services/airflow-visualization",
+    group: "validation-testing",
+    groupLabel: "Validation & Testing",
+    title: "Airflow Visualization Studies (AFVS)",
+    shortTitle: "Airflow Visualization (AFVS)",
+    tagline: "Visualizing Airflow & Verifying First-Air Product Protection",
     summary:
-      "Risk-based pharmaceutical validation and qualification programs establishing documented evidence that facilities, utilities, equipment, processes, and computerized systems perform consistently.",
-    heroImage: "/assets/images/v3/validation-overview.svg",
+      "Static and dynamic cleanroom smoke studies with neutrally buoyant tracer fog, operator intervention simulation, and multi-angle HD video documentation across Grade A–D zones.",
+    heroImage: "/assets/images/v3/airflow-smoke-study.svg",
     heroAlt:
-      "Illustrative visual: Indian validation engineer checking instrumentation on a sterile stainless steel pharmaceutical skid",
+      "Illustrative schematic: Cleanroom airflow visualization tracer fog test inside an ISO laminar airflow hood",
     isIllustrativePeople: true,
     subServices: [
-      "Computer System Validation (CSV)",
-      "CQV & Equipment Qualification (DQ/IQ/OQ/PQ)",
-      "HVAC & Cleanroom Validation",
-      "Airflow Visualization (Smoke Study)",
-      "Thermal Validation",
-      "Temperature Mapping",
-      "Compressed Air & Gas Validation",
-      "Utility Qualification (PW, WFI, Clean Steam)",
-      "Process Validation",
-      "Cleaning Validation",
-      "Sterilization Validation",
-      "Calibration Services",
+      "Static and Dynamic Smoke Studies",
+      "Aseptic Process Simulation Support",
+      "Unidirectional Airflow & First Air Assessment",
+      "Operator Intervention & Equipment Movement Studies",
+      "Airflow Recovery & HVAC Pattern Evaluation",
+      "Multi-Angle HD Video & Photographic Documentation",
     ],
     industries: [
       "Pharmaceuticals",
@@ -57,45 +56,34 @@ export const PRIMARY_SERVICES: ServiceCategory[] = [
       "Hospitals & Healthcare",
     ],
     relatedHrefs: [
-      "/services/computer-system-validation",
       "/services/hvac-cleanroom-validation",
-      "/services/temperature-mapping",
+      "/services/commissioning-qualification-validation",
+      "/services/turnkey-pharmaceutical-projects",
     ],
   },
   {
     id: "computer-system-validation",
-    number: "01A",
+    number: "02",
     slug: "computer-system-validation",
     href: "/services/computer-system-validation",
-    family: "validation",
-    familyLabel: "Validation & Qualification",
-    title: "Computer System Validation (CSV)",
-    shortTitle: "Computer System Validation",
-    tagline: "GAMP 5 Risk-Based Validation for GMP Computerized Systems",
+    group: "validation-testing",
+    groupLabel: "Validation & Testing",
+    title: "Computer System Validation (CSV/CSA/PLC)",
+    shortTitle: "CSV / CSA / PLC Validation",
+    tagline: "GAMP 5 Risk-Based CSV, FDA CSA & PLC Automation Validation",
     summary:
-      "Lifecycle Computer System Validation for PLC-HMI, SCADA, EMS, BMS, LIMS, QMS, DMS, TMS, and ERP platforms supporting FDA 21 CFR Part 11, EU Annex 11, and ALCOA+ data integrity.",
+      "End-to-end validation for ERP, LIMS, QMS, DMS, TMS, MES, BMS, EMS, PLC, HMI, SCADA, and DCS systems across on-premise, cloud, hybrid, and SaaS deployments—supporting 21 CFR Part 11, EU Annex 11, FDA CSA, and ALCOA+.",
     heroImage: "/assets/images/v3/csv.svg",
     heroAlt:
-      "Illustrative visual: Indian automation engineer reviewing PLC/SCADA telemetry trends in a pharmaceutical control room",
-    isIllustrativePeople: true,
+      "Illustrative schematic: GAMP 5 Computer System Validation lifecycle for PLC, SCADA, EMS and GxP software systems",
+    isIllustrativePeople: false,
     subServices: [
-      "CSV Master Plan & Validation Plan",
-      "URS, FRS, HDS & SDS Preparation",
-      "Risk & Impact Assessment",
-      "Functional Risk Assessment",
-      "Design Qualification & Configuration Review",
-      "IQ, OQ & PQ Protocols",
-      "PLC, HMI & SCADA Validation",
-      "EMS & BMS Software Validation",
-      "ERP, LIMS, QMS, DMS & TMS Validation",
-      "Audit Trail Verification",
-      "User Access & Security Verification",
-      "Backup & Restore Verification",
-      "Electronic Records & Electronic Signatures",
-      "Data Integrity (ALCOA+)",
-      "Deviation Handling",
-      "Validation Summary Report",
-      "Periodic Review & Revalidation",
+      "Computer System Validation (CSV) — ERP, LIMS, QMS, DMS, TMS, MES, eBMR",
+      "PLC, HMI, SCADA, DCS & BMS/EMS Automation Validation",
+      "Computer Software Assurance (CSA) — Risk-Based Assessment",
+      "URS, FRS, HDS, SDS & Traceability Matrix",
+      "21 CFR Part 11, EU Annex 11 & ALCOA+ Gap Assessment",
+      "Audit Trail, Security, Backup & Periodic Review",
     ],
     industries: [
       "Pharmaceuticals",
@@ -104,37 +92,34 @@ export const PRIMARY_SERVICES: ServiceCategory[] = [
       "Hospitals & Healthcare",
     ],
     relatedHrefs: [
-      "/services/validation-qualification",
-      "/services/engineering-it",
-      "/services/regulatory-compliance",
+      "/services/commissioning-qualification-validation",
+      "/services/gmp-support-services",
+      "/services/turnkey-pharmaceutical-projects",
     ],
   },
   {
-    id: "regulatory-compliance",
-    number: "02",
-    slug: "regulatory-compliance",
-    href: "/services/regulatory-compliance",
-    family: "engineering",
-    familyLabel: "GMP & Facility Engineering",
-    title: "Regulatory and Compliance Consulting",
-    shortTitle: "Regulatory & Compliance",
-    tagline: "Building Quality Systems with Compliance in Focus",
+    id: "pure-steam-quality-testing",
+    number: "03",
+    slug: "pure-steam-quality-testing",
+    href: "/services/pure-steam-quality-testing",
+    group: "validation-testing",
+    groupLabel: "Validation & Testing",
+    title: "Pure Steam Quality Testing (PSQT)",
+    shortTitle: "Pure Steam Quality Testing",
+    tagline: "Non-Condensable Gas, Dryness Fraction & Superheat Assessment",
     summary:
-      "Structured GMP quality consulting to establish SOPs, Validation Master Plans, risk assessments, data integrity controls, vendor qualification, and inspection-ready documentation.",
-    heroImage: "/assets/images/v3/regulatory-compliance.webp",
+      "Physical pure steam quality verification per EN 285 and HTM 2010 / HTM 01-01 across SIP systems, autoclaves, pure steam generators, bioreactors, lyophilizers, and clean steam distribution headers.",
+    heroImage: "/assets/images/v3/pure-steam-quality.svg",
     heroAlt:
-      "Illustrative visual: Indian QA specialist reviewing bound GMP validation protocols and SOP records",
-    isIllustrativePeople: true,
+      "Conceptual engineering schematic: Pure Steam Quality Testing point-of-use sampling for NCG, dryness fraction, and superheat",
+    isIllustrativePeople: false,
     subServices: [
-      "SOP & Protocol Development",
-      "Validation Master Plan (VMP)",
-      "Risk Assessment",
-      "Data Integrity Compliance",
-      "Audit Readiness Support",
-      "Vendor Qualification",
-      "Gap Assessment",
-      "QMS Documentation",
-      "Training & GMP Workshops",
+      "Non-Condensable Gas (NCG) Test",
+      "Dryness Fraction Test",
+      "Degree of Superheat Test",
+      "Raw Observation Sheets & Parameter Calculations",
+      "SIP, Autoclave & Clean Steam Header Sampling",
+      "Final PSQT Validation Report & CAPA Recommendations",
     ],
     industries: [
       "Pharmaceuticals",
@@ -143,275 +128,311 @@ export const PRIMARY_SERVICES: ServiceCategory[] = [
       "Hospitals & Healthcare",
     ],
     relatedHrefs: [
-      "/services/validation-qualification",
+      "/services/thermal-validation",
+      "/services/compressed-air-gas-validation",
+      "/services/commissioning-qualification-validation",
+    ],
+  },
+  {
+    id: "thermal-validation",
+    number: "04",
+    slug: "thermal-validation",
+    href: "/services/thermal-validation",
+    group: "validation-testing",
+    groupLabel: "Validation & Testing",
+    title: "Thermal Validation",
+    shortTitle: "Thermal Validation",
+    tagline: "Heat Distribution, Heat Penetration & Lethality (F₀) Studies",
+    summary:
+      "IQ/OQ/PQ, empty & loaded heat distribution, heat penetration, cold-spot identification, F₀ lethality verification, and requalification for autoclaves, dry heat ovens, tunnels, stability chambers, and freezers.",
+    heroImage: "/assets/images/v3/thermal-validation.svg",
+    heroAlt:
+      "Illustrative schematic: Pharmaceutical thermal validation probes inside steam autoclave and stability equipment",
+    isIllustrativePeople: true,
+    subServices: [
+      "Empty & Loaded Chamber Heat Distribution Studies",
+      "Heat Penetration & Cold Spot Identification",
+      "F₀ Calculation & Lethality Verification",
+      "Steam Autoclaves, Dry Heat Ovens & Depyrogenation Tunnels",
+      "Stability Chambers, Climatic Chambers & Incubators",
+      "Refrigerators (2–8°C) & Freezers (-20°C / -40°C / -80°C)",
+    ],
+    industries: [
+      "Pharmaceuticals",
+      "Biotechnology",
+      "Medical Devices",
+      "Hospitals & Healthcare",
+    ],
+    relatedHrefs: [
+      "/services/temperature-mapping",
+      "/services/pure-steam-quality-testing",
+      "/services/commissioning-qualification-validation",
+    ],
+  },
+  {
+    id: "temperature-mapping",
+    number: "05",
+    slug: "temperature-mapping",
+    href: "/services/temperature-mapping",
+    group: "validation-testing",
+    groupLabel: "Validation & Testing",
+    title: "Temperature Mapping (Thermal Mapping)",
+    shortTitle: "Temperature Mapping",
+    tagline: "Spatial Thermal Distribution for Warehouses, Cold Rooms & Storage",
+    summary:
+      "Multi-point 3D temperature mapping studies aligned with WHO TRS 961 Annex 9 and GDP—covering warehouses, cold storage, controlled chambers, vaccine/blood bank rooms, clinical trial stores, and transportation.",
+    heroImage: "/assets/images/v3/temperature-mapping.svg",
+    heroAlt:
+      "Illustrative schematic: Pharmaceutical warehouse and cold storage shelving with 3D temperature data logger distribution",
+    isIllustrativePeople: false,
+    subServices: [
+      "Warehouse & Cold Storage Mapping",
+      "Controlled Chambers & Manufacturing Area Mapping",
+      "Vaccine Storage, Blood Bank & Lab Storage Mapping",
+      "Clinical Trial Material Storage & Transportation Mapping",
+      "Hot Spot, Cold Spot & MKT Statistical Evaluation",
+      "Continuous Monitoring Probe Placement Rationale",
+    ],
+    industries: [
+      "Pharmaceuticals",
+      "Biotechnology",
+      "Medical Devices",
+      "Hospitals & Healthcare",
+    ],
+    relatedHrefs: [
+      "/services/thermal-validation",
+      "/services/hvac-cleanroom-validation",
+      "/services/commissioning-qualification-validation",
+    ],
+  },
+  {
+    id: "compressed-air-gas-validation",
+    number: "06",
+    slug: "compressed-air-gas-validation",
+    href: "/services/compressed-air-gas-validation",
+    group: "validation-testing",
+    groupLabel: "Validation & Testing",
+    title: "Compressed Air & Gases Testing",
+    shortTitle: "Compressed Air & Gases",
+    tagline: "Compressed Air, Nitrogen (N₂), Oxygen (O₂), CO₂ & Process Gas Testing",
+    summary:
+      "ISO 8573 & EU GMP Annex 1 gas quality testing across Compressed Air, Nitrogen (N₂), Oxygen (O₂), Carbon Dioxide (CO₂), Clean Dry Air (CDA), Process/Instrument Air, and Medical Gases.",
+    heroImage: "/assets/images/v3/compressed-air-gas.svg",
+    heroAlt:
+      "Illustrative schematic: Point-of-use pharmaceutical compressed air and process gas quality testing manifold",
+    isIllustrativePeople: true,
+    subServices: [
+      "Compressed Air Validation (CDA, Process & Instrument Air)",
+      "Nitrogen (N₂) Gas Validation",
+      "Oxygen (O₂), Carbon Dioxide (CO₂) & Medical Gases Testing",
+      "Particle Contamination (Viable & Non-Viable)",
+      "Oil Aerosol & Oil Vapour Testing",
+      "Moisture / Pressure Dew Point & Microbiological Testing",
+    ],
+    industries: [
+      "Pharmaceuticals",
+      "Biotechnology",
+      "Medical Devices",
+      "Hospitals & Healthcare",
+    ],
+    relatedHrefs: [
+      "/services/pure-steam-quality-testing",
+      "/services/hvac-cleanroom-validation",
+      "/services/commissioning-qualification-validation",
+    ],
+  },
+  {
+    id: "hvac-cleanroom-validation",
+    number: "07",
+    slug: "hvac-cleanroom-validation",
+    href: "/services/hvac-cleanroom-validation",
+    group: "validation-testing",
+    groupLabel: "Validation & Testing",
+    title: "HVAC Validation & Qualification",
+    shortTitle: "HVAC Validation",
+    tagline: "ISO Class 5–9 Cleanroom Qualification, PAO Integrity & Balancing",
+    summary:
+      "Complete HVAC IQ/OQ/PQ across cleanrooms, sterile/non-sterile suites, labs, LAF/RLAF, BSCs, pass boxes, and AHUs—covering air velocity, ACPH, PAO/DOP HEPA integrity, particle count, recovery, pressure, light & noise.",
+    heroImage: "/assets/images/v3/hvac-cleanroom.svg",
+    heroAlt:
+      "Illustrative schematic: Gowned technician performing cleanroom HVAC airflow and terminal HEPA qualification checks",
+    isIllustrativePeople: true,
+    subServices: [
+      "HVAC IQ, OQ, PQ & Routine Requalification",
+      "Air Velocity, ACPH & Room Pressure Balancing",
+      "HEPA Filter Integrity Test (PAO / DOP)",
+      "Non-Viable Particle Count (Static & Dynamic)",
+      "Recovery Test, Temp/RH, Noise & Light Intensity",
+      "LAF, RLAF, BSC, Pass Boxes, AHUs & HEPA Modules",
+    ],
+    industries: [
+      "Pharmaceuticals",
+      "Biotechnology",
+      "Medical Devices",
+      "Hospitals & Healthcare",
+    ],
+    relatedHrefs: [
+      "/services/airflow-visualization",
+      "/services/temperature-mapping",
+      "/services/commissioning-qualification-validation",
+    ],
+  },
+  {
+    id: "commissioning-qualification-validation",
+    number: "08",
+    slug: "commissioning-qualification-validation",
+    href: "/services/commissioning-qualification-validation",
+    group: "cqv-gmp-turnkey",
+    groupLabel: "CQV, GMP Support & Turnkey",
+    title: "Commissioning, Qualification & Validation (CQV)",
+    shortTitle: "CQV (Facilities, Utilities & Equipment)",
+    tagline: "DQ, FAT/SAT, IQ, OQ & PQ for Facilities, Utilities, Process & Lab Equipment",
+    summary:
+      "Structured ASTM E2500 & EU Annex 15 CQV covering Cleanrooms & Warehouses, Critical Utilities (PW, WFI, Pure Steam, Gases, Vacuum, Boilers), Process & Containment Equipment, Lab Instruments, and Vent Filter Integrity.",
+    heroImage: "/assets/images/v3/cqv-equipment.svg",
+    heroAlt:
+      "Illustrative schematic: Validation engineer executing CQV IQ/OQ checks beside sanitary pharmaceutical vessels",
+    isIllustrativePeople: true,
+    subServices: [
+      "Facilities: Cleanrooms, Laboratories, Warehouses & Storage",
+      "Utilities: PW, WFI, Pure Steam, Gases, N₂, Vacuum & Boilers",
+      "Process Equipment: Reactors, Vessels, CIP/SIP, OSD & Filling Lines",
+      "Laboratory Equipment: HPLC, GC, UV-Vis, FTIR, TOC, Chambers",
+      "Cleanroom Containment Equipment Coverage (AHU, LAF, BSC, Pass Box)",
+      "Vent Filter Integrity Testing (Bubble Point / Diffusion / Decay)",
+    ],
+    industries: [
+      "Pharmaceuticals",
+      "Biotechnology",
+      "Medical Devices",
+      "Hospitals & Healthcare",
+    ],
+    relatedHrefs: [
+      "/services/turnkey-pharmaceutical-projects",
+      "/services/computer-system-validation",
+      "/services/thermal-validation",
+    ],
+  },
+  {
+    id: "gmp-support-services",
+    number: "09",
+    slug: "gmp-support-services",
+    href: "/services/gmp-support-services",
+    group: "cqv-gmp-turnkey",
+    groupLabel: "CQV, GMP Support & Turnkey",
+    title: "GMP Support Services",
+    shortTitle: "GMP Support Services",
+    tagline: "GMP Support, Pharma Consulting, Training Programs & Third-Party Audits",
+    summary:
+      "Comprehensive GMP compliance support, SOP/QMS documentation, QC/LIMS/eBMR data compliance, gap & data integrity assessments, vendor qualification, role-based GMP training, and third-party audit support.",
+    heroImage: "/assets/images/v3/regulatory-compliance.webp",
+    heroAlt:
+      "Illustrative visual: Indian QA specialist reviewing bound GMP protocols and quality management SOP records",
+    isIllustrativePeople: true,
+    subServices: [
+      "GMP Support: SOPs, QMS, QC/LIMS/eBMR Data Upload & Audit Trail Review",
+      "Pharma Consulting: Validation, CSV, CQV, Facility & Remediation Projects",
+      "Training Programs: GMP, GDP, Data Integrity, ALCOA+, CSV/CSA & HVAC",
+      "Third-Party Audits: GMP, Internal, Supplier, Vendor & Mock Inspections",
+      "GxP IT Infrastructure, Application Support & CAPA Plans",
+      "Executive Summary Reports & Regulatory Inspection Readiness",
+    ],
+    industries: [
+      "Pharmaceuticals",
+      "Biotechnology",
+      "Medical Devices",
+      "Hospitals & Healthcare",
+    ],
+    relatedHrefs: [
       "/services/computer-system-validation",
       "/services/commissioning-qualification-validation",
+      "/services/turnkey-pharmaceutical-projects",
     ],
   },
   {
     id: "turnkey-pharmaceutical-projects",
-    number: "03",
+    number: "10",
     slug: "turnkey-pharmaceutical-projects",
     href: "/services/turnkey-pharmaceutical-projects",
-    family: "engineering",
-    familyLabel: "GMP & Facility Engineering",
+    group: "cqv-gmp-turnkey",
+    groupLabel: "CQV, GMP Support & Turnkey",
     title: "Turnkey Pharmaceutical Projects",
     shortTitle: "Turnkey Pharma Projects",
-    tagline: "From Concept to Commissioning & Qualification Handover",
+    tagline: "End-to-End Pharmaceutical Facility Engineering & Compliance Handover",
     summary:
-      "Single-point turnkey engineering for compliant pharmaceutical manufacturing facilities—covering GMP layouts, cleanrooms, HVAC, utilities, water systems, SCADA, installation, and qualification.",
+      "Concept-to-commissioning turnkey solutions integrating facility planning, cleanroom construction, HVAC & clean utilities, equipment installation, electrical/PLC/SCADA automation, QC/micro lab setup, and qualification.",
     heroImage: "/assets/images/v3/turnkey-pharma.svg",
     heroAlt:
-      "Illustrative visual: Indian pharmaceutical engineers inspecting modular cleanroom partitions and stainless piping",
+      "Illustrative schematic: Indian pharmaceutical project engineers reviewing cleanroom construction and sanitary utility piping",
     isIllustrativePeople: true,
     subServices: [
-      "Facility Planning & GMP Layout Design",
-      "Cleanroom Design & Installation",
-      "HVAC System Design & Qualification",
-      "Electrical & Instrumentation",
-      "Utility & Process Piping",
-      "Water System Integration",
-      "Automation & SCADA Solutions",
-      "Process Equipment Installation",
-      "Commissioning & Qualification",
-      "Validation Documentation",
-      "Regulatory Compliance Support",
+      "Project Planning, Feasibility & GMP Layout Engineering",
+      "Cleanroom Construction (Modular Panels, Air Showers, Pass Boxes)",
+      "HVAC & Clean Utility Systems (AHUs, PW, WFI, Pure Steam, Gas)",
+      "Process & Containment Equipment Installation & SS Piping",
+      "Electrical, PLC, SCADA & Automation Solutions",
+      "QC/Microbiology Lab Setup, Documentation, Audit Readiness & Requalification",
     ],
-    industries: ["Pharmaceuticals", "Biotechnology", "Medical Devices"],
+    industries: [
+      "Pharmaceuticals",
+      "Biotechnology",
+      "Medical Devices",
+      "Hospitals & Healthcare",
+    ],
     relatedHrefs: [
-      "/services/pharmaceutical-equipment",
       "/services/commissioning-qualification-validation",
       "/services/hvac-cleanroom-validation",
-    ],
-  },
-  {
-    id: "pharmaceutical-equipment",
-    number: "04",
-    slug: "pharmaceutical-equipment",
-    href: "/services/pharmaceutical-equipment",
-    family: "engineering",
-    familyLabel: "GMP & Facility Engineering",
-    title: "Pharmaceutical Equipment Supply",
-    shortTitle: "Pharma Equipment Supply",
-    tagline: "Cleanroom Containment & Sanitary Process Equipment",
-    summary:
-      "Supply and engineering support for cleanroom HVAC/containment units and sanitary stainless steel process vessels, CIP/SIP skids, filtration housings, and piping.",
-    heroImage: "/assets/images/v3/equipment-supply.svg",
-    heroAlt:
-      "Illustrative visual: Polished sanitary SS316L pharmaceutical process vessels and pass-through cleanroom equipment",
-    isIllustrativePeople: false,
-    subServices: [
-      "Air Handling Units (AHU)",
-      "Dynamic Pass Boxes & Static Pass Boxes",
-      "Laminar Air Flow (LAF) & Reverse Laminar Air Flow (RLAF)",
-      "Biosafety Cabinets (BSC)",
-      "Air Showers & Terminal HEPA Modules",
-      "Cleanroom Panels & Accessories",
-      "Sterile Vessels, Tanks & Mixing/Storage Vessels",
-      "CIP & SIP Systems",
-      "Pressure, Filtration & Transfer Systems",
-      "Stainless Steel Fabrication & Piping",
-    ],
-    industries: [
-      "Pharmaceuticals",
-      "Biotechnology",
-      "Medical Devices",
-      "Hospitals & Healthcare",
-    ],
-    relatedHrefs: [
-      "/services/turnkey-pharmaceutical-projects",
-      "/services/commissioning-qualification-validation",
-      "/services/hvac-cleanroom-validation",
-    ],
-  },
-  {
-    id: "engineering-it",
-    number: "05",
-    slug: "engineering-it",
-    href: "/services/engineering-it",
-    family: "engineering",
-    familyLabel: "GMP & Facility Engineering",
-    title: "Engineering and IT Solutions",
-    shortTitle: "Engineering & IT Solutions",
-    tagline: "Integrated Plant Utilities, Automation & Regulated IT",
-    summary:
-      "Plant compressed air & gas infrastructure, SCADA/automation, GxP networking, server backup architecture, Environmental Monitoring Systems (EMS), and calibration support.",
-    heroImage: "/assets/images/v3/engineering-it.svg",
-    heroAlt:
-      "Illustrative visual: Indian industrial engineer working inside a clean pharmaceutical automation and IT control room",
-    isIllustrativePeople: true,
-    subServices: [
-      "Compressed Air & Gas Systems",
-      "SCADA & Automation",
-      "IT Infrastructure & Networking",
-      "Server & Data Backup Solutions",
-      "Environmental Monitoring Systems (EMS)",
-      "Calibration & Maintenance Support",
-    ],
-    industries: ["Pharmaceuticals", "Biotechnology", "Medical Devices"],
-    relatedHrefs: [
-      "/services/calibration",
-      "/services/computer-system-validation",
-      "/services/compressed-air-gas-validation",
-    ],
-  },
-  {
-    id: "interior-workspace",
-    number: "06",
-    slug: "interior-workspace",
-    href: "/services/interior-workspace",
-    family: "engineering",
-    familyLabel: "GMP & Facility Engineering",
-    title: "Interior Design and Workspace Solutions",
-    shortTitle: "Interior & Workspace Design",
-    tagline: "Functional, Aesthetic & Compliance-Focused Facilities",
-    summary:
-      "Turnkey interior architecture and execution for pharmaceutical corporate offices, modular workstations, executive cabins, conference rooms, and analytical/QC laboratories.",
-    heroImage: "/assets/images/v3/interior-workspace.svg",
-    heroAlt:
-      "Illustrative visual: Contemporary Indian pharmaceutical corporate office and glass-partitioned QC laboratory interior",
-    isIllustrativePeople: false,
-    subServices: [
-      "Corporate Office Interior Design",
-      "Modular Workstations",
-      "Executive Cabins",
-      "Conference Rooms",
-      "Reception & Lounge Areas",
-      "Laboratory & QC Room Design",
-      "Turnkey Interior Execution",
-    ],
-    industries: [
-      "Pharmaceuticals",
-      "Biotechnology",
-      "Medical Devices",
-      "Hospitals & Healthcare",
-    ],
-    relatedHrefs: [
-      "/services/turnkey-pharmaceutical-projects",
-      "/services/epoxy-flooring-waterproofing",
-      "/request-quote",
-    ],
-  },
-  {
-    id: "epoxy-flooring-waterproofing",
-    number: "07",
-    slug: "epoxy-flooring-waterproofing",
-    href: "/services/epoxy-flooring-waterproofing",
-    family: "engineering",
-    familyLabel: "GMP & Facility Engineering",
-    title: "Epoxy Flooring and Waterproofing Solutions",
-    shortTitle: "Epoxy Flooring & Waterproofing",
-    tagline: "Seamless Cleanroom Floors & Protected Industrial Structures",
-    summary:
-      "Heavy-duty 4 mm cleanroom and industrial epoxy flooring, warehouse/parking coatings, and terrace/roof/basement waterproofing executed with thorough mechanical surface preparation.",
-    heroImage: "/assets/images/v3/epoxy-waterproofing.svg",
-    heroAlt:
-      "Illustrative visual: Seamless glossy grey industrial epoxy floor inside a clean Indian pharmaceutical warehouse",
-    isIllustrativePeople: false,
-    subServices: [
-      "Epoxy Flooring (4 mm / Heavy Duty)",
-      "Sika, BASF & Fosroc Product Solutions",
-      "Cleanroom & Industrial Floors",
-      "Warehouse & Parking Area Flooring",
-      "Waterproofing for Roofs, Terraces & Basements",
-      "Surface Preparation & Professional Execution",
-    ],
-    industries: [
-      "Pharmaceuticals",
-      "Biotechnology",
-      "Medical Devices",
-      "Hospitals & Healthcare",
-    ],
-    relatedHrefs: [
-      "/services/turnkey-pharmaceutical-projects",
-      "/services/interior-workspace",
-      "/services/hvac-cleanroom-validation",
-    ],
-  },
-  {
-    id: "pharmaceutical-software",
-    number: "08",
-    slug: "pharmaceutical-software",
-    href: "/services/pharmaceutical-software",
-    family: "digital",
-    familyLabel: "Digital & Business Solutions",
-    title: "Pharmaceutical Software Solutions",
-    shortTitle: "Pharma Software (DMS/QMS/TMS)",
-    tagline: "Digital Workflow Architecture for GMP Efficiency",
-    summary:
-      "Configurable Document Management (DMS), Quality Management (QMS), and Training Management (TMS) solution concepts designed around 21 CFR Part 11 data integrity support.",
-    heroImage: "/assets/images/v3/pharma-software.svg",
-    heroAlt:
-      "Illustrative visual: Indian QA specialist reviewing a pharmaceutical document and quality workflow dashboard concept",
-    isIllustrativePeople: true,
-    subServices: [
-      "Document Management System (DMS)",
-      "Quality Management System (QMS)",
-      "Training Management System (TMS)",
-      "21 CFR Part 11 Compliance Support",
-      "Electronic Approval Workflows & Audit Trails",
-    ],
-    industries: [
-      "Pharmaceuticals",
-      "Biotechnology",
-      "Medical Devices",
-      "Hospitals & Healthcare",
-    ],
-    relatedHrefs: [
-      "/services/computer-system-validation",
-      "/services/regulatory-compliance",
-      "/services/engineering-it",
-    ],
-  },
-  {
-    id: "digital-marketing",
-    number: "09",
-    slug: "digital-marketing",
-    href: "/services/digital-marketing",
-    family: "digital",
-    familyLabel: "Digital & Business Solutions",
-    title: "Digital Marketing and Branding Solutions",
-    shortTitle: "Digital Marketing & Branding",
-    tagline: "Credible Digital Presence for Healthcare & Life Sciences",
-    summary:
-      "Corporate website design & development, technical SEO, social media management, Google Ads campaigns, and corporate branding for pharmaceutical and healthcare organizations.",
-    heroImage: "/assets/images/v3/digital-marketing.svg",
-    heroAlt:
-      "Illustrative visual: Indian creative and digital strategy team planning a healthcare corporate brand campaign",
-    isIllustrativePeople: true,
-    subServices: [
-      "Website Design & Development",
-      "Search Engine Optimization (SEO)",
-      "Social Media Management",
-      "Google Ads & Online Campaigns",
-      "Corporate Branding",
-    ],
-    industries: [
-      "Pharmaceuticals",
-      "Biotechnology",
-      "Medical Devices",
-      "Hospitals & Healthcare",
-    ],
-    relatedHrefs: [
-      "/services/pharmaceutical-software",
-      "/services/interior-workspace",
-      "/request-quote",
+      "/services/gmp-support-services",
     ],
   },
 ];
 
+// Export alias so any shared layout references continue cleanly without extra categories
+export const PRIMARY_SERVICES = APPROVED_SERVICES;
+
 export const TURNKEY_LIFECYCLE = [
-  { step: "01", title: "Concept", detail: "Operational goals, product flow, and capacity requirements." },
-  { step: "02", title: "Planning", detail: "Site master planning, GMP zoning, and regulatory alignment." },
-  { step: "03", title: "Design", detail: "Cleanroom classification layouts and HVAC/utility schematics." },
-  { step: "04", title: "Engineering", detail: "Detailed MEP, instrumentation, automation, and SS piping design." },
-  { step: "05", title: "Installation", detail: "Cleanroom panels, process equipment, utilities, and SCADA setup." },
-  { step: "06", title: "Commissioning", detail: "FAT/SAT checks, HVAC balancing, and pre-qualification readiness." },
-  { step: "07", title: "Qualification", detail: "Structured DQ, IQ, OQ, and PQ protocol execution." },
-  { step: "08", title: "Documentation", detail: "Traceable, inspection-ready handover dossiers and SOP alignment." },
+  { step: "01", title: "Concept & Feasibility", detail: "Operational goals, regulatory strategy, and capacity planning." },
+  { step: "02", title: "GMP Layout Planning", detail: "Personnel/material flow zoning and cleanroom classification mapping." },
+  { step: "03", title: "Facility & HVAC Design", detail: "Cleanroom envelopes, AHU zoning, and pressure cascade schematics." },
+  { step: "04", title: "Utility & Automation Engg", detail: "Clean utilities (PW/WFI/Steam/Gas), MEP, and PLC/SCADA design." },
+  { step: "05", title: "Cleanroom & Equipment Install", detail: "Modular cleanrooms, sanitary vessels, CIP/SIP, containment units & labs." },
+  { step: "06", title: "Commissioning & FAT/SAT", detail: "Mechanical completion, loop checks, HVAC balancing, and pre-qualification." },
+  { step: "07", title: "CQV & CSV Qualification", detail: "Structured DQ, IQ, OQ, PQ, airflow, thermal, and GAMP 5 CSV execution." },
+  { step: "08", title: "Handover & Support", detail: "Inspection-ready VSR dossiers, SOPs, training, and periodic requalification." },
 ] as const;
 
-export interface EquipmentItem {
+export const CSV_TECHNICAL_SCOPE = [
+  "CSV Master Plan & Validation Plan (VMP)",
+  "System Impact & GxP Criticality Assessment",
+  "Risk Assessment, Functional Risk & Intended Use",
+  "URS, FRS, HDS, SDS & Traceability Matrix",
+  "Design Qualification & Configuration Review",
+  "IQ, OQ & PQ Protocol Authoring & Execution",
+  "PLC, HMI, SCADA & DCS IO / Interlock Validation",
+  "BMS & EMS Software Validation & MES/ERP Integration",
+  "Computer Software Assurance (CSA) — Risk-Based",
+  "ERP, LIMS, QMS, DMS, TMS & eBMR Cloud/SaaS Validation",
+  "Audit Trail & Time Synchronization Verification",
+  "Role-Based User Access & Security Verification",
+  "Backup & Restore / Disaster Recovery Verification",
+  "Electronic Records & Electronic Signatures (21 CFR Part 11)",
+  "Data Integrity (ALCOA+) & Gap Assessment Remediation",
+  "Deviation Handling & Validation Summary Report",
+  "Change Management, Periodic Review & Revalidation",
+] as const;
+
+export const CSV_SYSTEMS_SUPPORTED = [
+  { code: "PLC / HMI", name: "Programmable Logic Controllers & Operator Panels" },
+  { code: "SCADA / DCS", name: "Supervisory Control, Data Acquisition & Distributed Control" },
+  { code: "EMS / BMS", name: "Environmental & Building Management Systems" },
+  { code: "LIMS", name: "Laboratory Information Management Systems" },
+  { code: "QMS / DMS / TMS", name: "Quality, Document & Training Software Validation" },
+  { code: "MES / eBMR", name: "Manufacturing Execution & Electronic Batch Records" },
+  { code: "ERP", name: "Enterprise Resource Planning Platforms (GxP Modules)" },
+  { code: "SaaS / Cloud", name: "On-Premise, Cloud, Hybrid & Custom Software" },
+] as const;
+
+export interface TechnicalEquipmentItem {
   id: string;
   name: string;
   category: "Cleanroom Equipment" | "Process Equipment";
@@ -421,312 +442,160 @@ export interface EquipmentItem {
   applications: string[];
 }
 
-export const EQUIPMENT_CATALOGUE: EquipmentItem[] = [
-  // Cleanroom Equipment (9)
+/**
+ * Retained strictly as technical Cleanroom & Process Equipment coverage within
+ * Commissioning, Qualification & Validation (CQV) and Turnkey Pharmaceutical Projects
+ * (No standalone equipment supply/sales category).
+ */
+export const EQUIPMENT_CATALOGUE: TechnicalEquipmentItem[] = [
   {
     id: "ahu",
     name: "Air Handling Units (AHU)",
     category: "Cleanroom Equipment",
     image: "/assets/images/v3/eq-ahu.svg",
-    alt: "Illustrative visual: Modular pharmaceutical cleanroom Air Handling Unit (AHU) in an Indian GMP plant room",
+    alt: "Illustrative schematic: Modular pharmaceutical cleanroom Air Handling Unit (AHU)",
     description:
-      "Modular cleanroom Air Handling Units engineered to regulate temperature, relative humidity, air changes, and staged particulate filtration in classified pharmaceutical suites.",
-    applications: ["Cleanroom HVAC Zoning", "Sterile & Non-Sterile Suites", "Positive/Negative Pressure Control"],
+      "Cleanroom Air Handling Units qualified and integrated during HVAC Validation, CQV, and Turnkey projects to maintain temperature, RH, ACPH, and pressure cascades.",
+    applications: ["HVAC IQ/OQ/PQ Qualification", "Sterile & Non-Sterile Suites", "Turnkey Cleanroom Zoning"],
   },
   {
     id: "dynamic-pass-boxes",
     name: "Dynamic Pass Boxes",
     category: "Cleanroom Equipment",
     image: "/assets/images/v3/eq-dynamic-pass-box.svg",
-    alt: "Illustrative visual: Brushed stainless steel Dynamic Pass Box mounted flush in a cleanroom wall",
+    alt: "Illustrative schematic: Stainless steel Dynamic Pass Box in cleanroom wall",
     description:
-      "HEPA-filtered, interlocked material transfer chambers designed to minimize cross-contamination when transferring supplies between areas of differing cleanroom grades.",
-    applications: ["Classified Material Transfer", "ISO Class Transitions", "Sterile Core Support"],
+      "HEPA-filtered interlocked material transfer chambers covered under HVAC particle/PAO testing, AFVS smoke studies, and turnkey cleanroom envelopes.",
+    applications: ["AFVS Smoke Studies", "HEPA PAO/DOP Testing", "ISO Class Transitions"],
   },
   {
     id: "static-pass-boxes",
     name: "Static Pass Boxes",
     category: "Cleanroom Equipment",
     image: "/assets/images/v3/eq-static-pass-box.svg",
-    alt: "Illustrative visual: Stainless steel Static Pass Box with double interlocked glass doors",
+    alt: "Illustrative schematic: Stainless steel Static Pass Box with interlocked glass doors",
     description:
-      "Interlocked stainless steel pass-through hatches supporting controlled transfer of materials between equal-classification rooms without personnel movement.",
-    applications: ["Equal-Grade Room Transfers", "QC Sample Pass-Through", "Packaging Line Support"],
+      "Interlocked pass-through chambers evaluated for differential pressure integrity, door interlocking, and airlock qualification across equal-grade rooms.",
+    applications: ["Equal-Grade Transfers", "Interlock OQ Checks", "Cleanroom Construction"],
   },
   {
     id: "laminar-air-flow",
     name: "Laminar Air Flow (LAF)",
     category: "Cleanroom Equipment",
     image: "/assets/images/v3/eq-laf.svg",
-    alt: "Illustrative visual: Vertical Laminar Air Flow workstation cabinet inside a pharmaceutical suite",
+    alt: "Illustrative schematic: Vertical Laminar Air Flow workstation cabinet",
     description:
-      "Unidirectional HEPA-filtered airflow workstations delivering clean localized zones for aseptic handling, microbiology preparation, and product protection.",
-    applications: ["Aseptic Handling", "Microbiology Media Prep", "Sterility Testing Support"],
+      "Unidirectional Grade A/ISO Class 5 workstations subject to static/dynamic AFVS smoke visualization, face velocity uniformity, PAO integrity, and particle testing.",
+    applications: ["Grade A Smoke Studies", "First Air Assessment", "Aseptic & Micro Prep"],
   },
   {
     id: "reverse-laminar-air-flow",
     name: "Reverse Laminar Air Flow (RLAF)",
     category: "Cleanroom Equipment",
     image: "/assets/images/v3/eq-rlaf.svg",
-    alt: "Illustrative visual: Pharmaceutical Reverse Laminar Air Flow powder sampling and dispensing booth",
+    alt: "Illustrative schematic: Reverse Laminar Air Flow powder sampling and dispensing booth",
     description:
-      "Downflow containment booths designed for raw material sampling and dispensing, protecting operators and surrounding corridors from airborne powder exposure.",
-    applications: ["API Dispensing & Weighing", "Raw Material Sampling", "Potent Powder Containment"],
+      "Downflow containment booths qualified via HVAC velocity profiling, filter integrity, containment smoke studies, and PLC/interlock CSV checks.",
+    applications: ["Sampling & Dispensing Booths", "Weighing Containment", "Potent Powder Suites"],
   },
   {
     id: "biosafety-cabinets",
     name: "Biosafety Cabinets (BSC)",
     category: "Cleanroom Equipment",
     image: "/assets/images/v3/eq-bsc.svg",
-    alt: "Illustrative visual: Class II Biosafety Cabinet in a modern Indian biotechnology laboratory",
+    alt: "Illustrative schematic: Class II Biosafety Cabinet in biotechnology lab",
     description:
-      "Containment cabinets providing personnel, product, and environmental protection during biological research, cell culture, and microbiological operations.",
-    applications: ["Biotech Cell Culture", "Microbiology QC Labs", "Hospital & Research Suites"],
+      "Biological containment cabinets qualified for inflow/downflow balance, HEPA integrity, smoke pattern containment, and QC microbiology lab setup.",
+    applications: ["QC Microbiology Setup", "Biotech Cell Culture", "AFVS Containment Checks"],
   },
   {
     id: "air-showers",
     name: "Air Showers",
     category: "Cleanroom Equipment",
     image: "/assets/images/v3/eq-air-shower.svg",
-    alt: "Illustrative visual: Stainless steel cleanroom Air Shower tunnel with interlocked glazed doors",
+    alt: "Illustrative schematic: Stainless steel cleanroom Air Shower tunnel",
     description:
-      "Self-contained interlocked entry chambers equipped with high-velocity HEPA-filtered air jets to remove surface particulates from personnel prior to cleanroom entry.",
-    applications: ["Cleanroom Gowning Exits", "Sterile Corridor Entries", "Medical Device Assembly"],
+      "Interlocked cleanroom personnel entry chambers verified during facility CQV, air velocity checks, timer/interlock OQ, and turnkey cleanroom builds.",
+    applications: ["Cleanroom Gowning Entries", "Velocity & Timer OQ", "Turnkey Suites"],
   },
   {
     id: "terminal-hepa-modules",
     name: "Terminal HEPA Modules",
     category: "Cleanroom Equipment",
     image: "/assets/images/v3/eq-hepa-modules.svg",
-    alt: "Illustrative visual: Cleanroom ceiling Terminal HEPA Filter modules with stainless diffusers",
+    alt: "Illustrative schematic: Cleanroom ceiling Terminal HEPA Filter modules",
     description:
-      "Ceiling-mounted terminal HEPA housing modules with aerosol injection and pressure drop test ports for final-stage cleanroom air distribution and integrity testing.",
-    applications: ["Cleanroom Ceiling Grids", "DOP / PAO Integrity Testing", "Classified Production Areas"],
+      "Ceiling terminal HEPA housings with aerosol injection and pressure ports qualified during PAO/DOP filter integrity, velocity, and non-viable particle studies.",
+    applications: ["DOP / PAO Integrity Scan", "Diffuser Velocity Mapping", "ISO 14644 Classification"],
   },
   {
     id: "cleanroom-panels-accessories",
     name: "Cleanroom Panels and Accessories",
     category: "Cleanroom Equipment",
     image: "/assets/images/v3/eq-cleanroom-panels.svg",
-    alt: "Illustrative visual: Modular GMP cleanroom wall panels with flush double-glazed windows and coving",
+    alt: "Illustrative schematic: Modular GMP cleanroom wall panels and flush windows",
     description:
-      "Modular insulated wall and ceiling panels, flush vision windows, cleanroom doors, and coved aluminum profiles supporting smooth, cleanable GMP room envelopes.",
-    applications: ["Modular Cleanroom Envelopes", "Flush Observation Corridors", "HVAC-Sealed Partitions"],
+      "Modular insulated panels, flush windows, coved profiles, and cleanroom doors integrated during Turnkey Pharmaceutical Projects and cleanroom CQV.",
+    applications: ["Modular Cleanroom Envelopes", "Turnkey Facility Execution", "Room Pressurization Integrity"],
   },
-  // Process Equipment (6)
   {
     id: "sterile-vessels-tanks",
-    name: "Sterile Vessels and Tanks",
+    name: "Sterile Vessels & Formulation Tanks",
     category: "Process Equipment",
     image: "/assets/images/v3/eq-sterile-vessels.svg",
-    alt: "Illustrative visual: Mirror-polished SS316L pharmaceutical sterile vessels in a cleanroom suite",
+    alt: "Illustrative schematic: Mirror-polished SS316L pharmaceutical sterile vessels",
     description:
-      "Sanitary stainless steel process vessels engineered for aseptic formulation, holding, and sterile pharmaceutical manufacturing environments.",
-    applications: ["Sterile Formulation Suites", "Injectable Holding Tanks", "Aseptic Processing"],
+      "Sanitary stainless formulation and holding vessels covered under CQV (DQ/IQ/OQ/PQ), SIP thermal validation, pure steam testing, and vent filter integrity checks.",
+    applications: ["Formulation & Reactors CQV", "SIP Thermal Studies", "Sterile Injectable Lines"],
   },
   {
     id: "cip-sip-systems",
     name: "CIP and SIP Systems",
     category: "Process Equipment",
     image: "/assets/images/v3/eq-cip-sip.svg",
-    alt: "Illustrative visual: Automated sanitary stainless steel CIP and SIP skid with diaphragm valves",
+    alt: "Illustrative schematic: Automated sanitary stainless steel CIP and SIP skid",
     description:
-      "Automated Clean-in-Place and Steam-in-Place skids supporting repeatable sanitary cleaning and sterilization of closed process vessels and transfer lines.",
-    applications: ["Automated Vessel Cleaning", "Clean Steam Sterilization", "Closed-Loop Sanitization"],
+      "Automated Clean-in-Place and Steam-in-Place skids qualified via PSQT (NCG, dryness, superheat), F₀ thermal penetration, PLC/SCADA CSV, and spray/flow OQ.",
+    applications: ["PSQT Steam Quality Tests", "Thermal F₀ Lethality", "PLC/SCADA CSV Integration"],
   },
   {
     id: "mixing-storage-vessels",
     name: "Mixing and Storage Vessels",
     category: "Process Equipment",
     image: "/assets/images/v3/eq-mixing-vessels.svg",
-    alt: "Illustrative visual: Pharmaceutical stainless steel mixing and storage tanks with agitator drives",
+    alt: "Illustrative schematic: Pharmaceutical stainless steel mixing and storage tanks",
     description:
-      "Sanitary agitated mixing and buffer storage tanks suited for liquid oral, topical, biotech media, and purified water storage applications.",
-    applications: ["Batch Compounding", "Buffer & Media Storage", "Liquid Dosage Manufacturing"],
+      "Agitated compounding and PW/WFI storage vessels covered under utility and process CQV, agitator RPM/interlock OQ, and turnkey clean-utility installation.",
+    applications: ["PW / WFI Storage Loops", "Batch Compounding CQV", "Turnkey Utility Integration"],
   },
   {
     id: "pressure-filtration-vessels",
-    name: "Pressure and Filtration Vessels",
+    name: "Pressure, Reactors & Filtration Vessels",
     category: "Process Equipment",
     image: "/assets/images/v3/eq-filtration-vessels.svg",
-    alt: "Illustrative visual: Sanitary stainless steel pressure and membrane filtration vessel housing skid",
+    alt: "Illustrative schematic: Sanitary stainless steel pressure and filtration vessel housing",
     description:
-      "Sanitary pressure vessels and multi-round filter housings supporting sterile filtration, bioburden reduction, and pressurized product transfer.",
-    applications: ["Sterile Membrane Filtration", "Clarification Skids", "Pressurized Fluid Transfer"],
+      "Sanitary pressure vessels, reactors, and sterile filtration housings covered under CQV, SIP qualification, and vent filter integrity (bubble point / diffusion / decay).",
+    applications: ["Vent Filter Integrity Testing", "Sterile Filtration CQV", "Pressure Relief & Safety IQ"],
   },
   {
     id: "transfer-systems",
-    name: "Transfer Systems",
+    name: "Transfer & Filling Interface Systems",
     category: "Process Equipment",
     image: "/assets/images/v3/eq-transfer-systems.svg",
-    alt: "Illustrative visual: Sanitary pharmaceutical fluid transfer pump skid with tri-clamp manifold",
+    alt: "Illustrative schematic: Sanitary pharmaceutical fluid transfer pump skid",
     description:
-      "Hygienic fluid and powder transfer assemblies designed for closed, contamination-controlled movement between process stages and filling lines.",
-    applications: ["Sanitary Pump Skids", "Aseptic Line Transfers", "Formulation-to-Filling"],
+      "Closed hygienic fluid/powder transfer skids feeding filling lines, BFS systems, and isolators—covered under CQV, compressed air/N₂ testing, and AFVS smoke studies.",
+    applications: ["Filling & BFS Lines", "Closed Utility Integration", "PLC Interlock Verification"],
   },
   {
     id: "ss-fabrication-piping",
-    name: "Stainless Steel Fabrication and Piping",
+    name: "Sanitary SS Fabrication & Utility Piping",
     category: "Process Equipment",
     image: "/assets/images/v3/eq-ss-piping.svg",
-    alt: "Illustrative visual: Orbital-welded sanitary stainless steel PW/WFI distribution piping loop",
+    alt: "Illustrative schematic: Orbital-welded sanitary stainless steel PW/WFI distribution piping loop",
     description:
-      "Custom sanitary stainless steel fabrication and orbital-welded process/utility piping loops supporting PW, WFI, clean steam, and product distribution.",
-    applications: ["PW / WFI Distribution Loops", "Clean Steam & Gas Lines", "Custom GMP SS Fabrication"],
+      "Orbital-welded PW, WFI, Pure Steam, and compressed air/process gas stainless distribution loops installed and qualified under Turnkey Projects and Utility CQV.",
+    applications: ["PW / WFI & Pure Steam Loops", "Dead-Leg & Slope IQ", "Compressed Air & Gas Drops"],
   },
 ];
-
-export const VALIDATION_DIVISIONS = [
-  {
-    id: "airflow-visualization",
-    title: "Airflow Visualization (Smoke Studies / AFVS)",
-    featured: true,
-    href: "/services/airflow-visualization",
-    summary:
-      "Static and dynamic airflow visualization studies demonstrating unidirectional protection, turbulence avoidance, and dead-zone checks across cleanrooms, LAF benches, RABS, and critical fill points.",
-  },
-  {
-    id: "hvac-cleanroom-validation",
-    title: "HVAC and Cleanroom Validation",
-    featured: true,
-    href: "/services/hvac-cleanroom-validation",
-    summary:
-      "HVAC and cleanroom qualification evaluating airflow velocity, ACH, differential pressure balancing, PAO/DOP HEPA integrity, non-viable particle classification, recovery, and temp/RH control.",
-  },
-  {
-    id: "csv",
-    title: "Computer System Validation (CSV)",
-    featured: true,
-    href: "/services/computer-system-validation",
-    summary:
-      "GAMP 5 risk-based validation for PLC-HMI, SCADA, EMS, BMS, LIMS, QMS, DMS, TMS, and ERP systems supporting 21 CFR Part 11, EU Annex 11, and ALCOA+ compliance.",
-  },
-  {
-    id: "temperature-mapping",
-    title: "Temperature Mapping",
-    featured: true,
-    href: "/services/temperature-mapping",
-    summary:
-      "Multi-point spatial temperature distribution studies across pharmaceutical warehouses, cold rooms, refrigerators, freezers, and controlled storage areas to identify hot and cold spots.",
-  },
-  {
-    id: "thermal-validation",
-    title: "Thermal Validation",
-    featured: true,
-    href: "/services/thermal-validation",
-    summary:
-      "Heat distribution and penetration studies for autoclaves, dry heat sterilizers, ovens, stability chambers, and thermal process equipment against approved cycle parameters.",
-  },
-  {
-    id: "compressed-air-gas-validation",
-    title: "Compressed Air and Gas Validation",
-    featured: true,
-    href: "/services/compressed-air-gas-validation",
-    summary:
-      "Point-of-use assessment of compressed air and process gases evaluating particulate matter, moisture/dew point, oil aerosol/vapor, and microbiological quality against defined limits.",
-  },
-  {
-    id: "commissioning-qualification-validation",
-    title: "CQV & Equipment Qualification (IQ/OQ/PQ)",
-    featured: false,
-    href: "/services/commissioning-qualification-validation",
-    summary:
-      "Commissioning, Design Qualification (DQ), Installation Qualification (IQ), Operational Qualification (OQ), and Performance Qualification (PQ) for GMP process and laboratory equipment.",
-  },
-  {
-    id: "utility-qualification",
-    title: "Utility Qualification",
-    featured: false,
-    href: "/services/utility-qualification",
-    summary:
-      "Qualification of critical pharmaceutical utilities including Purified Water (PW), Water for Injection (WFI), clean steam distribution, and point-of-use utility loops.",
-  },
-  {
-    id: "process-validation",
-    title: "Process Validation",
-    featured: false,
-    href: "/services/process-validation",
-    summary:
-      "Documented verification that manufacturing processes consistently meet predefined quality attributes across critical process parameters and batch evaluation.",
-  },
-  {
-    id: "cleaning-validation",
-    title: "Cleaning Validation",
-    featured: false,
-    href: "/services/cleaning-validation",
-    summary:
-      "Evaluating reproducibility and effectiveness of cleaning procedures via risk assessment, swab/rinse sampling plans, residue limit evaluation, and carryover documentation.",
-  },
-  {
-    id: "sterilization-validation",
-    title: "Sterilization Validation",
-    featured: false,
-    href: "/services/sterilization-validation",
-    summary:
-      "Protocol documentation, cycle parameter verification, and biological/physical indicator evaluation for autoclaves and SIP sterilization processes.",
-  },
-  {
-    id: "calibration",
-    title: "Calibration Services",
-    featured: false,
-    href: "/services/calibration",
-    summary:
-      "Instrument calibration support for temperature, humidity, pressure, differential pressure, and process sensors supporting ongoing GMP measurement reliability.",
-  },
-] as const;
-
-export const CSV_TECHNICAL_SCOPE = [
-  "CSV Master Plan & Validation Plan",
-  "URS, FRS, HDS & SDS Preparation",
-  "Risk & Impact Assessment",
-  "Functional Risk Assessment",
-  "Design Qualification & Configuration Review",
-  "IQ, OQ & PQ Protocols",
-  "PLC, HMI & SCADA Validation",
-  "EMS & BMS Software Validation",
-  "ERP, LIMS, QMS, DMS & TMS Validation",
-  "Audit Trail Verification",
-  "User Access & Security Verification",
-  "Backup & Restore Verification",
-  "Electronic Records & Electronic Signatures",
-  "Data Integrity (ALCOA+)",
-  "Deviation Handling",
-  "Validation Summary Report",
-  "Periodic Review & Revalidation",
-] as const;
-
-export const CSV_SYSTEMS_SUPPORTED = [
-  { code: "PLC-HMI", name: "Programmable Logic Controllers & Operator Panels" },
-  { code: "SCADA", name: "Supervisory Control & Data Acquisition" },
-  { code: "EMS", name: "Environmental Monitoring Systems" },
-  { code: "BMS", name: "Building Management Systems" },
-  { code: "LIMS", name: "Laboratory Information Management Systems" },
-  { code: "QMS", name: "Quality Management Systems" },
-  { code: "DMS", name: "Document Management Systems" },
-  { code: "TMS", name: "Training Management Systems" },
-  { code: "ERP", name: "Enterprise Resource Planning Systems" },
-] as const;
-
-export const SOFTWARE_SOLUTIONS = [
-  {
-    code: "DMS",
-    name: "Document Management System",
-    summary:
-      "Centralized controlled documentation workflow designed to streamline SOP lifecycles, traceable revisions, and role-based access.",
-    features: ["SOP Management", "Version Control", "Audit Trails", "Approval Workflow", "Secure Access"],
-  },
-  {
-    code: "QMS",
-    name: "Quality Management System",
-    summary:
-      "Structured quality event tracking supporting timely root-cause investigation, change assessment, and inspection readiness.",
-    features: ["CAPA Management", "Deviation Handling", "Change Control", "Audit Management", "Compliance Tracking"],
-  },
-  {
-    code: "TMS",
-    name: "Training Management System",
-    summary:
-      "Role-aligned GMP training management linking SOP revisions, personnel competency assignments, and verifiable training records.",
-    features: ["SOP & Training Content Management", "Version Control", "Audit Trails", "Approval Workflow", "Secure Access"],
-  },
-] as const;

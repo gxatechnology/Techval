@@ -109,10 +109,10 @@ export default function QualityCompliancePage() {
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <Link
-              href="/services/regulatory-compliance"
+              href="/services/gmp-support-services"
               className="inline-flex items-center gap-2 rounded-md border border-[#123B4A] bg-white px-5 py-3 text-sm font-semibold text-[#123B4A]"
             >
-              <span>Regulatory Consulting Services</span>
+              <span>GMP Support Services</span>
             </Link>
           </div>
         </div>
