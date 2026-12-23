@@ -1,7 +1,7 @@
 export const APPROVAL_FLAGS = {
   /**
-   * Governance gates for third-party authorizations and public credential seals.
-   * Set to true ONLY upon written client confirmation & supporting documentation.
+   * Internal governance gates. Do not expose status flags or unverified seals publicly.
+   * Enable ONLY upon written client confirmation & supporting evidence.
    */
   partnerLogosApproved: false,
   certificatesVerified: false,
@@ -15,13 +15,14 @@ export const COMPANY_INFO = {
   legalDisplayName: "Techval Services",
   shortName: "Techval",
   established: "2023",
+  teamExperience: "10–15 Years",
   tagline: "Where Technology Meets Trust.",
   positioning: "Complete Solutions for Pharmaceutical Excellence",
   subHeadline: "Validation. Qualification. Engineering. GMP Compliance.",
   summary:
-    "Techval™ Services was established in 2023 to provide pharmaceutical validation, qualification, engineering, and GMP compliance services to organizations operating in regulated life-sciences industries. Our team brings 10–15 years of industry experience, combining practical plant knowledge with structured documentation.",
+    "Established in 2023, Techval™ Services provides pharmaceutical validation, qualification, engineering, and GMP compliance support to regulated manufacturing organizations. Our specialists bring 10–15 years of combined domain experience across practical plant execution and inspection-ready documentation.",
   extendedSummary:
-    "We support clients across Airflow Visualization Studies (AFVS), Computer System Validation (CSV/CSA/PLC), Pure Steam Quality Testing (PSQT), Thermal Validation, Temperature Mapping, Compressed Air & Gases Testing, HVAC Qualification, CQV, GMP Support Services, and Turnkey Pharmaceutical Projects—aligned with applicable global regulatory expectations and client quality systems.",
+    "We support pharmaceutical, biotechnology, medical device, and healthcare facilities across Airflow Visualization Studies (AFVS), Computer System Validation (CSV/CSA/PLC), Pure Steam Quality Testing (PSQT), Thermal Validation, Temperature Mapping, Compressed Air & Gases Testing, HVAC Qualification, CQV, GMP Support Services, and Turnkey Pharmaceutical Projects.",
   website: "https://www.techval.in",
   websiteDisplay: "www.techval.in",
   phone: "+91 9759301333",
@@ -30,8 +31,8 @@ export const COMPANY_INFO = {
   whatsappUrl: "https://wa.me/919759301333",
   email: "infotechval3@gmail.com",
   emailHref: "mailto:infotechval3@gmail.com",
-  address: "1st Floor, 73 MIG, Avas Vikas, Rudrapur (UK) - 263153, India.",
-  shortLocation: "Rudrapur (UK) - 263153, India",
+  address: "1st Floor, 73 MIG, Avas Vikas, Rudrapur, Uttarakhand 263153, India",
+  shortLocation: "Rudrapur, Uttarakhand 263153, India",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=1st+Floor+73+MIG+Avas+Vikas+Rudrapur+Uttarakhand+263153+India",
   linkedinUrl: "https://www.linkedin.com/company/techval-services/",
@@ -46,39 +47,33 @@ export function buildWhatsAppLink(message: string): string {
 export interface CredentialItem {
   label: string;
   value: string;
-  brochureClaim: string;
-  verificationStatus: "verified-fact" | "pending-documentation";
   note: string;
 }
 
+/**
+ * Only publicly confirmed factual organizational details.
+ * Unverified registrations/certificates remain excluded from public pages.
+ */
 export const CREDENTIALS: CredentialItem[] = [
   {
     label: "Established",
     value: "2023",
-    brochureClaim: "Established 2023",
-    verificationStatus: "verified-fact",
-    note: "Year of establishment stated in the official Techval™ Services corporate profile.",
+    note: "Year of establishment of Techval™ Services.",
   },
   {
     label: "Team Experience",
     value: "10–15 Years",
-    brochureClaim: "10+ Years (10–15 years across engineering & validation team)",
-    verificationStatus: "verified-fact",
-    note: "Combined domain experience across pharmaceutical validation, qualification, engineering, and GMP compliance.",
+    note: "Combined specialist experience in pharmaceutical validation, qualification, and GMP compliance.",
   },
   {
-    label: "Quality Management",
-    value: "ISO 9001:2015",
-    brochureClaim: "ISO 9001:2015 (Corporate Profile Reference)",
-    verificationStatus: "pending-documentation",
-    note: "Referenced in corporate background materials; formal certificate copy and registration number remain pending verification prior to displaying certification seal artwork.",
+    label: "Core Delivery Focus",
+    value: "10 Practice Areas",
+    note: "AFVS, CSV/CSA/PLC, PSQT, Thermal, Mapping, Utility Gases, HVAC, CQV, GMP Support & Turnkey.",
   },
   {
-    label: "Business Registration",
-    value: "Udyam Registered",
-    brochureClaim: "Udyam Registered (Corporate Profile Reference)",
-    verificationStatus: "pending-documentation",
-    note: "Referenced in corporate background materials; Udyam registration certificate and number remain pending verification.",
+    label: "Headquarters",
+    value: "Rudrapur, Uttarakhand",
+    note: "Serving regulated pharmaceutical and life-sciences facilities across India.",
   },
 ];
 
@@ -100,9 +95,9 @@ export const INDUSTRIES: IndustrySector[] = [
     name: "Pharmaceuticals",
     shortTitle: "Pharmaceutical",
     image: "/assets/images/v3/pharma-industry.svg",
-    alt: "Illustrative visual: Indian pharmaceutical sterile manufacturing line with stainless process vessels and cleanroom partitions",
+    alt: "Conceptual engineering schematic: pharmaceutical sterile manufacturing facility layout",
     summary:
-      "End-to-end validation, HVAC qualification, airflow visualization, pure steam testing, thermal mapping, CSV/CSA/PLC, GMP support, and turnkey project execution across sterile formulations, OSD, and API facilities.",
+      "End-to-end validation, HVAC qualification, airflow visualization, pure steam quality testing, thermal mapping, CSV/CSA/PLC, GMP support, and turnkey project execution across sterile formulations, OSD, and API facilities.",
     subSegments: ["Sterile Formulations", "Oral Solid Dosage (OSD)", "API Manufacturing", "Quality Control Labs"],
     regulatoryFocus: ["FDA 21 CFR Part 11", "EU-GMP Annex 1 & 15", "WHO-GMP", "MHRA"],
     keyServices: [
@@ -116,8 +111,8 @@ export const INDUSTRIES: IndustrySector[] = [
     slug: "biotechnology",
     name: "Biotechnology",
     shortTitle: "Biotechnology",
-    image: "/assets/images/v3/biotech-industry.svg",
-    alt: "Illustrative visual: Modern Indian biotechnology bioprocess laboratory with stainless bioreactor skids and monitoring panels",
+    image: "/assets/images/v5/industry-biotechnology.webp",
+    alt: "Illustrative photograph: modern Indian biotechnology bioprocess laboratory with stainless bioreactor skids",
     summary:
       "Cleanroom qualification, pure steam quality testing (PSQT), thermal validation of bioreactors and autoclaves, CQV, cold storage temperature mapping, and GAMP 5 CSV/CSA support for biopharma operations.",
     subSegments: ["Biopharmaceuticals", "Upstream & Downstream Suites", "Biosafety Containment Labs", "Cold Chain Storage"],
@@ -134,7 +129,7 @@ export const INDUSTRIES: IndustrySector[] = [
     name: "Medical Devices",
     shortTitle: "Medical Devices",
     image: "/assets/images/v3/medical-device-industry.svg",
-    alt: "Illustrative visual: Controlled ISO-classified medical device assembly and inspection cleanroom in India",
+    alt: "Conceptual engineering schematic: ISO-classified medical device assembly and inspection cleanroom",
     summary:
       "ISO-classified cleanroom HVAC qualification, compressed air & medical gas testing, equipment CQV, thermal sterilization validation, and structured QMS/GMP support for medical device manufacturing.",
     subSegments: ["ISO Class 5–8 Assembly", "Sterilization & Autoclave Cycles", "QC Inspection Suites", "Controlled Warehousing"],
@@ -151,7 +146,7 @@ export const INDUSTRIES: IndustrySector[] = [
     name: "Hospitals & Healthcare",
     shortTitle: "Hospitals & Healthcare",
     image: "/assets/images/v3/healthcare-industry.svg",
-    alt: "Illustrative visual: Hospital sterile compounding pharmacy cleanroom corridor with pass-through boxes and HEPA ceiling",
+    alt: "Conceptual engineering schematic: sterile hospital compounding pharmacy and healthcare processing environment",
     summary:
       "Controlled sterile compounding areas, cleanroom HVAC validation, pure steam quality testing for hospital sterilizers, medical gas & compressed air testing, and vaccine/blood-bank temperature mapping.",
     subSegments: ["Sterile Compounding Suites", "Hospital CSSD & Autoclaves", "Vaccine & Blood Bank Cold Storage", "Research Laboratories"],
@@ -209,17 +204,12 @@ export const REGULATORY_FRAMEWORKS = [
   { code: "ALCOA+ Data Integrity", scope: "Attributable, legible, contemporaneous, original, accurate, complete, and auditable GxP data" },
 ] as const;
 
-export const BROCHURE_PARTNERS = [
-  { name: "Macleods", slug: "macleods", logoPath: "/assets/partners/macleods.png", sector: "Pharmaceuticals" },
-  { name: "Parrish Pharmaceutical", slug: "parrish", logoPath: "/assets/partners/parrish.jpg", sector: "Pharmaceuticals" },
-  { name: "Eurolife Healthcare", slug: "eurolife", logoPath: "/assets/partners/eurolife.jpg", sector: "Healthcare" },
-  { name: "Aarge Healthcraft", slug: "aarge", logoPath: "/assets/partners/aarge.jpg", sector: "Healthcare" },
-  { name: "Unoscott", slug: "unoscott", logoPath: "/assets/partners/unoscott.jpg", sector: "Pharmaceuticals" },
-  { name: "Zeon", slug: "zeon", logoPath: "/assets/partners/zeon.jpg", sector: "Nutraceuticals & Pharma" },
-  { name: "Puniska Injectables", slug: "puniska", logoPath: "/assets/partners/puniska.jpg", sector: "Sterile Injectables" },
-  { name: "Immaculé", slug: "immacule", logoPath: "/assets/partners/immacule.jpg", sector: "Pharmaceuticals" },
-  { name: "Norex", slug: "norex", logoPath: "/assets/partners/norex.jpg", sector: "Life Sciences" },
-  { name: "SaludCare", slug: "saludcare", logoPath: "/assets/partners/saludcare.png", sector: "Healthcare" },
-  { name: "Tirupati", slug: "tirupati", logoPath: "/assets/partners/tirupati.jpg", sector: "Pharmaceuticals" },
-  { name: "Riken", slug: "riken", logoPath: "/assets/partners/riken.jpg", sector: "Life Sciences" },
-] as const;
+/**
+ * Staged internally only; never rendered publicly unless APPROVAL_FLAGS.partnerLogosApproved is explicitly enabled.
+ */
+export const BROCHURE_PARTNERS: ReadonlyArray<{
+  name: string;
+  slug: string;
+  logoPath: string;
+  sector: string;
+}> = [];

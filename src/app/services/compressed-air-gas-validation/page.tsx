@@ -5,7 +5,7 @@ import { SpecializedValidationPage } from "@/components/SpecializedValidationPag
 
 const config = SPECIALIZED_VALIDATION_PAGES["compressed-air-gas-validation"];
 
-const CLEANSTEP_GAS_STREAMS = [
+const GAS_STREAMS_COVERED = [
   {
     gas: "Compressed Air",
     variants: "Clean Dry Air (CDA), Process Air & Instrument Air",
@@ -55,7 +55,7 @@ export default function CompressedAirGasValidationPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              {CLEANSTEP_GAS_STREAMS.map((item) => (
+              {GAS_STREAMS_COVERED.map((item) => (
                 <div
                   key={item.gas}
                   className="rounded-xl border border-[#D7E0E4] bg-white p-6 space-y-2.5"

@@ -32,7 +32,7 @@ export default function TurnkeyPharmaceuticalProjectsPage() {
   return (
     <ServicePageShell
       service={service}
-      serviceNumberOverride="10 / TURNKEY PHARMA PROJECTS"
+      serviceNumberOverride="TURNKEY PHARMA PROJECTS"
       overviewParagraphs={[
         "Techval™ Services delivers comprehensive turnkey execution for pharmaceutical, biopharmaceutical, medical device, and healthcare facilities—integrating project planning, cleanroom construction, HVAC & clean utilities, process equipment installation, PLC/SCADA automation, QC/microbiology laboratory setup, and CQV qualification under one coordinated team.",
         "Rather than splitting accountability across disconnected contractors, our engineering and validation specialists embed GMP compliance, cleanroom hygiene, and CSV readiness from concept layout through lifecycle requalification support.",

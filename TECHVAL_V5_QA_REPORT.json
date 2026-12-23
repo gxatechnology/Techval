@@ -1,0 +1,367 @@
+{
+  "public_route_count": 27,
+  "public_routes": [
+    {
+      "num": 1,
+      "path": "/",
+      "status": 200,
+      "title": "Techval\u2122 Services | Pharmaceutical Validation, CQV, GMP Support & Turnkey",
+      "meta_len": 290,
+      "h1": "Complete Solutions for Pharmaceutical Excellence",
+      "in_sitemap": true
+    },
+    {
+      "num": 2,
+      "path": "/about",
+      "status": 200,
+      "title": "About Us \u2014 Pharmaceutical Validation, CQV & GMP Compliance | Techval\u2122 Services",
+      "meta_len": 211,
+      "h1": "A Focused Technical Partner for Regulated Environments",
+      "in_sitemap": true
+    },
+    {
+      "num": 3,
+      "path": "/why-techval",
+      "status": 200,
+      "title": "Why Choose Techval \u2014 Six Core Execution Strengths | Techval\u2122 Services",
+      "meta_len": 223,
+      "h1": "Why Choose Techval\u2122 Services",
+      "in_sitemap": true
+    },
+    {
+      "num": 4,
+      "path": "/industries",
+      "status": 200,
+      "title": "Industries We Serve \u2014 Pharma, Biotech, Medical Devices & Healthcare | Techval\u2122 Services",
+      "meta_len": 241,
+      "h1": "Industries We Serve",
+      "in_sitemap": true
+    },
+    {
+      "num": 5,
+      "path": "/services",
+      "status": 200,
+      "title": "Services \u2014 Pharmaceutical Validation, CQV, GMP Support & Turnkey Projects | Techval\u2122 Services",
+      "meta_len": 287,
+      "h1": "Pharmaceutical Validation, CQV, GMP Support & Turnkey Services",
+      "in_sitemap": true
+    },
+    {
+      "num": 6,
+      "path": "/services/airflow-visualization",
+      "status": 200,
+      "title": "Airflow Visualization Studies (AFVS / Smoke Studies) \u2014 GMP Cleanrooms | Techval\u2122 Services",
+      "meta_len": 176,
+      "h1": "Airflow Visualization Studies (AFVS)",
+      "in_sitemap": true
+    },
+    {
+      "num": 7,
+      "path": "/services/computer-system-validation",
+      "status": 200,
+      "title": "Computer System Validation (CSV/CSA/PLC) \u2014 GAMP 5 & 21 CFR Part 11 | Techval\u2122 Services",
+      "meta_len": 188,
+      "h1": "Computer System Validation (CSV/CSA/PLC)",
+      "in_sitemap": true
+    },
+    {
+      "num": 8,
+      "path": "/services/pure-steam-quality-testing",
+      "status": 200,
+      "title": "Pure Steam Quality Testing (PSQT) \u2014 EN 285 & HTM 01-01 | Techval\u2122 Services",
+      "meta_len": 196,
+      "h1": "Pure Steam Quality Testing (PSQT)",
+      "in_sitemap": true
+    },
+    {
+      "num": 9,
+      "path": "/services/thermal-validation",
+      "status": 200,
+      "title": "Thermal Validation Services \u2014 Autoclaves, Ovens, Tunnels & Chambers | Techval\u2122 Services",
+      "meta_len": 174,
+      "h1": "Thermal Validation",
+      "in_sitemap": true
+    },
+    {
+      "num": 10,
+      "path": "/services/temperature-mapping",
+      "status": 200,
+      "title": "Warehouse & Cold Room Temperature Mapping Services \u2014 WHO TRS 961 | Techval\u2122 Services",
+      "meta_len": 183,
+      "h1": "Temperature Mapping (Thermal Mapping)",
+      "in_sitemap": true
+    },
+    {
+      "num": 11,
+      "path": "/services/compressed-air-gas-validation",
+      "status": 200,
+      "title": "Compressed Air, Nitrogen & Process Gas Testing Services \u2014 ISO 8573 | Techval\u2122 Services",
+      "meta_len": 187,
+      "h1": "Compressed Air & Gases Testing",
+      "in_sitemap": true
+    },
+    {
+      "num": 12,
+      "path": "/services/hvac-cleanroom-validation",
+      "status": 200,
+      "title": "HVAC Validation & Qualification Services \u2014 ISO 14644 & EU GMP | Techval\u2122 Services",
+      "meta_len": 172,
+      "h1": "HVAC Validation & Qualification",
+      "in_sitemap": true
+    },
+    {
+      "num": 13,
+      "path": "/services/commissioning-qualification-validation",
+      "status": 200,
+      "title": "CQV Services \u2014 Facilities, Clean Utilities, Process & Lab Equipment | Techval\u2122 Services",
+      "meta_len": 180,
+      "h1": "Commissioning, Qualification & Validation (CQV)",
+      "in_sitemap": true
+    },
+    {
+      "num": 14,
+      "path": "/services/gmp-support-services",
+      "status": 200,
+      "title": "GMP Support Services \u2014 Pharma Consulting, Training & Third-Party Audits | Techval\u2122 Services",
+      "meta_len": 188,
+      "h1": "GMP Support Services",
+      "in_sitemap": true
+    },
+    {
+      "num": 15,
+      "path": "/services/turnkey-pharmaceutical-projects",
+      "status": 200,
+      "title": "Turnkey Pharmaceutical Projects \u2014 End-to-End Engineering & Compliance | Techval\u2122 Services",
+      "meta_len": 186,
+      "h1": "Turnkey Pharmaceutical Projects",
+      "in_sitemap": true
+    },
+    {
+      "num": 16,
+      "path": "/projects",
+      "status": 200,
+      "title": "Project Capabilities \u2014 Engineering & Validation Delivery Model | Techval\u2122 Services",
+      "meta_len": 202,
+      "h1": "Project Capabilities",
+      "in_sitemap": true
+    },
+    {
+      "num": 17,
+      "path": "/quality-compliance",
+      "status": 200,
+      "title": "Quality and Compliance \u2014 GMP, GAMP 5 & Data Integrity Alignment | Techval\u2122 Services",
+      "meta_len": 173,
+      "h1": "Quality & Regulatory Compliance Alignment",
+      "in_sitemap": true
+    },
+    {
+      "num": 18,
+      "path": "/company-brochure",
+      "status": 200,
+      "title": "Company Profile & Brochure (PDF Download) | Techval\u2122 Services",
+      "meta_len": 251,
+      "h1": "Company Profile & Brochure",
+      "in_sitemap": true
+    },
+    {
+      "num": 19,
+      "path": "/careers",
+      "status": 200,
+      "title": "Careers \u2014 Join Our Engineering & Validation Team | Techval\u2122 Services",
+      "meta_len": 176,
+      "h1": "Careers at Techval\u2122 Services",
+      "in_sitemap": true
+    },
+    {
+      "num": 20,
+      "path": "/insights",
+      "status": 200,
+      "title": "Blog and Insights \u2014 Pharmaceutical Validation & GMP Technical Briefs | Techval\u2122 Services",
+      "meta_len": 195,
+      "h1": "Engineering & Compliance Insights",
+      "in_sitemap": true
+    },
+    {
+      "num": 21,
+      "path": "/insights/gamp-5-risk-based-csv-for-plc-scada-systems",
+      "status": 200,
+      "title": "Risk-Based Computer System Validation (CSV/CSA/PLC) for SCADA & GxP Environments | Techval\u2122 Services",
+      "meta_len": 172,
+      "h1": "Risk-Based Computer System Validation (CSV/CSA/PLC) for SCADA & GxP Environments",
+      "in_sitemap": true
+    },
+    {
+      "num": 22,
+      "path": "/insights/hvac-cleanroom-qualification-and-smoke-studies",
+      "status": 200,
+      "title": "Integrating HVAC Qualification with Airflow Visualization (Smoke Studies) in GMP Suites | Techval\u2122 Services",
+      "meta_len": 153,
+      "h1": "Integrating HVAC Qualification with Airflow Visualization (Smoke Studies) in GMP Suites",
+      "in_sitemap": true
+    },
+    {
+      "num": 23,
+      "path": "/insights/alcoa-plus-data-integrity-audit-readiness",
+      "status": 200,
+      "title": "Operationalizing ALCOA+ Data Integrity Across Hybrid and Electronic Quality Systems | Techval\u2122 Services",
+      "meta_len": 170,
+      "h1": "Operationalizing ALCOA+ Data Integrity Across Hybrid and Electronic Quality Systems",
+      "in_sitemap": true
+    },
+    {
+      "num": 24,
+      "path": "/insights/thermal-mapping-warehouses-and-cold-chains",
+      "status": 200,
+      "title": "Best Practices for Warehouse Temperature Mapping and Cold Storage Qualification | Techval\u2122 Services",
+      "meta_len": 164,
+      "h1": "Best Practices for Warehouse Temperature Mapping and Cold Storage Qualification",
+      "in_sitemap": true
+    },
+    {
+      "num": 25,
+      "path": "/contact",
+      "status": 200,
+      "title": "Contact Us \u2014 Rudrapur Office, Phone, WhatsApp & Email | Techval\u2122 Services",
+      "meta_len": 175,
+      "h1": "Contact Techval\u2122 Services",
+      "in_sitemap": true
+    },
+    {
+      "num": 26,
+      "path": "/request-quote",
+      "status": 200,
+      "title": "Request a Quote \u2014 Technical Proposal & Consultation | Techval\u2122 Services",
+      "meta_len": 195,
+      "h1": "Request a Technical Quotation",
+      "in_sitemap": true
+    },
+    {
+      "num": 27,
+      "path": "/privacy-terms",
+      "status": 200,
+      "title": "Privacy Policy and Terms of Use | Techval\u2122 Services",
+      "meta_len": 130,
+      "h1": "Privacy Policy & Terms of Use",
+      "in_sitemap": true
+    }
+  ],
+  "redirect_routes": [
+    {
+      "from": "/certifications",
+      "expected": "/quality-compliance",
+      "landed": "/quality-compliance",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "from": "/clients-partners",
+      "expected": "/about",
+      "landed": "/about",
+      "status": 200,
+      "ok": true
+    }
+  ],
+  "removed_routes_check": [
+    {
+      "path": "/services/digital-marketing",
+      "status": 404
+    },
+    {
+      "path": "/services/interior-workspace",
+      "status": 404
+    },
+    {
+      "path": "/services/epoxy-flooring-waterproofing",
+      "status": 404
+    },
+    {
+      "path": "/services/engineering-it",
+      "status": 404
+    },
+    {
+      "path": "/services/pharmaceutical-software",
+      "status": 404
+    },
+    {
+      "path": "/services/pharmaceutical-equipment",
+      "status": 404
+    },
+    {
+      "path": "/services/validation-qualification",
+      "status": 404
+    },
+    {
+      "path": "/services/regulatory-compliance",
+      "status": 404
+    },
+    {
+      "path": "/services/utility-qualification",
+      "status": 404
+    },
+    {
+      "path": "/services/process-validation",
+      "status": 404
+    },
+    {
+      "path": "/services/cleaning-validation",
+      "status": 404
+    },
+    {
+      "path": "/services/sterilization-validation",
+      "status": 404
+    },
+    {
+      "path": "/services/calibration",
+      "status": 404
+    },
+    {
+      "path": "/preview/pure-steam-quality-testing",
+      "status": 404
+    }
+  ],
+  "viewport_overflows": [],
+  "broken_images": [],
+  "broken_links": [],
+  "forbidden_hits": [],
+  "duplicate_titles": {},
+  "technical_endpoints": {
+    "sitemap_status": 200,
+    "sitemap_url_count": 27,
+    "sitemap_matches_public": true,
+    "robots_status": 200,
+    "favicon_status": 200,
+    "api_get_status": 405,
+    "api_invalid_post_status": 422,
+    "api_valid_post_status": 202,
+    "api_valid_post_body": {
+      "ok": true,
+      "emailDelivered": false,
+      "integrationStatus": "pending_smtp_configuration",
+      "message": "Enquiry validated on server, but SMTP credentials are not configured in this environment."
+    },
+    "brochure_pdf_status": 200,
+    "brochure_pdf_bytes": 3577199,
+    "custom_404_status": 404
+  },
+  "mega_menu_pointer_qa": {
+    "mega_opened_on_hover": true,
+    "stays_open_at_first_link": true,
+    "stays_open_at_middle_link": true,
+    "stays_open_diagonal_col2": true,
+    "stays_open_diagonal_col3": true,
+    "navigated_from_hover_url": "/services/turnkey-pharmaceutical-projects",
+    "resources_hover_open": true,
+    "resources_stays_open": true,
+    "resources_closed_after_esc": true,
+    "focused_after_esc": "Resources"
+  },
+  "interactive": {
+    "tm_search_matched": true,
+    "quote_prefill_value": "Pure Steam Quality Testing (PSQT)",
+    "client_validation_caught": true,
+    "mobile_contact_bar_visible": true,
+    "mobile_drawer_visible": true
+  },
+  "page_errors": [],
+  "console_errors": []
+}

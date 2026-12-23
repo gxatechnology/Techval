@@ -35,18 +35,18 @@ export const SPECIALIZED_VALIDATION_PAGES: Record<string, SpecializedValidationC
   "airflow-visualization": {
     slug: "airflow-visualization",
     href: "/services/airflow-visualization",
-    badgeCode: "01 / AFVS • SMOKE STUDY",
+    badgeCode: "AFVS • SMOKE STUDY",
     title: "Airflow Visualization Studies (AFVS)",
     tagline: "Visualizing Airflow. Ensuring First-Air Product Protection.",
     metaTitle: "Airflow Visualization Studies (AFVS / Smoke Studies) — GMP Cleanrooms",
     metaDescription:
       "Static and dynamic Airflow Visualization Studies (AFVS) in India for Grade A–D cleanrooms, sterile filling lines, RABS, isolators, LAF, BSCs, dispensing booths, and pass boxes.",
-    heroImage: "/assets/images/v3/airflow-smoke-study.svg",
+    heroImage: "/assets/images/v5/service-afvs.webp",
     heroAlt:
-      "Illustrative schematic: Cleanroom airflow visualization tracer fog test inside an ISO laminar airflow hood",
+      "Illustrative photograph: Indian cleanroom engineer conducting a controlled unidirectional airflow visualization smoke study at a sterile Grade A workstation",
     supportingImage: "/assets/images/v3/afvs-detail.svg",
     supportingAlt:
-      "Illustrative schematic: Unidirectional cleanroom airflow visualization pattern across sterile filling zone",
+      "Conceptual engineering schematic: Unidirectional cleanroom airflow visualization pattern across sterile filling zone",
     isIllustrativePeople: true,
     diagramType: "pressure-cascade",
     whatAndWhy: [
@@ -131,19 +131,19 @@ export const SPECIALIZED_VALIDATION_PAGES: Record<string, SpecializedValidationC
   "pure-steam-quality-testing": {
     slug: "pure-steam-quality-testing",
     href: "/services/pure-steam-quality-testing",
-    badgeCode: "03 / PSQT • PURE STEAM",
+    badgeCode: "PSQT • PURE STEAM",
     title: "Pure Steam Quality Testing (PSQT)",
     tagline: "Non-Condensable Gas, Dryness Fraction & Degree of Superheat Verification",
     metaTitle: "Pure Steam Quality Testing (PSQT) — EN 285 & HTM 01-01",
     metaDescription:
       "Pure Steam Quality Testing (PSQT) in India per EN 285 and HTM 2010 / HTM 01-01: Non-Condensable Gas (NCG), Dryness Fraction, and Degree of Superheat for SIP, autoclaves, and pure steam generators.",
-    heroImage: "/assets/images/v3/pure-steam-quality.svg",
+    heroImage: "/assets/images/v5/service-psqt.webp",
     heroAlt:
-      "Conceptual engineering schematic: Pure Steam Quality Testing point-of-use sampling for NCG, dryness fraction, and superheat",
+      "Illustrative photograph: Indian utility validation engineer inspecting a stainless steel pure steam quality condenser test kit connected to a clean steam header",
     supportingImage: "/assets/images/v3/eq-cip-sip.svg",
     supportingAlt:
       "Conceptual engineering schematic: Pharmaceutical clean steam and SIP distribution skid",
-    isIllustrativePeople: false,
+    isIllustrativePeople: true,
     diagramType: "utility-loop",
     whatAndWhy: [
       "Pure Steam Quality Testing (PSQT) establishes documented physical verification that clean/pure steam feeding sterilizers, autoclaves, and SIP loops contains minimal non-condensable gases, proper moisture saturation (dryness), and safe superheat limits.",
@@ -223,15 +223,15 @@ export const SPECIALIZED_VALIDATION_PAGES: Record<string, SpecializedValidationC
   "thermal-validation": {
     slug: "thermal-validation",
     href: "/services/thermal-validation",
-    badgeCode: "04 / THERMAL VALIDATION",
+    badgeCode: "THERMAL VALIDATION",
     title: "Thermal Validation",
     tagline: "Heat Distribution, Heat Penetration & F₀ Lethality Verification",
     metaTitle: "Thermal Validation Services — Autoclaves, Ovens, Tunnels & Chambers",
     metaDescription:
       "Pharmaceutical thermal validation for steam autoclaves, dry heat sterilizers, depyrogenation tunnels, ovens, stability chambers, incubators, refrigerators, and deep freezers.",
-    heroImage: "/assets/images/v3/thermal-validation.svg",
+    heroImage: "/assets/images/v5/service-thermal.webp",
     heroAlt:
-      "Illustrative schematic: Indian validation engineer inspecting thermal probe leads on a pharmaceutical steam autoclave",
+      "Illustrative photograph: Indian validation specialist inspecting calibrated thermocouple feedthrough leads on a stainless pharmaceutical steam autoclave",
     supportingImage: "/assets/images/v3/eq-sterile-vessels.svg",
     supportingAlt:
       "Conceptual engineering schematic: Sanitary stainless pharmaceutical chamber and vessels prepared for thermal qualification",
@@ -316,19 +316,19 @@ export const SPECIALIZED_VALIDATION_PAGES: Record<string, SpecializedValidationC
   "temperature-mapping": {
     slug: "temperature-mapping",
     href: "/services/temperature-mapping",
-    badgeCode: "05 / TEMPERATURE MAPPING",
+    badgeCode: "TEMPERATURE MAPPING",
     title: "Temperature Mapping (Thermal Mapping)",
     tagline: "Ensure Product Quality with Reliable 3D Thermal Mapping Solutions",
     metaTitle: "Warehouse & Cold Room Temperature Mapping Services — WHO TRS 961",
     metaDescription:
       "Multi-point pharmaceutical Temperature Mapping (Thermal Mapping) for warehouses, cold storage, controlled chambers, vaccine storage, blood banks, clinical trial stores, and transport.",
-    heroImage: "/assets/images/v3/temperature-mapping.svg",
+    heroImage: "/assets/images/v5/service-temperature-mapping.webp",
     heroAlt:
-      "Illustrative schematic: Pharmaceutical cold storage warehouse shelving equipped with distributed temperature data loggers",
+      "Illustrative photograph: Indian validation technician placing a wireless calibrated temperature data logger on a cold-storage pharmaceutical warehouse rack",
     supportingImage: "/assets/images/v3/thermal-mapping-detail.svg",
     supportingAlt:
-      "Illustrative schematic: Calibrated temperature data loggers positioned across storage racking",
-    isIllustrativePeople: false,
+      "Conceptual engineering schematic: Calibrated temperature data loggers positioned across storage racking",
+    isIllustrativePeople: true,
     diagramType: "logger-grid",
     whatAndWhy: [
       "Temperature Mapping (Thermal Mapping) evaluates 3D spatial temperature—and relative humidity where scoped—across pharmaceutical storage environments, cold rooms, vaccine/blood bank vaults, laboratory stores, and distribution stages.",
@@ -409,18 +409,18 @@ export const SPECIALIZED_VALIDATION_PAGES: Record<string, SpecializedValidationC
   "compressed-air-gas-validation": {
     slug: "compressed-air-gas-validation",
     href: "/services/compressed-air-gas-validation",
-    badgeCode: "06 / COMPRESSED AIR & GASES",
+    badgeCode: "COMPRESSED AIR & GASES",
     title: "Compressed Air & Gases Testing",
     tagline: "Ensuring Clean, Compliant & Contamination-Free Utility Gases",
     metaTitle: "Compressed Air, Nitrogen & Process Gas Testing Services — ISO 8573",
     metaDescription:
       "GMP Compressed Air, Nitrogen (N₂), Oxygen (O₂), Carbon Dioxide (CO₂), CDA, Process Air, Instrument Air & Medical Gases testing: particles, oil aerosol/vapor, dew point & microbial checks.",
-    heroImage: "/assets/images/v3/compressed-air-gas.svg",
+    heroImage: "/assets/images/v5/service-compressed-air-gas.webp",
     heroAlt:
-      "Illustrative schematic: Point-of-use pharmaceutical compressed air and Nitrogen gas testing manifold",
+      "Illustrative photograph: Indian validation engineer sampling Nitrogen (N2) and Clean Dry Air (CDA) drop valves using a stainless steel clean-gas manifold and meter",
     supportingImage: "/assets/images/v3/compressed-air-detail.svg",
     supportingAlt:
-      "Illustrative schematic: Clean point-of-use utility gas quality sampling manifold arrangement",
+      "Conceptual engineering schematic: Clean point-of-use utility gas quality sampling manifold arrangement",
     isIllustrativePeople: true,
     diagramType: "gas-sampling",
     whatAndWhy: [
@@ -502,18 +502,18 @@ export const SPECIALIZED_VALIDATION_PAGES: Record<string, SpecializedValidationC
   "hvac-cleanroom-validation": {
     slug: "hvac-cleanroom-validation",
     href: "/services/hvac-cleanroom-validation",
-    badgeCode: "07 / HVAC VALIDATION",
+    badgeCode: "HVAC VALIDATION",
     title: "HVAC Validation & Qualification",
     tagline: "ISO Class 5–9 Cleanroom Qualification, Filter Integrity & Balancing",
     metaTitle: "HVAC Validation & Qualification Services — ISO 14644 & EU GMP",
     metaDescription:
       "Pharmaceutical HVAC Validation & Qualification (IQ/OQ/PQ): air velocity, ACPH, PAO/DOP HEPA integrity, pressure balancing, particle count, recovery, temp/RH, light & sound.",
-    heroImage: "/assets/images/v3/hvac-cleanroom.svg",
+    heroImage: "/assets/images/v5/service-hvac.webp",
     heroAlt:
-      "Illustrative schematic: Gowned technician measuring airflow below a cleanroom terminal HEPA diffuser",
+      "Illustrative photograph: Gowned Indian HVAC validation technician measuring airflow velocity beneath a ceiling HEPA swirl diffuser with laser particle counter nearby",
     supportingImage: "/assets/images/v3/hvac-detail.svg",
     supportingAlt:
-      "Illustrative schematic: Controlled cleanroom HVAC metrology testing inside a GMP suite",
+      "Conceptual engineering schematic: Controlled cleanroom HVAC metrology testing inside a GMP suite",
     isIllustrativePeople: true,
     diagramType: "pressure-cascade",
     whatAndWhy: [
@@ -576,7 +576,7 @@ export const SPECIALIZED_VALIDATION_PAGES: Record<string, SpecializedValidationC
     ],
     faqs: [
       {
-        question: "Which tests are included in Cleanstep-aligned HVAC Validation?",
+        question: "Which tests are included in HVAC Validation & Qualification?",
         answer:
           "HVAC qualification includes IQ/OQ/PQ, air velocity, ACPH calculation, PAO/DOP HEPA integrity testing, static and dynamic non-viable particle counts, area pressure balancing, recovery time, temp/RH verification, airflow direction/smoke studies, noise level, and illumination checks.",
       },
@@ -596,18 +596,18 @@ export const SPECIALIZED_VALIDATION_PAGES: Record<string, SpecializedValidationC
   "commissioning-qualification-validation": {
     slug: "commissioning-qualification-validation",
     href: "/services/commissioning-qualification-validation",
-    badgeCode: "08 / CQV • FACILITIES, UTILITIES & EQUIPMENT",
+    badgeCode: "CQV • FACILITIES, UTILITIES & EQUIPMENT",
     title: "Commissioning, Qualification & Validation (CQV)",
     tagline: "DQ, FAT/SAT, IQ, OQ & PQ Across Facilities, Utilities, Process & Lab Equipment",
     metaTitle: "CQV Services — Facilities, Clean Utilities, Process & Lab Equipment",
     metaDescription:
       "Commissioning, Qualification & Validation (CQV) for cleanrooms, PW/WFI/Pure Steam/gas utilities, pharma process & containment equipment, QC lab instruments & vent filter integrity.",
-    heroImage: "/assets/images/v3/cqv-equipment.svg",
+    heroImage: "/assets/images/v5/service-cqv.webp",
     heroAlt:
-      "Illustrative schematic: Validation engineer reviewing IQ/OQ checklist beside stainless pharmaceutical vessels",
+      "Illustrative photograph: Indian validation engineers inspecting a sanitary SS316L pharmaceutical process vessel skid and qualification documentation",
     supportingImage: "/assets/images/v3/equipment-supply.svg",
     supportingAlt:
-      "Illustrative schematic: Cleanroom containment and sanitary stainless steel pharmaceutical process equipment",
+      "Conceptual engineering schematic: Cleanroom containment and sanitary stainless steel pharmaceutical process equipment",
     isIllustrativePeople: true,
     diagramType: "cqv-vmodel",
     whatAndWhy: [

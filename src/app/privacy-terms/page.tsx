@@ -58,10 +58,10 @@ export default function PrivacyTermsPage() {
 
           <div className="space-y-3">
             <h2 className="font-heading text-xl font-bold text-[#20282D]">
-              4. Third-Party Organizations & Brand References
+              4. Trademarks &amp; Regulatory References
             </h2>
             <p>
-              Any reference to organizations listed in prior corporate brochures reflects historical capabilities and does not imply unauthorized OEM dealership, endorsement, or certification beyond written agreements.
+              References to regulatory standards (such as FDA, EU-GMP, WHO-GMP, GAMP® 5, EN 285, HTM 01-01, or ISO standards) denote industry reference frameworks only and remain the property of their respective standards organizations.
             </p>
           </div>
 

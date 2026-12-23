@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -21,10 +21,8 @@ import { APPROVED_SERVICES } from "@/data/services";
 
 const RESOURCE_LINKS = [
   { label: "Why Choose Techval", href: "/why-techval", desc: "Six pillars of engineering & compliance execution" },
-  { label: "Quality & Compliance", href: "/quality-compliance", desc: "GAMP 5, ALCOA+, 21 CFR Part 11 & GMP alignment" },
-  { label: "Certifications & Registrations", href: "/certifications", desc: "ISO 9001:2015, Udyam & verification status" },
-  { label: "Clients & Core Partners", href: "/clients-partners", desc: "Brochure-listed organizations & authorization posture" },
-  { label: "Company Brochure (PDF)", href: "/company-brochure", desc: "Preview or download the official brochure" },
+  { label: "Quality & Compliance", href: "/quality-compliance", desc: "GAMP 5, ALCOA+, 21 CFR Part 11 & GMP frameworks" },
+  { label: "Company Brochure (PDF)", href: "/company-brochure", desc: "View or download the corporate capabilities PDF" },
   { label: "Insights & Technical Briefs", href: "/insights", desc: "CSV/CSA, HVAC smoke studies, ALCOA+ & thermal mapping" },
   { label: "Careers", href: "/careers", desc: "Validation & engineering career enquiries" },
 ];
@@ -47,8 +45,13 @@ export function SiteHeader() {
   const mobileOpen = activeMenu === "mobile";
 
   const headerRef = useRef<HTMLElement>(null);
-  const servicesOpenedByHover = useRef<boolean>(false);
-  const resourcesOpenedByHover = useRef<boolean>(false);
+  const servicesContainerRef = useRef<HTMLDivElement>(null);
+  const resourcesContainerRef = useRef<HTMLDivElement>(null);
+  const servicesTriggerRef = useRef<HTMLButtonElement>(null);
+  const resourcesTriggerRef = useRef<HTMLButtonElement>(null);
+
+  const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const openedByHoverRef = useRef<OpenMenu>(null);
 
   const validationTestingServices = APPROVED_SERVICES.filter(
     (s) => s.group === "validation-testing"
@@ -57,24 +60,67 @@ export function SiteHeader() {
     (s) => s.group === "cqv-gmp-turnkey"
   );
 
+  const cancelPendingClose = useCallback(() => {
+    if (closeTimerRef.current) {
+      clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+  }, []);
+
+  const closeAllMenus = useCallback(() => {
+    cancelPendingClose();
+    openedByHoverRef.current = null;
+    setMenuState({ menu: null, path: pathname });
+  }, [cancelPendingClose, pathname]);
+
+  const scheduleClose = useCallback(() => {
+    cancelPendingClose();
+    closeTimerRef.current = setTimeout(() => {
+      openedByHoverRef.current = null;
+      setMenuState((prev) =>
+        prev.menu === "mobile" ? prev : { menu: null, path: pathname }
+      );
+    }, 260);
+  }, [cancelPendingClose, pathname]);
+
+  const openMenu = useCallback(
+    (target: "services" | "resources", viaHover: boolean) => {
+      cancelPendingClose();
+      openedByHoverRef.current = viaHover ? target : null;
+      setMenuState({ menu: target, path: pathname });
+    },
+    [cancelPendingClose, pathname]
+  );
+
+  // Clean up timer on unmount / route change
   useEffect(() => {
-    function handleOutside(e: MouseEvent) {
+    return () => cancelPendingClose();
+  }, [cancelPendingClose, pathname]);
+
+  useEffect(() => {
+    function handleOutsideClick(e: MouseEvent) {
       if (headerRef.current && !headerRef.current.contains(e.target as Node)) {
-        setMenuState({ menu: null, path: pathname });
+        closeAllMenus();
       }
     }
-    function handleKey(e: KeyboardEvent) {
+    function handleKeyDown(e: KeyboardEvent) {
       if (e.key === "Escape") {
-        setMenuState({ menu: null, path: pathname });
+        const current = activeMenu;
+        closeAllMenus();
+        if (current === "services") {
+          servicesTriggerRef.current?.focus();
+        } else if (current === "resources") {
+          resourcesTriggerRef.current?.focus();
+        }
       }
     }
-    document.addEventListener("mousedown", handleOutside);
-    document.addEventListener("keydown", handleKey);
+    document.addEventListener("mousedown", handleOutsideClick);
+    document.addEventListener("keydown", handleKeyDown);
     return () => {
-      document.removeEventListener("mousedown", handleOutside);
-      document.removeEventListener("keydown", handleKey);
+      document.removeEventListener("mousedown", handleOutsideClick);
+      document.removeEventListener("keydown", handleKeyDown);
     };
-  }, [pathname]);
+  }, [activeMenu, closeAllMenus]);
 
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/";
@@ -82,7 +128,7 @@ export function SiteHeader() {
   };
 
   return (
-    <header ref={headerRef} className="sticky top-0 z-50 w-full bg-white shadow-xs">
+    <header ref={headerRef} className="sticky top-0 z-50 w-full bg-white shadow-xs relative">
       {/* Top Contact Strip */}
       <div className="bg-[#0A1A29] text-white/90 border-b border-white/10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2 text-xs">
@@ -180,35 +226,48 @@ export function SiteHeader() {
               About Us
             </Link>
 
-            {/* Strict 10-Service Mega Menu */}
+            {/* Services Trigger (Continuous interactive hover + keyboard disclosure) */}
             <div
-              className="relative"
-              onMouseEnter={() => {
-                if (!servicesOpen) servicesOpenedByHover.current = true;
-                setMenuState({ menu: "services", path: pathname });
-              }}
-              onMouseLeave={() => {
-                servicesOpenedByHover.current = false;
-                setMenuState({ menu: null, path: pathname });
+              ref={servicesContainerRef}
+              className="flex items-center"
+              onMouseEnter={() => openMenu("services", true)}
+              onMouseLeave={scheduleClose}
+              onFocusCapture={() => cancelPendingClose()}
+              onBlurCapture={(e) => {
+                const nextFocus = e.relatedTarget as Node | null;
+                if (
+                  servicesOpen &&
+                  nextFocus &&
+                  headerRef.current?.contains(nextFocus) &&
+                  !servicesContainerRef.current?.contains(nextFocus)
+                ) {
+                  // Focus moved to another header item outside Services mega-menu region
+                  const megaPanel = document.getElementById("desktop-services-megamenu");
+                  if (!megaPanel || !megaPanel.contains(nextFocus)) {
+                    closeAllMenus();
+                  }
+                }
               }}
             >
               <button
+                ref={servicesTriggerRef}
                 type="button"
                 aria-expanded={servicesOpen}
+                aria-controls="desktop-services-megamenu"
                 aria-haspopup="true"
                 onClick={() => {
-                  if (servicesOpen && servicesOpenedByHover.current) {
-                    servicesOpenedByHover.current = false;
+                  if (servicesOpen && openedByHoverRef.current === "services") {
+                    openedByHoverRef.current = null;
                     return;
                   }
-                  servicesOpenedByHover.current = false;
-                  setMenuState({
-                    menu: servicesOpen ? null : "services",
-                    path: pathname,
-                  });
+                  if (servicesOpen) {
+                    closeAllMenus();
+                  } else {
+                    openMenu("services", false);
+                  }
                 }}
                 className={`inline-flex items-center gap-1 px-3 py-2 text-sm font-medium rounded-md transition-colors cursor-pointer ${
-                  isActive("/services")
+                  servicesOpen || isActive("/services")
                     ? "text-[#066652] bg-[#EAF6F3]"
                     : "text-[#18222C] hover:text-[#075985] hover:bg-[#F4F7F8]"
                 }`}
@@ -221,122 +280,6 @@ export function SiteHeader() {
                   aria-hidden="true"
                 />
               </button>
-
-              {servicesOpen && (
-                <div className="fixed left-0 right-0 top-[92px] pt-3 z-50 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                  <div className="bg-white border border-[#D7E0E4] rounded-xl shadow-2xl overflow-hidden grid grid-cols-12">
-                    {/* Col 1: Core Validation & Testing Services (01–07) */}
-                    <div className="col-span-5 p-6 bg-white border-r border-[#D7E0E4]">
-                      <div className="flex items-center justify-between border-b border-[#D7E0E4] pb-2.5 mb-3">
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#087F66]">
-                          Validation & Utility Testing (01–07)
-                        </span>
-                        <Link
-                          href="/services"
-                          className="text-xs font-semibold text-[#075985] hover:underline"
-                        >
-                          All 10 Services
-                        </Link>
-                      </div>
-                      <div className="space-y-1.5">
-                        {validationTestingServices.map((svc) => (
-                          <Link
-                            key={svc.id}
-                            href={svc.href}
-                            className={`flex items-start justify-between gap-2 rounded-md px-3 py-2 transition-colors ${
-                              pathname === svc.href
-                                ? "bg-[#EAF6F3] text-[#066652]"
-                                : "hover:bg-[#F4F7F8] text-[#18222C]"
-                            }`}
-                          >
-                            <div>
-                              <div className="text-xs font-semibold">{svc.title}</div>
-                              <div className="text-[11px] text-[#475569] line-clamp-1">{svc.tagline}</div>
-                            </div>
-                            <span className="font-mono text-[10px] font-bold text-[#075985] shrink-0 pt-0.5">
-                              {svc.number}
-                            </span>
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-
-                    {/* Col 2: CQV, GMP Support & Turnkey Pharma Projects (08–10) */}
-                    <div className="col-span-4 p-6 bg-[#F4F7F8]/60 border-r border-[#D7E0E4] flex flex-col justify-between">
-                      <div>
-                        <div className="flex items-center justify-between border-b border-[#D7E0E4] pb-2.5 mb-3">
-                          <span className="text-[11px] font-bold uppercase tracking-wider text-[#075985]">
-                            CQV, GMP Support & Turnkey (08–10)
-                          </span>
-                          <Link
-                            href="/services"
-                            className="text-xs font-semibold text-[#087F66] hover:underline inline-flex items-center gap-1"
-                          >
-                            Directory <ArrowRight className="h-3 w-3" />
-                          </Link>
-                        </div>
-                        <div className="space-y-2.5">
-                          {cqvTurnkeyServices.map((svc) => (
-                            <Link
-                              key={svc.id}
-                              href={svc.href}
-                              className={`block rounded-lg border p-3.5 transition-colors ${
-                                pathname === svc.href
-                                  ? "bg-[#EAF6F3] border-[#087F66] text-[#066652]"
-                                  : "bg-white border-[#D7E0E4] hover:border-[#075985] text-[#18222C]"
-                              }`}
-                            >
-                              <div className="flex items-center justify-between gap-2">
-                                <span className="text-xs font-bold">{svc.title}</span>
-                                <span className="font-mono text-[10px] font-bold text-[#087F66]">
-                                  {svc.number}
-                                </span>
-                              </div>
-                              <p className="mt-1 text-[11px] text-[#475569] line-clamp-2 leading-relaxed">
-                                {svc.tagline}
-                              </p>
-                            </Link>
-                          ))}
-                        </div>
-                      </div>
-
-                      <div className="mt-4 pt-3 border-t border-[#D7E0E4] text-[11px] text-[#475569]">
-                        Includes integrated cleanroom, utility, process & lab equipment CQV and regulatory consulting coverage.
-                      </div>
-                    </div>
-
-                    {/* Col 3: Direct Scoping */}
-                    <div className="col-span-3 bg-[#10263A] text-white p-6 flex flex-col justify-between">
-                      <div className="space-y-4">
-                        <div>
-                          <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#2DD4BF] mb-2">
-                            <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-                            <span>Focused 10-Service Portfolio</span>
-                          </div>
-                          <p className="text-xs text-white/85 leading-relaxed">
-                            Share your cleanroom classification, thermal equipment list, gas points, or GxP CSV/CSA/PLC scope for a tailored proposal.
-                          </p>
-                        </div>
-
-                        <div className="rounded-lg bg-white/5 border border-white/10 p-3.5 space-y-1.5 text-[11px] text-white/80">
-                          <div className="font-semibold text-[#2DD4BF]">Compliance Standards</div>
-                          <p>EU GMP Annex 1/11/15, FDA 21 CFR Part 11 & CSA, WHO-GMP & TRS 961, ISO 14644, ISO 8573, EN 285 / HTM 01-01, GAMP® 5.</p>
-                        </div>
-                      </div>
-
-                      <div className="space-y-2 pt-4">
-                        <Link
-                          href="/request-quote"
-                          className="w-full inline-flex items-center justify-center gap-1.5 rounded-md bg-[#087F66] hover:bg-[#066652] px-3 py-2.5 text-xs font-semibold text-white transition-colors"
-                        >
-                          <span>Request Technical Quote</span>
-                          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                        </Link>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              )}
             </div>
 
             <Link
@@ -358,38 +301,46 @@ export function SiteHeader() {
                   : "text-[#18222C] hover:text-[#075985] hover:bg-[#F4F7F8]"
               }`}
             >
-              Projects
+              Capabilities
             </Link>
 
-            {/* Resources Dropdown */}
+            {/* Resources Dropdown (Seamless bridge + cancellable close delay) */}
             <div
+              ref={resourcesContainerRef}
               className="relative"
-              onMouseEnter={() => {
-                if (!resourcesOpen) resourcesOpenedByHover.current = true;
-                setMenuState({ menu: "resources", path: pathname });
-              }}
-              onMouseLeave={() => {
-                resourcesOpenedByHover.current = false;
-                setMenuState({ menu: null, path: pathname });
+              onMouseEnter={() => openMenu("resources", true)}
+              onMouseLeave={scheduleClose}
+              onFocusCapture={() => cancelPendingClose()}
+              onBlurCapture={(e) => {
+                const nextFocus = e.relatedTarget as Node | null;
+                if (
+                  resourcesOpen &&
+                  nextFocus &&
+                  !resourcesContainerRef.current?.contains(nextFocus)
+                ) {
+                  closeAllMenus();
+                }
               }}
             >
               <button
+                ref={resourcesTriggerRef}
                 type="button"
                 aria-expanded={resourcesOpen}
+                aria-controls="desktop-resources-menu"
                 aria-haspopup="true"
                 onClick={() => {
-                  if (resourcesOpen && resourcesOpenedByHover.current) {
-                    resourcesOpenedByHover.current = false;
+                  if (resourcesOpen && openedByHoverRef.current === "resources") {
+                    openedByHoverRef.current = null;
                     return;
                   }
-                  resourcesOpenedByHover.current = false;
-                  setMenuState({
-                    menu: resourcesOpen ? null : "resources",
-                    path: pathname,
-                  });
+                  if (resourcesOpen) {
+                    closeAllMenus();
+                  } else {
+                    openMenu("resources", false);
+                  }
                 }}
                 className={`inline-flex items-center gap-1 px-3 py-2 text-sm font-medium rounded-md transition-colors cursor-pointer ${
-                  RESOURCE_LINKS.some((r) => isActive(r.href))
+                  resourcesOpen || RESOURCE_LINKS.some((r) => isActive(r.href))
                     ? "text-[#066652] bg-[#EAF6F3]"
                     : "text-[#18222C] hover:text-[#075985] hover:bg-[#F4F7F8]"
                 }`}
@@ -404,12 +355,18 @@ export function SiteHeader() {
               </button>
 
               {resourcesOpen && (
-                <div className="absolute left-0 top-full pt-1.5 w-80 z-50">
-                  <div className="bg-white border border-[#D7E0E4] rounded-xl shadow-xl p-2">
+                <div
+                  id="desktop-resources-menu"
+                  onMouseEnter={() => openMenu("resources", true)}
+                  onMouseLeave={scheduleClose}
+                  className="absolute left-0 top-full pt-2 -mt-1 w-80 z-50"
+                >
+                  <div className="bg-white border border-[#D7E0E4] rounded-xl shadow-xl p-2 max-h-[calc(100vh-120px)] overflow-y-auto">
                     {RESOURCE_LINKS.map((item) => (
                       <Link
                         key={item.href}
                         href={item.href}
+                        onClick={() => setTimeout(closeAllMenus, 60)}
                         className={`block rounded-lg px-3 py-2.5 transition-colors ${
                           pathname === item.href
                             ? "bg-[#EAF6F3] text-[#066652]"
@@ -456,6 +413,7 @@ export function SiteHeader() {
                 })
               }
               aria-expanded={mobileOpen}
+              aria-controls="mobile-navigation-drawer"
               aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
               className="xl:hidden inline-flex items-center justify-center h-11 w-11 rounded-md border border-[#D7E0E4] text-[#18222C] hover:bg-[#F4F7F8] cursor-pointer"
             >
@@ -465,18 +423,158 @@ export function SiteHeader() {
         </div>
       </div>
 
+      {/* Desktop Services Mega Menu — Anchored seamlessly to header bottom with diagonal hover bridge */}
+      {servicesOpen && (
+        <div
+          id="desktop-services-megamenu"
+          onMouseEnter={() => openMenu("services", true)}
+          onMouseLeave={scheduleClose}
+          onFocusCapture={() => cancelPendingClose()}
+          onBlurCapture={(e) => {
+            const nextFocus = e.relatedTarget as Node | null;
+            const megaPanel = document.getElementById("desktop-services-megamenu");
+            if (
+              nextFocus &&
+              !megaPanel?.contains(nextFocus) &&
+              !servicesContainerRef.current?.contains(nextFocus)
+            ) {
+              scheduleClose();
+            }
+          }}
+          className="hidden xl:block absolute left-0 right-0 top-full z-50"
+        >
+          {/* Invisible continuous diagonal hover bridge covering gap below navbar */}
+          <div className="h-3 w-full bg-transparent" aria-hidden="true" />
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 -mt-1">
+            <div className="bg-white border border-[#D7E0E4] rounded-xl shadow-2xl overflow-hidden grid grid-cols-12 max-h-[calc(100vh-116px)] overflow-y-auto">
+              {/* Col 1: Core Validation & Testing Services */}
+              <div className="col-span-5 p-6 bg-white border-r border-[#D7E0E4]">
+                <div className="flex items-center justify-between border-b border-[#D7E0E4] pb-2.5 mb-3">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#087F66]">
+                    Validation & Utility Testing
+                  </span>
+                  <Link
+                    href="/services"
+                    onClick={() => setTimeout(closeAllMenus, 60)}
+                    className="text-xs font-semibold text-[#075985] hover:underline"
+                  >
+                    All Services
+                  </Link>
+                </div>
+                <div className="space-y-1.5">
+                  {validationTestingServices.map((svc) => (
+                    <Link
+                      key={svc.id}
+                      href={svc.href}
+                      onClick={() => setTimeout(closeAllMenus, 60)}
+                      className={`block rounded-md px-3 py-2 transition-colors ${
+                        pathname === svc.href
+                          ? "bg-[#EAF6F3] text-[#066652]"
+                          : "hover:bg-[#F4F7F8] text-[#18222C]"
+                      }`}
+                    >
+                      <div className="text-xs font-semibold">{svc.title}</div>
+                      <div className="text-[11px] text-[#475569] line-clamp-1">
+                        {svc.tagline}
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              {/* Col 2: CQV, GMP Support & Turnkey Pharma Projects */}
+              <div className="col-span-4 p-6 bg-[#F4F7F8]/60 border-r border-[#D7E0E4] flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between border-b border-[#D7E0E4] pb-2.5 mb-3">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#075985]">
+                      CQV, GMP Support & Turnkey
+                    </span>
+                    <Link
+                      href="/services"
+                      onClick={() => setTimeout(closeAllMenus, 60)}
+                      className="text-xs font-semibold text-[#087F66] hover:underline inline-flex items-center gap-1"
+                    >
+                      Directory <ArrowRight className="h-3 w-3" />
+                    </Link>
+                  </div>
+                  <div className="space-y-2.5">
+                    {cqvTurnkeyServices.map((svc) => (
+                      <Link
+                        key={svc.id}
+                        href={svc.href}
+                        onClick={() => setTimeout(closeAllMenus, 60)}
+                        className={`block rounded-lg border p-3.5 transition-colors ${
+                          pathname === svc.href
+                            ? "bg-[#EAF6F3] border-[#087F66] text-[#066652]"
+                            : "bg-white border-[#D7E0E4] hover:border-[#075985] text-[#18222C]"
+                        }`}
+                      >
+                        <div className="text-xs font-bold">{svc.title}</div>
+                        <p className="mt-1 text-[11px] text-[#475569] line-clamp-2 leading-relaxed">
+                          {svc.tagline}
+                        </p>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="mt-4 pt-3 border-t border-[#D7E0E4] text-[11px] text-[#475569]">
+                  Includes integrated cleanroom, utility, process & lab equipment CQV and regulatory consulting coverage.
+                </div>
+              </div>
+
+              {/* Col 3: Direct Scoping */}
+              <div className="col-span-3 bg-[#10263A] text-white p-6 flex flex-col justify-between">
+                <div className="space-y-4">
+                  <div>
+                    <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#2DD4BF] mb-2">
+                      <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+                      <span>Pharmaceutical Validation Focus</span>
+                    </div>
+                    <p className="text-xs text-white/85 leading-relaxed">
+                      Share your cleanroom classification, thermal equipment list, gas drops, or GxP CSV/CSA/PLC scope for a tailored proposal.
+                    </p>
+                  </div>
+
+                  <div className="rounded-lg bg-white/5 border border-white/10 p-3.5 space-y-1.5 text-[11px] text-white/80">
+                    <div className="font-semibold text-[#2DD4BF]">Compliance Frameworks</div>
+                    <p>EU GMP Annex 1/11/15, FDA 21 CFR Part 11 & CSA, WHO-GMP & TRS 961, ISO 14644, ISO 8573, EN 285 / HTM 01-01, GAMP® 5.</p>
+                  </div>
+                </div>
+
+                <div className="space-y-2 pt-4">
+                  <Link
+                    href="/request-quote"
+                    onClick={() => setTimeout(closeAllMenus, 60)}
+                    className="w-full inline-flex items-center justify-center gap-1.5 rounded-md bg-[#087F66] hover:bg-[#066652] px-3 py-2.5 text-xs font-semibold text-white transition-colors"
+                  >
+                    <span>Request Technical Quote</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="xl:hidden bg-white border-b border-[#D7E0E4] max-h-[calc(100vh-110px)] overflow-y-auto shadow-xl pb-20">
+        <div
+          id="mobile-navigation-drawer"
+          className="xl:hidden bg-white border-b border-[#D7E0E4] max-h-[calc(100vh-110px)] overflow-y-auto shadow-xl pb-20"
+        >
           <nav aria-label="Mobile navigation" className="px-4 py-4 space-y-2">
             <Link
               href="/"
+              onClick={() => setTimeout(closeAllMenus, 60)}
               className="flex items-center min-h-[44px] px-3 py-2 rounded-md text-sm font-semibold text-[#18222C] hover:bg-[#F4F7F8]"
             >
               Home
             </Link>
             <Link
               href="/about"
+              onClick={() => setTimeout(closeAllMenus, 60)}
               className="flex items-center min-h-[44px] px-3 py-2 rounded-md text-sm font-semibold text-[#18222C] hover:bg-[#F4F7F8]"
             >
               About Us
@@ -490,7 +588,7 @@ export function SiteHeader() {
                 aria-expanded={mobileValidationOpen}
                 className="w-full min-h-[44px] flex items-center justify-between px-3 py-2.5 text-sm font-semibold text-[#10263A] bg-[#EAF6F3] cursor-pointer"
               >
-                <span>Validation & Testing Services (7)</span>
+                <span>Validation &amp; Testing Services</span>
                 <ChevronDown
                   className={`h-4 w-4 transition-transform ${mobileValidationOpen ? "rotate-180" : ""}`}
                 />
@@ -499,14 +597,16 @@ export function SiteHeader() {
                 <div className="p-2 space-y-1 bg-white">
                   <Link
                     href="/services"
+                    onClick={() => setTimeout(closeAllMenus, 60)}
                     className="flex items-center min-h-[40px] px-3 py-1.5 rounded-md text-xs font-bold text-[#075985] bg-[#EEF6FB]"
                   >
-                    All 10 Approved Services Overview
+                    Services Overview
                   </Link>
                   {validationTestingServices.map((svc) => (
                     <Link
                       key={svc.id}
                       href={svc.href}
+                      onClick={() => setTimeout(closeAllMenus, 60)}
                       className="flex items-center min-h-[40px] px-3 py-1.5 rounded-md text-sm text-[#18222C] hover:bg-[#F4F7F8]"
                     >
                       {svc.title}
@@ -524,7 +624,7 @@ export function SiteHeader() {
                 aria-expanded={mobileCqvTurnkeyOpen}
                 className="w-full min-h-[44px] flex items-center justify-between px-3 py-2.5 text-sm font-semibold text-[#18222C] bg-[#F4F7F8] cursor-pointer"
               >
-                <span>CQV, GMP Support & Turnkey (3)</span>
+                <span>CQV, GMP Support &amp; Turnkey</span>
                 <ChevronDown
                   className={`h-4 w-4 transition-transform ${mobileCqvTurnkeyOpen ? "rotate-180" : ""}`}
                 />
@@ -535,6 +635,7 @@ export function SiteHeader() {
                     <Link
                       key={svc.id}
                       href={svc.href}
+                      onClick={() => setTimeout(closeAllMenus, 60)}
                       className="flex items-center min-h-[40px] px-3 py-1.5 rounded-md text-sm text-[#18222C] hover:bg-[#F4F7F8]"
                     >
                       {svc.title}
@@ -546,15 +647,17 @@ export function SiteHeader() {
 
             <Link
               href="/industries"
+              onClick={() => setTimeout(closeAllMenus, 60)}
               className="flex items-center min-h-[44px] px-3 py-2 rounded-md text-sm font-semibold text-[#18222C] hover:bg-[#F4F7F8]"
             >
               Industries We Serve
             </Link>
             <Link
               href="/projects"
+              onClick={() => setTimeout(closeAllMenus, 60)}
               className="flex items-center min-h-[44px] px-3 py-2 rounded-md text-sm font-semibold text-[#18222C] hover:bg-[#F4F7F8]"
             >
-              Projects & Capabilities
+              Project Capabilities
             </Link>
 
             {/* Expandable Resources */}
@@ -576,6 +679,7 @@ export function SiteHeader() {
                     <Link
                       key={item.href}
                       href={item.href}
+                      onClick={() => setTimeout(closeAllMenus, 60)}
                       className="flex items-center min-h-[40px] px-3 py-1.5 rounded-md text-sm text-[#18222C] hover:bg-[#F4F7F8]"
                     >
                       {item.label}
@@ -587,6 +691,7 @@ export function SiteHeader() {
 
             <Link
               href="/contact"
+              onClick={() => setTimeout(closeAllMenus, 60)}
               className="flex items-center min-h-[44px] px-3 py-2 rounded-md text-sm font-semibold text-[#18222C] hover:bg-[#F4F7F8]"
             >
               Contact Us
@@ -595,6 +700,7 @@ export function SiteHeader() {
             <div className="pt-3 border-t border-[#D7E0E4] grid grid-cols-2 gap-2.5">
               <Link
                 href="/request-quote"
+                onClick={() => setTimeout(closeAllMenus, 60)}
                 className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-[#087F66] hover:bg-[#066652] px-4 py-2.5 text-sm font-semibold text-white"
               >
                 Request a Quote

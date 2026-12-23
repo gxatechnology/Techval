@@ -27,6 +27,19 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const isPreviewDeployment =
+  process.env.VERCEL_ENV === "preview" ||
+  process.env.NEXT_PUBLIC_DISABLE_INDEXING === "true";
+
+const resolvedSiteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
+  (process.env.VERCEL_ENV === "production"
+    ? COMPANY_INFO.website
+    : process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : COMPANY_INFO.website)
+).replace(/\/$/, "");
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
@@ -34,7 +47,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(COMPANY_INFO.website),
+  metadataBase: new URL(resolvedSiteUrl),
   title: {
     default: "Techval™ Services | Pharmaceutical Validation, CQV, GMP Support & Turnkey",
     template: "%s | Techval™ Services",
@@ -53,20 +66,23 @@ export const metadata: Metadata = {
     "GMP Support Services Audits Training",
     "Turnkey Pharmaceutical Projects India",
   ],
+  robots: isPreviewDeployment
+    ? { index: false, follow: false }
+    : { index: true, follow: true },
   alternates: {
     canonical: "/",
   },
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: COMPANY_INFO.website,
+    url: resolvedSiteUrl,
     siteName: COMPANY_INFO.brandName,
     title: "Techval™ Services — Complete Solutions for Pharmaceutical Excellence",
     description:
       "Pharmaceutical Validation, CSV/CSA/PLC, PSQT, Thermal & Mapping, Compressed Air & Gases, HVAC Qualification, CQV, GMP Support, and Turnkey Projects.",
     images: [
       {
-        url: "/assets/images/v3/og-techval-v3.jpg",
+        url: "/assets/images/v5/og-techval-v5.jpg",
         width: 1200,
         height: 630,
         alt: "Illustrative visual: Techval Services Indian pharmaceutical validation engineer in a sterile GMP cleanroom",
@@ -78,7 +94,7 @@ export const metadata: Metadata = {
     title: "Techval™ Services — Complete Solutions for Pharmaceutical Excellence",
     description:
       "AFVS, CSV/CSA/PLC, PSQT, Thermal Validation, Temperature Mapping, Compressed Air & Gases, HVAC, CQV, GMP Support & Turnkey Projects.",
-    images: ["/assets/images/v3/og-techval-v3.jpg"],
+    images: ["/assets/images/v5/og-techval-v5.jpg"],
   },
   icons: {
     icon: [
@@ -98,12 +114,9 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: COMPANY_INFO.brandName,
-    url: COMPANY_INFO.website,
-    logo: `${COMPANY_INFO.website}/assets/branding/techval-icon-512.png`,
-    foundingDate: COMPANY_INFO.established,
-    email: COMPANY_INFO.email,
+    url: resolvedSiteUrl,
     telephone: COMPANY_INFO.phone,
-    slogan: COMPANY_INFO.tagline,
+    email: COMPANY_INFO.email,
     address: {
       "@type": "PostalAddress",
       streetAddress: "1st Floor, 73 MIG, Avas Vikas",
@@ -118,12 +131,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${plusJakarta.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
+      className={`${plusJakarta.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="min-h-full flex flex-col bg-white text-[#18222C]">
+      <body className="min-h-screen flex flex-col bg-white text-[#18222C] antialiased">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-[#10263A] focus:text-white focus:px-4 focus:py-2 focus:rounded-md focus:text-sm focus:font-semibold"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-[#10263A] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
         >
           Skip to main content
         </a>

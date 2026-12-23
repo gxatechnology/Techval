@@ -8,7 +8,7 @@ import { EnquiryForm } from "@/components/EnquiryForm";
 export const metadata: Metadata = {
   title: "Contact Us — Rudrapur Office, Phone, WhatsApp & Email",
   description:
-    "Contact Techval™ Services at 1st Floor, 73 MIG, Avas Vikas, Rudrapur (UK) - 263153, India. Call +91 9759301333, email infotechval3@gmail.com, or send a WhatsApp enquiry.",
+    "Contact Techval™ Services at 1st Floor, 73 MIG, Avas Vikas, Rudrapur, Uttarakhand 263153, India. Call +91 9759301333, email infotechval3@gmail.com, or send a WhatsApp enquiry.",
   alternates: { canonical: "/contact" },
 };
 

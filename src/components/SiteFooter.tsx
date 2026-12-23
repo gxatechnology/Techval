@@ -173,10 +173,10 @@ export function SiteFooter() {
           </p>
           <div className="flex flex-wrap items-center gap-5">
             <Link href="/privacy-terms" className="hover:text-white transition-colors">
-              Privacy Policy & Terms
+              Privacy Policy &amp; Terms
             </Link>
-            <Link href="/certifications" className="hover:text-white transition-colors">
-              Credentials
+            <Link href="/quality-compliance" className="hover:text-white transition-colors">
+              Quality &amp; Compliance
             </Link>
             <Link href="/company-brochure" className="hover:text-white transition-colors">
               Brochure

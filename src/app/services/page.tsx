@@ -6,13 +6,13 @@ import { ConsultationBand } from "@/components/ConsultationBand";
 import { ServicesDirectoryClient } from "@/components/ServicesDirectoryClient";
 
 export const metadata: Metadata = {
-  title: "Services — 10 Core Pharmaceutical Validation, CQV, GMP & Turnkey Divisions",
+  title: "Services — Pharmaceutical Validation, CQV, GMP Support & Turnkey Projects",
   description:
-    "Explore Techval™ Services across 10 specialized pharmaceutical divisions: AFVS Smoke Studies, CSV/CSA/PLC, Pure Steam Quality Testing (PSQT), Thermal Validation, Temperature Mapping, Compressed Air & Gases, HVAC Validation, CQV, GMP Support Services, and Turnkey Projects.",
+    "Explore Techval™ Services across Airflow Visualization (AFVS), Computer System Validation (CSV/CSA/PLC), Pure Steam Quality Testing (PSQT), Thermal Validation, Temperature Mapping, Compressed Air & Gases Testing, HVAC Qualification, CQV, GMP Support, and Turnkey Pharmaceutical Projects.",
   alternates: { canonical: "/services" },
 };
 
-const SCREENSHOT_TOPICS = [
+const QUICK_VALIDATION_TOPICS = [
   { label: "Airflow Visualization (AFVS)", href: "/services/airflow-visualization" },
   { label: "Pure Steam Quality (PSQT)", href: "/services/pure-steam-quality-testing" },
   { label: "Compressed Air & Nitrogen Gas", href: "/services/compressed-air-gas-validation" },
@@ -27,26 +27,26 @@ export default function ServicesOverviewPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Breadcrumbs light items={[{ label: "Services" }]} />
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#2DD4BF] mb-2">
-            Strict 10-Service Pharmaceutical Portfolio
+            Pharmaceutical Validation &amp; Engineering Services
           </p>
           <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white max-w-3xl leading-tight">
-            Pharmaceutical Validation, CQV, GMP Support & Turnkey Services
+            Pharmaceutical Validation, CQV, GMP Support &amp; Turnkey Services
           </h1>
           <p className="mt-4 text-base sm:text-lg text-white/85 max-w-3xl leading-relaxed">
-            Focused exclusively on 10 specialized pharmaceutical validation, qualification, compliance, and turnkey engineering disciplines—with no unrelated distractions.
+            Ten specialized cleanroom validation, utility qualification, computerized system assurance, regulatory support, and turnkey engineering disciplines for life-sciences facilities.
           </p>
         </div>
       </section>
 
-      {/* Priority Cleanroom & Utility Testing Quick Links */}
+      {/* Priority Utility & Cleanroom Testing Quick Links */}
       <section className="py-6 bg-[#F7F6F1] border-b border-[#D7E0E4]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#075985]">
             <ShieldCheck className="h-4 w-4 text-[#087F66]" aria-hidden="true" />
-            <span>Direct Utility & Cleanroom Testing Access:</span>
+            <span>Direct Utility &amp; Cleanroom Testing Access:</span>
           </div>
           <div className="flex flex-wrap gap-2">
-            {SCREENSHOT_TOPICS.map((t) => (
+            {QUICK_VALIDATION_TOPICS.map((t) => (
               <Link
                 key={t.href}
                 href={t.href}

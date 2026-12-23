@@ -90,7 +90,7 @@ export function SpecializedValidationPage({
                   href="/services"
                   className="min-h-[44px] inline-flex items-center gap-2 rounded-md border border-white/25 bg-white/10 hover:bg-white/20 px-5 py-3 text-sm font-semibold text-white transition-colors"
                 >
-                  <span>All 10 Approved Services</span>
+                  <span>Explore All Services</span>
                 </Link>
               </div>
             </div>
@@ -107,7 +107,9 @@ export function SpecializedValidationPage({
                 />
               </div>
               <p className="mt-2 text-[11px] text-white/65 text-right">
-                Conceptual engineering schematic — illustrative visual only.
+                {config.isIllustrativePeople
+                  ? "Illustrative capability scene — not actual client premises or staff."
+                  : "Conceptual engineering schematic — illustrative visual only."}
               </p>
             </div>
           </div>
@@ -172,14 +174,19 @@ export function SpecializedValidationPage({
               </ul>
             </div>
 
-            <div className="relative aspect-[16/9] rounded-xl overflow-hidden border border-[#D7E0E4] bg-[#0A1A29]">
-              <Image
-                src={config.supportingImage}
-                alt={config.supportingAlt}
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 45vw"
-              />
+            <div className="space-y-2">
+              <div className="relative aspect-[16/9] rounded-xl overflow-hidden border border-[#D7E0E4] bg-[#0A1A29]">
+                <Image
+                  src={config.supportingImage}
+                  alt={config.supportingAlt}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 45vw"
+                />
+              </div>
+              <p className="text-[11px] text-[#475569] text-right">
+                Conceptual engineering schematic diagram (illustrative visual).
+              </p>
             </div>
           </div>
         </div>
@@ -324,13 +331,13 @@ export function SpecializedValidationPage({
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between mb-6">
               <h2 className="font-heading text-xl font-bold text-[#18222C]">
-                Related Approved Services
+                Related Pharmaceutical Services
               </h2>
               <Link
                 href="/services"
                 className="text-sm font-semibold text-[#075985] hover:underline"
               >
-                All 10 Services &rarr;
+                Explore All Services &rarr;
               </Link>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -342,7 +349,7 @@ export function SpecializedValidationPage({
                 >
                   <div>
                     <span className="font-mono text-[10px] font-bold uppercase text-[#087F66]">
-                      {rel.number} • {rel.groupLabel}
+                      {rel.groupLabel}
                     </span>
                     <h3 className="mt-1 font-heading text-base font-bold text-[#18222C]">
                       {rel.title}
