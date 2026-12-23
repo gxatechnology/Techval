@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E3A52" stroke-width="0.75"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1E2E"/>
+      <stop offset="100%" stop-color="#10263A"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity="0.55"/>
+  <rect x="24" y="24" width="912" height="492" rx="12" fill="none" stroke="#2DD4BF" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <rect x="48" y="46" width="120" height="26" rx="4" fill="#087F66"/>
+  <text x="60" y="63" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF">PSQT DRAFT</text>
+  <text x="912" y="63" text-anchor="end" font-family="monospace" font-size="11" fill="#94A3B8">CONCEPTUAL ENGINEERING SCHEMATIC</text>
+
+  <text x="48" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Pure Steam Quality Testing (Draft Staging)</text>
+  <text x="48" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#CBD5E1">Non-Condensable Gas (NCG), Dryness Fraction &amp; Superheat — pending confirmation</text>
+
+  <g transform="translate(48, 162)">
+    <rect width="864" height="286" rx="10" fill="#0A1926" stroke="#1E3A52" stroke-width="1.5"/>
+    <rect x="32" y="72" width="182" height="138" rx="8" fill="#10263A" stroke="#2DD4BF" stroke-width="1.5"/><rect x="46" y="88" width="68" height="22" rx="4" fill="#087F66"/><text x="80" y="103" text-anchor="middle" font-family="monospace" font-size="11" fill="#FFF" font-weight="700">NCG</text><text x="46" y="138" font-family="sans-serif" font-size="14" font-weight="700" fill="#FFF">Non-Condensable</text><text x="46" y="160" font-family="sans-serif" font-size="12" fill="#94A3B8">Gas Volume</text><path d="M 218 141 L 234 141" stroke="#2DD4BF" stroke-width="2"/><polygon points="234,136 240,141 234,146" fill="#2DD4BF"/><rect x="238" y="72" width="182" height="138" rx="8" fill="#10263A" stroke="#2DD4BF" stroke-width="1.5"/><rect x="252" y="88" width="68" height="22" rx="4" fill="#087F66"/><text x="286" y="103" text-anchor="middle" font-family="monospace" font-size="11" fill="#FFF" font-weight="700">DRYNESS</text><text x="252" y="138" font-family="sans-serif" font-size="14" font-weight="700" fill="#FFF">Dryness</text><text x="252" y="160" font-family="sans-serif" font-size="12" fill="#94A3B8">Fraction Value</text><path d="M 424 141 L 440 141" stroke="#2DD4BF" stroke-width="2"/><polygon points="440,136 446,141 440,146" fill="#2DD4BF"/><rect x="444" y="72" width="182" height="138" rx="8" fill="#10263A" stroke="#2DD4BF" stroke-width="1.5"/><rect x="458" y="88" width="68" height="22" rx="4" fill="#087F66"/><text x="492" y="103" text-anchor="middle" font-family="monospace" font-size="11" fill="#FFF" font-weight="700">SUPERHEAT</text><text x="458" y="138" font-family="sans-serif" font-size="14" font-weight="700" fill="#FFF">Degree of</text><text x="458" y="160" font-family="sans-serif" font-size="12" fill="#94A3B8">Superheat</text><path d="M 630 141 L 646 141" stroke="#2DD4BF" stroke-width="2"/><polygon points="646,136 652,141 646,146" fill="#2DD4BF"/><rect x="650" y="72" width="182" height="138" rx="8" fill="#10263A" stroke="#2DD4BF" stroke-width="1.5"/><rect x="664" y="88" width="68" height="22" rx="4" fill="#087F66"/><text x="698" y="103" text-anchor="middle" font-family="monospace" font-size="11" fill="#FFF" font-weight="700">CONDENSATE</text><text x="664" y="138" font-family="sans-serif" font-size="14" font-weight="700" fill="#FFF">Utility Loop</text><text x="664" y="160" font-family="sans-serif" font-size="12" fill="#94A3B8">Alignment</text>
+  </g>
+
+  <rect x="48" y="472" width="84" height="26" rx="4" fill="#10263A" stroke="#2DD4BF" stroke-opacity="0.35"/><text x="59" y="489" font-family="monospace" font-size="11" fill="#A7F3D0" font-weight="600">EN 285</text><rect x="142" y="472" width="85" height="26" rx="4" fill="#10263A" stroke="#2DD4BF" stroke-opacity="0.35"/><text x="153" y="489" font-family="monospace" font-size="11" fill="#A7F3D0" font-weight="600">HTM 01-01</text><rect x="237" y="472" width="92" height="26" rx="4" fill="#10263A" stroke="#2DD4BF" stroke-opacity="0.35"/><text x="248" y="489" font-family="monospace" font-size="11" fill="#A7F3D0" font-weight="600">DRAFT ONLY</text><rect x="339" y="472" width="134" height="26" rx="4" fill="#10263A" stroke="#2DD4BF" stroke-opacity="0.35"/><text x="350" y="489" font-family="monospace" font-size="11" fill="#A7F3D0" font-weight="600">Pending Approval</text>
+</svg>

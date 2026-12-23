@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Wrench, Gauge, Server, ShieldCheck } from "lucide-react";
+import Link from "next/link";
+import { Wrench, Gauge, Server, ShieldCheck, ArrowRight } from "lucide-react";
 import { PRIMARY_SERVICES } from "@/data/services";
 import { ServicePageShell } from "@/components/ServicePageShell";
 
@@ -66,6 +67,13 @@ export default function EngineeringItPage() {
                 <li>• Preventive maintenance support for utilities & HVAC sensors</li>
                 <li>• Traceable documentation aligned with site quality SOPs</li>
               </ul>
+              <Link
+                href="/services/calibration"
+                className="mt-5 inline-flex items-center gap-2 text-xs font-semibold text-[#2DD4BF] hover:underline"
+              >
+                <span>View Dedicated Calibration Services Page</span>
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
             </div>
 
             <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">

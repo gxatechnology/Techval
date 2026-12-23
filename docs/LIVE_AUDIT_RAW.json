@@ -1,0 +1,1082 @@
+{
+  "live_base": "https://techval-iota.vercel.app",
+  "sitemap_status": 200,
+  "sitemap_url_count": 29,
+  "sitemap_domains": [
+    "www.techval.in"
+  ],
+  "sitemap_locs": [
+    "https://www.techval.in",
+    "https://www.techval.in/about",
+    "https://www.techval.in/why-techval",
+    "https://www.techval.in/industries",
+    "https://www.techval.in/services",
+    "https://www.techval.in/services/computer-system-validation",
+    "https://www.techval.in/projects",
+    "https://www.techval.in/clients-partners",
+    "https://www.techval.in/quality-compliance",
+    "https://www.techval.in/certifications",
+    "https://www.techval.in/company-brochure",
+    "https://www.techval.in/careers",
+    "https://www.techval.in/insights",
+    "https://www.techval.in/contact",
+    "https://www.techval.in/request-quote",
+    "https://www.techval.in/privacy-terms",
+    "https://www.techval.in/services/turnkey-pharmaceutical-projects",
+    "https://www.techval.in/services/pharmaceutical-equipment",
+    "https://www.techval.in/services/validation-qualification",
+    "https://www.techval.in/services/regulatory-compliance",
+    "https://www.techval.in/services/engineering-it",
+    "https://www.techval.in/services/pharmaceutical-software",
+    "https://www.techval.in/services/digital-marketing",
+    "https://www.techval.in/services/interior-workspace",
+    "https://www.techval.in/services/epoxy-flooring-waterproofing",
+    "https://www.techval.in/insights/gamp-5-risk-based-csv-for-plc-scada-systems",
+    "https://www.techval.in/insights/hvac-cleanroom-qualification-and-smoke-studies",
+    "https://www.techval.in/insights/alcoa-plus-data-integrity-audit-readiness",
+    "https://www.techval.in/insights/thermal-mapping-warehouses-and-cold-chains"
+  ],
+  "pages": [
+    {
+      "serial": 1,
+      "name": "Home",
+      "category": "Main Corporate",
+      "path": "/",
+      "url": "https://techval-iota.vercel.app/",
+      "status": 200,
+      "title": "Techval\u2122 Services | Pharmaceutical Engineering, Validation & Compliance",
+      "meta_description": "Techval\u2122 Services provides turnkey pharmaceutical projects, GMP equipment supply, Computer System Validation (CSV), HVAC & cleanroom validation, regulatory consulting, and digital solutions.",
+      "meta_description_len": 190,
+      "canonical": "https://www.techval.in",
+      "h1_count": 1,
+      "h1_text": "Complete Solutions for Pharmaceutical Excellence",
+      "word_count": 1316,
+      "content_hash": "8e9735ab1259",
+      "img_count": 19,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 2,
+      "name": "About Us",
+      "category": "Main Corporate",
+      "path": "/about",
+      "url": "https://techval-iota.vercel.app/about",
+      "status": 200,
+      "title": "About Us \u2014 Pharmaceutical Engineering, Validation & Compliance | Techval\u2122 Services",
+      "meta_description": "Established in 2023, Techval\u2122 Services brings 10\u201315 years of combined team experience in pharmaceutical engineering, CSV, equipment qualification, HVAC validation, and GMP compliance.",
+      "meta_description_len": 183,
+      "canonical": "https://www.techval.in/about",
+      "h1_count": 1,
+      "h1_text": "A Focused Technical Services Partner for Regulated Environments",
+      "word_count": 345,
+      "content_hash": "17b3fc521ce7",
+      "img_count": 4,
+      "broken_imgs": [
+        {
+          "src": "/_next/image?url=%2Fassets%2Fbranding%2Ftechval-mark.png&w=96&q=75",
+          "complete": false,
+          "naturalWidth": 48,
+          "alt": "Techval Services logo mark"
+        },
+        {
+          "src": "/_next/image?url=%2Fassets%2Fservices%2Fabout-techval-team.webp&w=3840&q=75",
+          "complete": false,
+          "naturalWidth": 691,
+          "alt": "Techval Services engineering and validation team collaborating over facility drawings"
+        },
+        {
+          "src": "/_next/image?url=%2Fassets%2Fhero%2Fcta-engineer.webp&w=3840&q=75",
+          "complete": false,
+          "naturalWidth": 1050,
+          "alt": ""
+        },
+        {
+          "src": "/_next/image?url=%2Fassets%2Fbranding%2Ftechval-mark.png&w=96&q=75",
+          "complete": false,
+          "naturalWidth": 48,
+          "alt": "Techval Services logo mark"
+        }
+      ],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 3,
+      "name": "Why Choose Techval",
+      "category": "Main Corporate",
+      "path": "/why-techval",
+      "url": "https://techval-iota.vercel.app/why-techval",
+      "status": 200,
+      "title": "Why Choose Techval \u2014 Six Core Execution Strengths | Techval\u2122 Services",
+      "meta_description": "Discover why regulated life-sciences organizations work with Techval\u2122 Services: Regulatory Expertise, Quality-Driven Approach, Turnkey Execution, Inspection-Ready Documentation, Industry Experience, and Customer Commitment.",
+      "meta_description_len": 223,
+      "canonical": "https://www.techval.in/why-techval",
+      "h1_count": 1,
+      "h1_text": "Why Choose Techval\u2122 Services",
+      "word_count": 202,
+      "content_hash": "32815dd8a2ba",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 4,
+      "name": "Industries We Serve",
+      "category": "Industry",
+      "path": "/industries",
+      "url": "https://techval-iota.vercel.app/industries",
+      "status": 200,
+      "title": "Industries We Serve \u2014 Pharma, Biotech, Medical Devices & Healthcare | Techval\u2122 Services",
+      "meta_description": "Techval\u2122 Services delivers specialized engineering, cleanroom equipment, validation, CSV, and regulatory compliance across Pharmaceutical, Biotechnology, Medical Devices, and Hospitals & Healthcare facilities.",
+      "meta_description_len": 209,
+      "canonical": "https://www.techval.in/industries",
+      "h1_count": 1,
+      "h1_text": "Industries We Serve",
+      "word_count": 286,
+      "content_hash": "485fa4db6488",
+      "img_count": 7,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 5,
+      "name": "Services Overview",
+      "category": "Service Overview",
+      "path": "/services",
+      "url": "https://techval-iota.vercel.app/services",
+      "status": 200,
+      "title": "Services \u2014 Engineering, Validation, Equipment & Compliance | Techval\u2122 Services",
+      "meta_description": "Explore Techval\u2122 Services across all nine core divisions plus Computer System Validation (CSV): turnkey pharma projects, equipment supply, validation, regulatory consulting, engineering & IT, software, branding, interiors, and epoxy flooring.",
+      "meta_description_len": 242,
+      "canonical": "https://www.techval.in/services",
+      "h1_count": 1,
+      "h1_text": "Engineering, Validation, Equipment & Compliance Services",
+      "word_count": 538,
+      "content_hash": "73f81138ac8d",
+      "img_count": 12,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 6,
+      "name": "Turnkey Pharmaceutical Projects",
+      "category": "Individual Service",
+      "path": "/services/turnkey-pharmaceutical-projects",
+      "url": "https://techval-iota.vercel.app/services/turnkey-pharmaceutical-projects",
+      "status": 200,
+      "title": "Turnkey Pharmaceutical Projects \u2014 Concept to Commissioning | Techval\u2122 Services",
+      "meta_description": "End-to-end turnkey pharmaceutical project execution: GMP layout design, cleanrooms, HVAC, electrical & instrumentation, utility piping, water systems, SCADA, equipment installation, commissioning & qualification.",
+      "meta_description_len": 212,
+      "canonical": "https://www.techval.in/services/turnkey-pharmaceutical-projects",
+      "h1_count": 1,
+      "h1_text": "Turnkey Pharmaceutical Projects",
+      "word_count": 541,
+      "content_hash": "c88effe00029",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 7,
+      "name": "Pharmaceutical Equipment Supply",
+      "category": "Individual Service",
+      "path": "/services/pharmaceutical-equipment",
+      "url": "https://techval-iota.vercel.app/services/pharmaceutical-equipment",
+      "status": 200,
+      "title": "Pharmaceutical Equipment Supply \u2014 Cleanroom & Process Equipment | Techval\u2122 Services",
+      "meta_description": "B2B pharmaceutical equipment supply: AHUs, Dynamic & Static Pass Boxes, LAF, RLAF, Biosafety Cabinets, Air Showers, Terminal HEPA Modules, Cleanroom Panels, Sterile Vessels, CIP/SIP, Filtration & SS Piping.",
+      "meta_description_len": 206,
+      "canonical": "https://www.techval.in/services/pharmaceutical-equipment",
+      "h1_count": 1,
+      "h1_text": "Pharmaceutical Equipment Supply",
+      "word_count": 1084,
+      "content_hash": "867382bd1d96",
+      "img_count": 19,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 8,
+      "name": "Validation and Qualification Services",
+      "category": "Individual Service",
+      "path": "/services/validation-qualification",
+      "url": "https://techval-iota.vercel.app/services/validation-qualification",
+      "status": 200,
+      "title": "Validation and Qualification Services \u2014 IQ/OQ/PQ, HVAC, Thermal & CSV | Techval\u2122 Services",
+      "meta_description": "Comprehensive GMP validation services: Computer System Validation (CSV), Equipment Qualification (IQ/OQ/PQ), Utility, Process, Cleaning, HVAC & Cleanroom, Thermal Mapping, Smoke Study, Sterilization, and Compressed Air/Gas Validation.",
+      "meta_description_len": 234,
+      "canonical": "https://www.techval.in/services/validation-qualification",
+      "h1_count": 1,
+      "h1_text": "Validation and Qualification Services",
+      "word_count": 754,
+      "content_hash": "068a1559dda5",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 9,
+      "name": "Computer System Validation (CSV)",
+      "category": "Individual Service",
+      "path": "/services/computer-system-validation",
+      "url": "https://techval-iota.vercel.app/services/computer-system-validation",
+      "status": 200,
+      "title": "Computer System Validation (CSV) \u2014 GAMP 5 & 21 CFR Part 11 Services | Techval\u2122 Services",
+      "meta_description": "GAMP 5 Computer System Validation (CSV) in India for PLC-HMI, SCADA, EMS, BMS, LIMS, QMS, DMS, TMS, and ERP. URS/FRS/HDS/SDS, IQ/OQ/PQ, audit trail, backup/restore, and ALCOA+ data integrity support.",
+      "meta_description_len": 199,
+      "canonical": "https://www.techval.in/services/computer-system-validation",
+      "h1_count": 1,
+      "h1_text": "Computer System Validation (CSV)",
+      "word_count": 705,
+      "content_hash": "31877ef7f6a1",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 10,
+      "name": "Regulatory and Compliance Consulting",
+      "category": "Individual Service",
+      "path": "/services/regulatory-compliance",
+      "url": "https://techval-iota.vercel.app/services/regulatory-compliance",
+      "status": 200,
+      "title": "Regulatory and Compliance Consulting \u2014 GMP Quality Systems & Audit Readiness | Techval\u2122 Services",
+      "meta_description": "Pharmaceutical regulatory & compliance consulting: SOP & Protocol Development, Validation Master Plan (VMP), Risk Assessment, Data Integrity, Audit Readiness, Vendor Qualification, Gap Assessment, QMS Documentation & GMP Workshops.",
+      "meta_description_len": 231,
+      "canonical": "https://www.techval.in/services/regulatory-compliance",
+      "h1_count": 1,
+      "h1_text": "Regulatory and Compliance Consulting",
+      "word_count": 424,
+      "content_hash": "8613fdc23965",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 11,
+      "name": "Engineering and IT Solutions",
+      "category": "Individual Service",
+      "path": "/services/engineering-it",
+      "url": "https://techval-iota.vercel.app/services/engineering-it",
+      "status": 200,
+      "title": "Engineering and IT Solutions \u2014 SCADA, Networking & Calibration Support | Techval\u2122 Services",
+      "meta_description": "Integrated pharmaceutical engineering and IT solutions: Compressed Air & Gas Systems, SCADA & Automation, IT Infrastructure & Networking, Server & Data Backup, Environmental Monitoring Systems (EMS), and Calibration & Maintenance Support.",
+      "meta_description_len": 238,
+      "canonical": "https://www.techval.in/services/engineering-it",
+      "h1_count": 1,
+      "h1_text": "Engineering and IT Solutions",
+      "word_count": 515,
+      "content_hash": "8fb6c1dad7b3",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 12,
+      "name": "Pharmaceutical Software Solutions",
+      "category": "Individual Service",
+      "path": "/services/pharmaceutical-software",
+      "url": "https://techval-iota.vercel.app/services/pharmaceutical-software",
+      "status": 200,
+      "title": "Pharmaceutical Software Solutions \u2014 DMS, QMS & TMS Workflows | Techval\u2122 Services",
+      "meta_description": "Smart digital solutions for GMP compliance & efficiency: Document Management System (DMS), Quality Management System (QMS), and Training Management System (TMS) supporting 21 CFR Part 11 data integrity.",
+      "meta_description_len": 202,
+      "canonical": "https://www.techval.in/services/pharmaceutical-software",
+      "h1_count": 1,
+      "h1_text": "Pharmaceutical Software Solutions",
+      "word_count": 571,
+      "content_hash": "b9097ebd247d",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 13,
+      "name": "Digital Marketing and Branding Solutions",
+      "category": "Individual Service",
+      "path": "/services/digital-marketing",
+      "url": "https://techval-iota.vercel.app/services/digital-marketing",
+      "status": 200,
+      "title": "Digital Marketing and Branding Solutions \u2014 Pharma & Healthcare Growth | Techval\u2122 Services",
+      "meta_description": "Strategic digital marketing and corporate branding for pharmaceutical and healthcare companies: Website Design & Development, SEO, Social Media Management, Google Ads & Online Campaigns, and Corporate Branding.",
+      "meta_description_len": 210,
+      "canonical": "https://www.techval.in/services/digital-marketing",
+      "h1_count": 1,
+      "h1_text": "Digital Marketing and Branding Solutions",
+      "word_count": 413,
+      "content_hash": "3ceac984f317",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 14,
+      "name": "Interior Design and Workspace Solutions",
+      "category": "Individual Service",
+      "path": "/services/interior-workspace",
+      "url": "https://techval-iota.vercel.app/services/interior-workspace",
+      "status": 200,
+      "title": "Interior Design and Workspace Solutions \u2014 Corporate Offices & QC Labs | Techval\u2122 Services",
+      "meta_description": "Modern, functional and compliant workspace interiors: Corporate Office Interior Design, Modular Workstations, Executive Cabins, Conference Rooms, Reception & Lounge Areas, Laboratory & QC Room Design, and Turnkey Interior Execution.",
+      "meta_description_len": 232,
+      "canonical": "https://www.techval.in/services/interior-workspace",
+      "h1_count": 1,
+      "h1_text": "Interior Design and Workspace Solutions",
+      "word_count": 430,
+      "content_hash": "0568640d3227",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 15,
+      "name": "Epoxy Flooring and Waterproofing Solutions",
+      "category": "Individual Service",
+      "path": "/services/epoxy-flooring-waterproofing",
+      "url": "https://techval-iota.vercel.app/services/epoxy-flooring-waterproofing",
+      "status": 200,
+      "title": "Epoxy Flooring and Waterproofing Solutions \u2014 Cleanroom & Industrial Floors | Techval\u2122 Services",
+      "meta_description": "Durable pharmaceutical cleanroom & industrial flooring: Epoxy Flooring (4 mm / Heavy Duty), Sika, BASF & Fosroc product solutions, Warehouse & Parking Floors, Roof/Terrace/Basement Waterproofing, and Surface Preparation.",
+      "meta_description_len": 220,
+      "canonical": "https://www.techval.in/services/epoxy-flooring-waterproofing",
+      "h1_count": 1,
+      "h1_text": "Epoxy Flooring and Waterproofing Solutions",
+      "word_count": 481,
+      "content_hash": "0095f425648b",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 16,
+      "name": "Projects and Case Studies",
+      "category": "Project & Credibility",
+      "path": "/projects",
+      "url": "https://techval-iota.vercel.app/projects",
+      "status": 200,
+      "title": "Projects & Case Studies \u2014 Capability & Execution Framework | Techval\u2122 Services",
+      "meta_description": "Explore Techval\u2122 Services project execution model across turnkey pharmaceutical facilities, cleanroom equipment, HVAC qualification, and Computer System Validation. Client-approved case studies published upon authorization.",
+      "meta_description_len": 223,
+      "canonical": "https://www.techval.in/projects",
+      "h1_count": 1,
+      "h1_text": "Projects & Case Studies",
+      "word_count": 199,
+      "content_hash": "0fb6cba04d9a",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 17,
+      "name": "Clients and Core Partners",
+      "category": "Main Corporate",
+      "path": "/clients-partners",
+      "url": "https://techval-iota.vercel.app/clients-partners",
+      "status": 200,
+      "title": "Clients and Core Partners | Techval\u2122 Services",
+      "meta_description": "Organizations listed in the Techval\u2122 Services corporate brochure across pharmaceutical, injectable, nutraceutical, and healthcare manufacturing.",
+      "meta_description_len": 144,
+      "canonical": "https://www.techval.in/clients-partners",
+      "h1_count": 1,
+      "h1_text": "Clients & Core Partners",
+      "word_count": 155,
+      "content_hash": "cb3c36f7475d",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 18,
+      "name": "Quality and Compliance",
+      "category": "Main Corporate",
+      "path": "/quality-compliance",
+      "url": "https://techval-iota.vercel.app/quality-compliance",
+      "status": 200,
+      "title": "Quality and Compliance \u2014 GMP, GAMP 5 & Data Integrity Alignment | Techval\u2122 Services",
+      "meta_description": "Learn how Techval\u2122 Services aligns engineering, validation, CSV, and documentation workflows with FDA 21 CFR Part 11, EU Annex 11, GAMP 5, WHO-GMP, EU-GMP, MHRA, and ALCOA+.",
+      "meta_description_len": 173,
+      "canonical": "https://www.techval.in/quality-compliance",
+      "h1_count": 1,
+      "h1_text": "Quality & Regulatory Compliance Alignment",
+      "word_count": 243,
+      "content_hash": "b3e3726d6253",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 19,
+      "name": "Certifications and Registrations",
+      "category": "Main Corporate",
+      "path": "/certifications",
+      "url": "https://techval-iota.vercel.app/certifications",
+      "status": 200,
+      "title": "Certifications and Registrations | Techval\u2122 Services",
+      "meta_description": "Official credentials and brochure-listed registrations for Techval\u2122 Services including establishment year (2023), team experience (10+ Years), ISO 9001:2015, and Udyam Registration status.",
+      "meta_description_len": 188,
+      "canonical": "https://www.techval.in/certifications",
+      "h1_count": 1,
+      "h1_text": "Certifications & Registrations",
+      "word_count": 189,
+      "content_hash": "09f34290b1f1",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 20,
+      "name": "Company Profile and Brochure",
+      "category": "Resource",
+      "path": "/company-brochure",
+      "url": "https://techval-iota.vercel.app/company-brochure",
+      "status": 200,
+      "title": "Company Profile & Brochure (PDF Download) | Techval\u2122 Services",
+      "meta_description": "Preview and download the official Techval\u2122 Services corporate brochure covering pharmaceutical turnkey projects, cleanroom & process equipment, validation, CSV, and regulatory consulting.",
+      "meta_description_len": 187,
+      "canonical": "https://www.techval.in/company-brochure",
+      "h1_count": 1,
+      "h1_text": "Company Profile & Corporate Brochure",
+      "word_count": 131,
+      "content_hash": "a50b18237b9a",
+      "img_count": 4,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 21,
+      "name": "Careers",
+      "category": "Main Corporate",
+      "path": "/careers",
+      "url": "https://techval-iota.vercel.app/careers",
+      "status": 200,
+      "title": "Careers \u2014 Join Our Engineering & Validation Team | Techval\u2122 Services",
+      "meta_description": "Explore career opportunities and technical domains at Techval\u2122 Services in pharmaceutical engineering, Computer System Validation (CSV), HVAC qualification, and GMP compliance.",
+      "meta_description_len": 176,
+      "canonical": "https://www.techval.in/careers",
+      "h1_count": 1,
+      "h1_text": "Careers at Techval\u2122 Services",
+      "word_count": 164,
+      "content_hash": "2750203053e0",
+      "img_count": 2,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 22,
+      "name": "Blog and Insights",
+      "category": "Blog & Insights",
+      "path": "/insights",
+      "url": "https://techval-iota.vercel.app/insights",
+      "status": 200,
+      "title": "Blog and Insights \u2014 Pharmaceutical Validation & GMP Technical Briefs | Techval\u2122 Services",
+      "meta_description": "Technical articles and compliance insights from Techval\u2122 Services covering GAMP 5 Computer System Validation, HVAC & cleanroom smoke studies, ALCOA+ data integrity, and warehouse thermal mapping.",
+      "meta_description_len": 195,
+      "canonical": "https://www.techval.in/insights",
+      "h1_count": 1,
+      "h1_text": "Engineering & Compliance Insights",
+      "word_count": 219,
+      "content_hash": "0391bc78098b",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 23,
+      "name": "Article: Risk-Based CSV for PLC, HMI & SCADA",
+      "category": "Dynamic Article",
+      "path": "/insights/gamp-5-risk-based-csv-for-plc-scada-systems",
+      "url": "https://techval-iota.vercel.app/insights/gamp-5-risk-based-csv-for-plc-scada-systems",
+      "status": 200,
+      "title": "Risk-Based Computer System Validation (CSV) for PLC, HMI, and SCADA Environments | Techval\u2122 Services",
+      "meta_description": "How GAMP 5 lifecycle discipline\u2014from URS and Functional Risk Assessment to audit trail and backup/restore verification\u2014keeps automated pharma equipment compliant.",
+      "meta_description_len": 162,
+      "canonical": "https://www.techval.in/insights/gamp-5-risk-based-csv-for-plc-scada-systems",
+      "h1_count": 1,
+      "h1_text": "Risk-Based Computer System Validation (CSV) for PLC, HMI, and SCADA Environments",
+      "word_count": 263,
+      "content_hash": "eba57bfd8309",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 24,
+      "name": "Article: HVAC Qualification & Smoke Studies",
+      "category": "Dynamic Article",
+      "path": "/insights/hvac-cleanroom-qualification-and-smoke-studies",
+      "url": "https://techval-iota.vercel.app/insights/hvac-cleanroom-qualification-and-smoke-studies",
+      "status": 200,
+      "title": "Integrating HVAC Qualification with Airflow Visualization (Smoke Studies) in GMP Suites | Techval\u2122 Services",
+      "meta_description": "Key engineering parameters evaluated during cleanroom HVAC qualification\u2014from pressure cascades and HEPA integrity to dynamic smoke pattern verification.",
+      "meta_description_len": 153,
+      "canonical": "https://www.techval.in/insights/hvac-cleanroom-qualification-and-smoke-studies",
+      "h1_count": 1,
+      "h1_text": "Integrating HVAC Qualification with Airflow Visualization (Smoke Studies) in GMP Suites",
+      "word_count": 245,
+      "content_hash": "2b599e4262e7",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 25,
+      "name": "Article: ALCOA+ Data Integrity Audit Readiness",
+      "category": "Dynamic Article",
+      "path": "/insights/alcoa-plus-data-integrity-audit-readiness",
+      "url": "https://techval-iota.vercel.app/insights/alcoa-plus-data-integrity-audit-readiness",
+      "status": 200,
+      "title": "Operationalizing ALCOA+ Data Integrity Across Hybrid and Electronic Quality Systems | Techval\u2122 Services",
+      "meta_description": "Practical steps for aligning SOPs, audit trails, user access matrices, and QMS documentation with FDA 21 CFR Part 11 and global data integrity expectations.",
+      "meta_description_len": 156,
+      "canonical": "https://www.techval.in/insights/alcoa-plus-data-integrity-audit-readiness",
+      "h1_count": 1,
+      "h1_text": "Operationalizing ALCOA+ Data Integrity Across Hybrid and Electronic Quality Systems",
+      "word_count": 242,
+      "content_hash": "3943338f193a",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 26,
+      "name": "Article: Warehouse Temperature Mapping",
+      "category": "Dynamic Article",
+      "path": "/insights/thermal-mapping-warehouses-and-cold-chains",
+      "url": "https://techval-iota.vercel.app/insights/thermal-mapping-warehouses-and-cold-chains",
+      "status": 200,
+      "title": "Best Practices for Warehouse Temperature Mapping and Cold Storage Qualification | Techval\u2122 Services",
+      "meta_description": "How multi-point thermal mapping studies identify hot and cold spots across pharmaceutical warehouses, refrigerators, and controlled-temperature storage.",
+      "meta_description_len": 152,
+      "canonical": "https://www.techval.in/insights/thermal-mapping-warehouses-and-cold-chains",
+      "h1_count": 1,
+      "h1_text": "Best Practices for Warehouse Temperature Mapping and Cold Storage Qualification",
+      "word_count": 213,
+      "content_hash": "696ac57d5877",
+      "img_count": 3,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 27,
+      "name": "Contact Us",
+      "category": "Contact & Enquiry",
+      "path": "/contact",
+      "url": "https://techval-iota.vercel.app/contact",
+      "status": 200,
+      "title": "Contact Us \u2014 Rudrapur Office, Phone, WhatsApp & Email | Techval\u2122 Services",
+      "meta_description": "Contact Techval\u2122 Services at 1st Floor, 73 MIG, Avas Vikas, Rudrapur (UK) - 263153, India. Call +91 9759301333, email infotechval3@gmail.com, or send a WhatsApp enquiry.",
+      "meta_description_len": 169,
+      "canonical": "https://www.techval.in/contact",
+      "h1_count": 1,
+      "h1_text": "Contact Techval\u2122 Services",
+      "word_count": 188,
+      "content_hash": "16153b9928f8",
+      "img_count": 2,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 28,
+      "name": "Request a Quote",
+      "category": "Contact & Enquiry",
+      "path": "/request-quote",
+      "url": "https://techval-iota.vercel.app/request-quote",
+      "status": 200,
+      "title": "Request a Quote \u2014 Technical Proposal & Consultation | Techval\u2122 Services",
+      "meta_description": "Request a technical quotation or project consultation from Techval\u2122 Services across turnkey projects, pharmaceutical equipment, validation, CSV, regulatory consulting, IT, and flooring solutions.",
+      "meta_description_len": 195,
+      "canonical": "https://www.techval.in/request-quote",
+      "h1_count": 1,
+      "h1_text": "Request a Technical Quotation",
+      "word_count": 213,
+      "content_hash": "9ba4c58eb2c1",
+      "img_count": 2,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    },
+    {
+      "serial": 29,
+      "name": "Privacy Policy and Terms",
+      "category": "Legal",
+      "path": "/privacy-terms",
+      "url": "https://techval-iota.vercel.app/privacy-terms",
+      "status": 200,
+      "title": "Privacy Policy and Terms of Use | Techval\u2122 Services",
+      "meta_description": "Privacy Policy, enquiry data handling practices, intellectual property notice, and Terms of Use for the Techval\u2122 Services website.",
+      "meta_description_len": 130,
+      "canonical": "https://www.techval.in/privacy-terms",
+      "h1_count": 1,
+      "h1_text": "Privacy Policy & Terms of Use",
+      "word_count": 284,
+      "content_hash": "c5128a744b4d",
+      "img_count": 2,
+      "broken_imgs": [],
+      "missing_alt": 0,
+      "in_sitemap": true,
+      "desktop_overflow": false,
+      "tablet_overflow": false,
+      "mobile_overflow": false,
+      "responsive_ok": true
+    }
+  ],
+  "technical_endpoints": [
+    {
+      "name": "XML Sitemap",
+      "path": "/sitemap.xml",
+      "url": "https://techval-iota.vercel.app/sitemap.xml",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/xml",
+      "note": "Contains 29 URLs (domain in <loc>: www.techval.in)"
+    },
+    {
+      "name": "Robots Exclusion File",
+      "path": "/robots.txt",
+      "url": "https://techval-iota.vercel.app/robots.txt",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "note": "User-Agent: * | Allow: / | Disallow: /api/ |  | Sitemap: https://www.techval.in/sitemap.xml"
+    },
+    {
+      "name": "Enquiry Processing API",
+      "path": "/api/enquiry",
+      "url": "https://techval-iota.vercel.app/api/enquiry",
+      "method": "POST (GET checked too)",
+      "status": "GET 405 / Invalid POST 422",
+      "content_type": "application/json",
+      "note": "Rejects GET (405) and invalid payload (422); validates and handles SMTP state honestly."
+    },
+    {
+      "name": "Custom 404 Error Page",
+      "path": "/* (unmatched route)",
+      "url": "https://techval-iota.vercel.app/non-existent-audit-route-404",
+      "method": "GET",
+      "status": 404,
+      "content_type": "text/html",
+      "note": "Custom 404 heading rendered: 'The Requested Page Could Not Be Located'"
+    },
+    {
+      "name": "Company Brochure PDF",
+      "path": "/assets/brochures/Techval-Services-Corporate-Brochure.pdf",
+      "url": "https://techval-iota.vercel.app/assets/brochures/Techval-Services-Corporate-Brochure.pdf",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/pdf",
+      "note": "PDF size: 6,318,384 bytes"
+    }
+  ],
+  "internal_links_checked": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/about",
+      "status": 200
+    },
+    {
+      "href": "/assets/brochures/Techval-Services-Corporate-Brochure.pdf",
+      "status": 200
+    },
+    {
+      "href": "/careers",
+      "status": 200
+    },
+    {
+      "href": "/certifications",
+      "status": 200
+    },
+    {
+      "href": "/clients-partners",
+      "status": 200
+    },
+    {
+      "href": "/company-brochure",
+      "status": 200
+    },
+    {
+      "href": "/contact",
+      "status": 200
+    },
+    {
+      "href": "/industries",
+      "status": 200
+    },
+    {
+      "href": "/insights",
+      "status": 200
+    },
+    {
+      "href": "/insights/alcoa-plus-data-integrity-audit-readiness",
+      "status": 200
+    },
+    {
+      "href": "/insights/gamp-5-risk-based-csv-for-plc-scada-systems",
+      "status": 200
+    },
+    {
+      "href": "/insights/hvac-cleanroom-qualification-and-smoke-studies",
+      "status": 200
+    },
+    {
+      "href": "/insights/thermal-mapping-warehouses-and-cold-chains",
+      "status": 200
+    },
+    {
+      "href": "/privacy-terms",
+      "status": 200
+    },
+    {
+      "href": "/projects",
+      "status": 200
+    },
+    {
+      "href": "/quality-compliance",
+      "status": 200
+    },
+    {
+      "href": "/request-quote",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Cleanroom%20Equipment%20Supply",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Computer%20System%20Validation%20(CSV)",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Computer+System+Validation+(CSV)",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Digital%20Marketing%20and%20Branding%20Solutions",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Engineering%20and%20IT%20Solutions",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Epoxy%20Flooring%20and%20Waterproofing%20Solutions",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=HVAC%20%26%20Cleanroom%20Validation",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Interior%20Design%20and%20Workspace%20Solutions",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Engineering%20%26%20Validation",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Air%20Handling%20Units%20(AHU)",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Air%20Showers",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Biosafety%20Cabinets%20(BSC)",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20CIP%20and%20SIP%20Systems",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Cleanroom%20Panels%20and%20Accessories",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Dynamic%20Pass%20Boxes",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Laminar%20Air%20Flow%20(LAF)",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Mixing%20and%20Storage%20Vessels",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Pressure%20and%20Filtration%20Vessels",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Reverse%20Laminar%20Air%20Flow%20(RLAF)",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Stainless%20Steel%20Fabrication%20and%20Piping",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Static%20Pass%20Boxes",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Sterile%20Vessels%20and%20Tanks",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Terminal%20HEPA%20Modules",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Equipment%20Supply%20%E2%80%94%20Transfer%20Systems",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Software%20Solutions",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Software%20Solutions%20%E2%80%94%20DMS%20(Document%20Management%20System)",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Software%20Solutions%20%E2%80%94%20QMS%20(Quality%20Management%20System)",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Pharmaceutical%20Software%20Solutions%20%E2%80%94%20TMS%20(Training%20Management%20System)",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Regulatory%20and%20Compliance%20Consulting",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Turnkey%20Pharmaceutical%20Projects",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Turnkey+Pharmaceutical+Projects",
+      "status": 200
+    },
+    {
+      "href": "/request-quote?service=Validation%20and%20Qualification%20Services",
+      "status": 200
+    },
+    {
+      "href": "/services",
+      "status": 200
+    },
+    {
+      "href": "/services/computer-system-validation",
+      "status": 200
+    },
+    {
+      "href": "/services/digital-marketing",
+      "status": 200
+    },
+    {
+      "href": "/services/engineering-it",
+      "status": 200
+    },
+    {
+      "href": "/services/epoxy-flooring-waterproofing",
+      "status": 200
+    },
+    {
+      "href": "/services/interior-workspace",
+      "status": 200
+    },
+    {
+      "href": "/services/pharmaceutical-equipment",
+      "status": 200
+    },
+    {
+      "href": "/services/pharmaceutical-software",
+      "status": 200
+    },
+    {
+      "href": "/services/regulatory-compliance",
+      "status": 200
+    },
+    {
+      "href": "/services/turnkey-pharmaceutical-projects",
+      "status": 200
+    },
+    {
+      "href": "/services/validation-qualification",
+      "status": 200
+    },
+    {
+      "href": "/why-techval",
+      "status": 200
+    }
+  ],
+  "broken_internal_links": [],
+  "interactive": {
+    "mega_menu_visible": true,
+    "equipment_tabs": {
+      "all": 15,
+      "cleanroom": 9,
+      "process": 6
+    },
+    "mobile_drawer_visible": true,
+    "form_client_validation": true,
+    "form_pending_smtp_notice": true,
+    "form_sent_notice": false
+  },
+  "console_errors": [
+    "https://techval-iota.vercel.app/non-existent-audit-route-404: Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "page_errors": [],
+  "duplicate_titles": {},
+  "duplicate_descriptions": {}
+}

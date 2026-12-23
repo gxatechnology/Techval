@@ -1,23 +1,19 @@
 export const APPROVAL_FLAGS = {
   /**
-   * Set to true only after client confirms brand authorization to display
-   * third-party partner/client logo artwork on the public website.
-   * Extracted logo files are staged in /public/assets/partners/
+   * Client-confirmed brochure claims vs pending third-party / scope authorizations.
+   * Set to true ONLY upon written client confirmation & supporting evidence.
    */
   partnerLogosApproved: false,
-  /**
-   * Set to true only after supporting ISO 9001:2015 and Udyam certificates
-   * and registration numbers are supplied and approved for public display.
-   */
   certificatesVerified: false,
-  /**
-   * Set to true only when client-approved project case studies are populated.
-   */
   caseStudiesApproved: false,
-  /**
-   * Set to true only when verified active job openings are confirmed by HR.
-   */
   activeVacanciesPublished: false,
+  // V3 Reference & Scope Approval Gates
+  pureSteamQualityTestingApproved: false,
+  nitrogenSpecificValidationApproved: false,
+  csaApproved: false,
+  testingLabScopeApproved: false,
+  cmMaintenanceScopeConfirmed: false,
+  teamGalleryPhotosApproved: false,
 } as const;
 
 export const COMPANY_INFO = {
@@ -27,7 +23,7 @@ export const COMPANY_INFO = {
   established: "2023",
   tagline: "Where Technology Meets Trust.",
   positioning: "Complete Solutions for Pharmaceutical Excellence",
-  subHeadline: "Engineering. Validation. Compliance. Technology.",
+  subHeadline: "Validation. Qualification. Engineering. Compliance.",
   summary:
     "Techval™ Services was established in 2023 to provide pharmaceutical engineering, validation and compliance support to organizations operating in regulated industries. Our team brings 10–15 years of industry experience, combining practical technical knowledge with structured documentation and customer-focused project execution.",
   extendedSummary:
@@ -71,17 +67,17 @@ export const CREDENTIALS: CredentialItem[] = [
   },
   {
     label: "Team Experience",
-    value: "10+ Years",
-    brochureClaim: "10–15 years of industry experience across team members",
+    value: "10–15 Years",
+    brochureClaim: "10+ Years (10–15 years across engineering & validation team)",
     verificationStatus: "verified-fact",
-    note: "Combined domain experience of engineering, validation, and compliance specialists.",
+    note: "Combined domain experience across pharmaceutical engineering, validation, and compliance.",
   },
   {
     label: "Quality Management",
     value: "ISO 9001:2015",
     brochureClaim: "ISO 9001:2015 (Brochure-Listed)",
     verificationStatus: "pending-documentation",
-    note: "Listed in the corporate brochure; certificate copy and registration number pending client submission prior to displaying formal seal artwork.",
+    note: "Listed in the corporate brochure; certificate copy and registration number pending client verification prior to displaying formal certification seal artwork.",
   },
   {
     label: "Business Registration",
@@ -99,8 +95,9 @@ export interface IndustrySector {
   image: string;
   alt: string;
   summary: string;
+  subSegments: string[];
   regulatoryFocus: string[];
-  keyServices: string[];
+  keyServices: { label: string; href: string }[];
 }
 
 export const INDUSTRIES: IndustrySector[] = [
@@ -108,64 +105,68 @@ export const INDUSTRIES: IndustrySector[] = [
     slug: "pharmaceutical",
     name: "Pharmaceuticals",
     shortTitle: "Pharmaceutical",
-    image: "/assets/industries/pharmaceutical.webp",
-    alt: "Modern GMP pharmaceutical sterile manufacturing cleanroom with stainless steel bioreactors and isolator line",
+    image: "/assets/images/v3/pharma-industry.svg",
+    alt: "Illustrative visual: Indian pharmaceutical sterile manufacturing line with stainless process vessels and cleanroom partitions",
     summary:
-      "End-to-end engineering, cleanroom infrastructure, equipment qualification, process validation, and GAMP 5 computer system validation for API, oral solid dosage, and sterile formulation facilities.",
+      "End-to-end facility engineering, cleanroom HVAC validation, utility & process qualification, thermal mapping, and GAMP 5 computer system validation across sterile, non-sterile, and API manufacturing environments.",
+    subSegments: ["Sterile Formulations", "Oral Solid Dosage (OSD)", "API Manufacturing", "Quality Control Labs"],
     regulatoryFocus: ["FDA 21 CFR Part 11", "EU-GMP", "WHO-GMP", "MHRA"],
     keyServices: [
-      "Turnkey Pharmaceutical Projects",
-      "Validation & Qualification Services",
-      "Computer System Validation (CSV)",
-      "Regulatory & Compliance Consulting",
+      { label: "Validation & Qualification", href: "/services/validation-qualification" },
+      { label: "Computer System Validation (CSV)", href: "/services/computer-system-validation" },
+      { label: "HVAC & Cleanroom Validation", href: "/services/hvac-cleanroom-validation" },
+      { label: "Turnkey Pharmaceutical Projects", href: "/services/turnkey-pharmaceutical-projects" },
     ],
   },
   {
     slug: "biotechnology",
     name: "Biotechnology",
     shortTitle: "Biotechnology",
-    image: "/assets/industries/biotechnology.webp",
-    alt: "Biotechnology laboratory suite featuring stainless steel bioreactors and analytical process monitoring",
+    image: "/assets/images/v3/biotech-industry.svg",
+    alt: "Illustrative visual: Modern Indian biotechnology bioprocess laboratory with stainless bioreactor skids and monitoring panels",
     summary:
-      "Controlled environment engineering, biosafety equipment supply, sterile utility qualification, and automated SCADA/EMS validation supporting upstream and downstream bioprocessing operations.",
+      "Containment biosafety equipment supply, sterile utility qualification, airflow visualization studies, and automated SCADA/EMS computer system validation supporting bioprocess operations.",
+    subSegments: ["Upstream & Downstream Bioprocess", "Biosafety Labs", "Clean Utilities (PW/WFI)", "Cold Chain Storage"],
     regulatoryFocus: ["GAMP 5", "EU Annex 11", "ALCOA+ Data Integrity", "WHO-GMP"],
     keyServices: [
-      "Pharmaceutical Equipment Supply",
-      "Computer System Validation (CSV)",
-      "Engineering & IT Solutions",
-      "Pharmaceutical Software Solutions",
+      { label: "Airflow Visualization (Smoke Studies)", href: "/services/airflow-visualization" },
+      { label: "Utility Qualification", href: "/services/utility-qualification" },
+      { label: "Pharmaceutical Equipment Supply", href: "/services/pharmaceutical-equipment" },
+      { label: "Temperature Mapping", href: "/services/temperature-mapping" },
     ],
   },
   {
     slug: "medical-devices",
     name: "Medical Devices",
     shortTitle: "Medical Devices",
-    image: "/assets/industries/medical-devices.webp",
-    alt: "ISO-classified medical device assembly and precision optical quality inspection cleanroom",
+    image: "/assets/images/v3/medical-device-industry.svg",
+    alt: "Illustrative visual: Controlled ISO-classified medical device assembly and inspection cleanroom in India",
     summary:
-      "ISO-classified cleanroom layouts, HVAC validation, environmental monitoring, calibration support, and quality management documentation aligned with medical device manufacturing controls.",
-    regulatoryFocus: ["ISO Standards", "QMS Documentation", "Data Integrity", "Risk Assessment"],
+      "ISO-classified cleanroom HVAC qualification, compressed air & gas validation, sterilization validation, calibration support, and quality system documentation tailored for medical device manufacturing.",
+    subSegments: ["ISO Classified Assembly", "Sterile Packaging & Autoclaves", "QC Inspection Rooms", "Controlled Warehousing"],
+    regulatoryFocus: ["ISO 14644", "ISO Standards", "QMS Documentation", "Data Integrity"],
     keyServices: [
-      "HVAC & Cleanroom Validation",
-      "Equipment Qualification (IQ/OQ/PQ)",
-      "Regulatory & Compliance Consulting",
-      "Epoxy Flooring & Waterproofing",
+      { label: "HVAC & Cleanroom Validation", href: "/services/hvac-cleanroom-validation" },
+      { label: "Sterilization Validation", href: "/services/sterilization-validation" },
+      { label: "Calibration Services", href: "/services/calibration" },
+      { label: "Regulatory & Compliance Consulting", href: "/services/regulatory-compliance" },
     ],
   },
   {
     slug: "hospitals-healthcare",
     name: "Hospitals & Healthcare",
     shortTitle: "Hospitals & Healthcare",
-    image: "/assets/industries/hospitals-healthcare.webp",
-    alt: "Modern hospital sterile pharmacy cleanroom corridor with modular partitions and pass-through chambers",
+    image: "/assets/images/v3/healthcare-industry.svg",
+    alt: "Illustrative visual: Hospital sterile compounding pharmacy cleanroom corridor with pass-through boxes and HEPA ceiling",
     summary:
-      "Controlled sterile compounding areas, laminar airflow & biosafety containment equipment, HVAC validation, temperature mapping, and compliant interior workspaces for healthcare institutions.",
+      "Controlled sterile compounding areas, laminar airflow & biosafety cabinets, HVAC balancing, cold-storage temperature mapping, and compliant workspace interiors for healthcare institutions.",
+    subSegments: ["Sterile Compounding", "Hospital CSSD & Autoclaves", "Cold Storage & Vaccine Refrigerators", "Cleanroom Interiors"],
     regulatoryFocus: ["HVAC Classification", "Temperature Mapping", "Sterilization Validation", "QMS Support"],
     keyServices: [
-      "Cleanroom Equipment Supply",
-      "Thermal Validation & Temperature Mapping",
-      "Interior Design & Workspace Solutions",
-      "Digital Marketing & Branding",
+      { label: "Temperature Mapping", href: "/services/temperature-mapping" },
+      { label: "Cleanroom Equipment Supply", href: "/services/pharmaceutical-equipment" },
+      { label: "Sterilization Validation", href: "/services/sterilization-validation" },
+      { label: "Interior & Workspace Solutions", href: "/services/interior-workspace" },
     ],
   },
 ];
@@ -173,38 +174,44 @@ export const INDUSTRIES: IndustrySector[] = [
 export const CORE_STRENGTHS = [
   {
     title: "Regulatory Expertise",
-    description: "Solutions aligned with FDA, WHO-GMP, EU-GMP & MHRA expectations and applicable data-integrity principles.",
+    description:
+      "Solutions aligned with FDA, WHO-GMP, EU-GMP, MHRA, GAMP 5, and applicable ALCOA+ data-integrity principles.",
   },
   {
     title: "Quality-Driven Approach",
-    description: "Focused on compliance, operational reliability, and documented evidence at every project stage.",
+    description:
+      "Focused on compliance, operational reliability, clear scope definition, and documented evidence at every stage.",
   },
   {
     title: "Turnkey Execution",
-    description: "Single-point technical partner from initial facility concept and engineering through qualification.",
+    description:
+      "Single-point technical partner from initial facility concept and GMP engineering through qualification handover.",
   },
   {
     title: "Inspection-Ready Documentation",
-    description: "Comprehensive, structured protocols and validation documentation aligned with global quality standards.",
+    description:
+      "Comprehensive, traceable validation protocols, raw observation records, and summary reports aligned with global standards.",
   },
   {
     title: "Industry Experience",
-    description: "Experienced engineers and validation specialists bringing 10–15 years of hands-on domain knowledge.",
+    description:
+      "Experienced engineers and validation specialists bringing 10–15 years of practical regulated manufacturing knowledge.",
   },
   {
     title: "Customer Commitment",
-    description: "Customized technical solutions delivered with dependable schedules and responsive engineering support.",
+    description:
+      "Customized technical execution delivered with dependable schedules and responsive engineering coordination.",
   },
 ] as const;
 
 export const REGULATORY_FRAMEWORKS = [
-  { code: "FDA 21 CFR Part 11", scope: "Electronic records, electronic signatures, audit trails, and access controls" },
-  { code: "EU Annex 11", scope: "Computerized system lifecycle governance and risk-based validation" },
-  { code: "GAMP 5", scope: "Risk-based approach to compliant GxP computerized systems" },
-  { code: "WHO-GMP", scope: "Good Manufacturing Practices for pharmaceutical facilities and utilities" },
-  { code: "EU-GMP", scope: "European pharmaceutical manufacturing, sterile cleanroom, and quality standards" },
-  { code: "US FDA & MHRA", scope: "Inspection readiness, ALCOA+ data integrity, and documented qualification" },
-  { code: "ISO Standards", scope: "Cleanroom classification, quality management systems, and calibration discipline" },
+  { code: "FDA 21 CFR Part 11", scope: "Electronic records, electronic signatures, audit trails, and role-based access controls" },
+  { code: "EU Annex 11 & 15", scope: "Computerized system lifecycle governance, qualification, and risk-based validation" },
+  { code: "GAMP 5", scope: "Risk-based lifecycle approach to compliant GxP computerized systems" },
+  { code: "WHO-GMP & TRS", scope: "Good Manufacturing Practices for pharmaceutical facilities, utilities, and thermal mapping" },
+  { code: "EU-GMP Annex 1", scope: "Sterile manufacturing cleanroom qualification, airflow visualization, and contamination control" },
+  { code: "US FDA & MHRA", scope: "Inspection readiness, ALCOA+ data integrity, and documented qualification evidence" },
+  { code: "ISO 14644 / ISO 8573", scope: "Cleanroom classification, compressed air & gas purity parameters, and calibration discipline" },
 ] as const;
 
 export const BROCHURE_PARTNERS = [

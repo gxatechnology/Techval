@@ -68,14 +68,17 @@ export default function AboutPage() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[16/10] rounded-2xl overflow-hidden border border-[#DBE4E2] shadow-md">
               <Image
-                src="/assets/services/about-techval-team.webp"
-                alt="Techval Services engineering and validation team collaborating over facility drawings"
+                src="/assets/images/v3/about-team-concept.webp"
+                alt="Illustrative visual: Indian pharmaceutical engineers reviewing cleanroom facility blueprints"
                 fill
                 priority
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 48vw"
               />
             </div>
+            <p className="mt-2 text-[11px] text-[#475569] text-right">
+              Illustrative engineering review concept — not actual Techval staff or premises.
+            </p>
           </div>
         </div>
       </section>

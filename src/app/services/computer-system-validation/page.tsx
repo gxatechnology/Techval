@@ -1,31 +1,34 @@
 import type { Metadata } from "next";
-import { CheckCircle2, Cpu, ShieldCheck } from "lucide-react";
+import { CheckCircle2, Cpu, ShieldCheck, ShieldAlert } from "lucide-react";
 import {
   CSV_SYSTEMS_SUPPORTED,
   CSV_TECHNICAL_SCOPE,
   type ServiceCategory,
 } from "@/data/services";
-import { REGULATORY_FRAMEWORKS } from "@/data/company";
+import { APPROVAL_FLAGS, REGULATORY_FRAMEWORKS } from "@/data/company";
 import { ServicePageShell } from "@/components/ServicePageShell";
 
 const csvService: ServiceCategory = {
   id: "computer-system-validation",
-  number: "02A",
+  number: "01A",
   slug: "computer-system-validation",
   href: "/services/computer-system-validation",
+  family: "validation",
+  familyLabel: "Validation & Qualification",
   title: "Computer System Validation (CSV)",
   shortTitle: "Computer System Validation",
   tagline: "GAMP 5 Risk-Based Validation for GMP Computerized Systems",
   summary:
     "Comprehensive Computer System Validation supporting compliance with FDA 21 CFR Part 11, EU Annex 11, WHO-GMP, EU-GMP, US FDA requirements, and ALCOA+ data integrity principles.",
-  heroImage: "/assets/services/engineering-it-scada.webp",
-  heroAlt: "Engineers validating SCADA HMI and automated pharmaceutical process control systems",
+  heroImage: "/assets/images/v3/csv.svg",
+  heroAlt: "Conceptual schematic of GAMP 5 Computer System Validation lifecycle for PLC, SCADA, EMS and GxP systems",
+  isIllustrativePeople: false,
   subServices: [...CSV_TECHNICAL_SCOPE],
   industries: ["Pharmaceuticals", "Biotechnology", "Medical Devices", "Hospitals & Healthcare"],
   relatedHrefs: [
     "/services/validation-qualification",
     "/services/regulatory-compliance",
-    "/services/pharmaceutical-software",
+    "/services/engineering-it",
   ],
 };
 
@@ -99,7 +102,7 @@ export default function ComputerSystemValidationPage() {
           </div>
 
           {/* Regulatory Alignment */}
-          <div className="lg:col-span-6 bg-[#123B4A] text-white rounded-xl p-6 sm:p-8 flex flex-col justify-between">
+          <div className="lg:col-span-6 bg-[#10263A] text-white rounded-xl p-6 sm:p-8 flex flex-col justify-between">
             <div>
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#6EE7B7] mb-2">
                 <ShieldCheck className="h-4 w-4" aria-hidden="true" />
@@ -132,6 +135,21 @@ export default function ComputerSystemValidationPage() {
             <p className="mt-6 pt-4 border-t border-white/15 text-[11px] text-white/70 leading-relaxed">
               Note: Validation activities are executed to support alignment with applicable regulatory guidelines and the client’s approved quality management system; regulatory inspection outcomes remain the responsibility of the regulated organization.
             </p>
+          </div>
+        </div>
+
+        {/* CSA Governance Note */}
+        <div id="csa-staging" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-8">
+          <div className="rounded-xl border border-[#D7E0E4] bg-white p-5 flex items-start gap-3">
+            <ShieldAlert className="h-5 w-5 text-[#075985] shrink-0 mt-0.5" aria-hidden="true" />
+            <div className="text-xs sm:text-sm text-[#475569] leading-relaxed">
+              <strong className="text-[#18222C]">
+                Computer Software Assurance (CSA) Scope Status:
+              </strong>{" "}
+              {APPROVAL_FLAGS.csaApproved
+                ? "Risk-based FDA Computer Software Assurance (CSA) execution is supported alongside traditional GAMP 5 CSV."
+                : "Techval™ Services delivers risk-based GAMP 5 CSV. Standalone FDA Computer Software Assurance (CSA) consulting scope is pending client confirmation prior to formal service listing."}
+            </div>
           </div>
         </div>
       </section>

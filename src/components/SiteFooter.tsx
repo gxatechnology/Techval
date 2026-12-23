@@ -4,13 +4,16 @@ import Image from "next/image";
 import { Phone, Mail, MapPin, FileDown, MessageSquare } from "lucide-react";
 import { LinkedInIcon } from "@/components/BrandIcons";
 import { COMPANY_INFO, buildWhatsAppLink } from "@/data/company";
-import { PRIMARY_SERVICES } from "@/data/services";
+import { PRIMARY_SERVICES, VALIDATION_DIVISIONS } from "@/data/services";
 
 export function SiteFooter() {
   const currentYear = new Date().getFullYear();
+  const engineeringAndDigital = PRIMARY_SERVICES.filter(
+    (s) => s.id !== "validation-qualification" && s.id !== "computer-system-validation"
+  );
 
   return (
-    <footer className="bg-[#123B4A] text-white border-t border-[#0D2D38]">
+    <footer className="bg-[#10263A] text-white border-t border-[#0A1A29] pb-20 md:pb-0">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
           {/* Brand Summary */}
@@ -27,16 +30,16 @@ export function SiteFooter() {
               </div>
               <div>
                 <div className="font-heading text-xl font-bold tracking-tight text-white">
-                  TECHVAL<span className="text-[#34D399]">.</span>
+                  TECHVAL<span className="text-[#2DD4BF]">.</span>
                 </div>
-                <div className="text-[11px] uppercase tracking-[0.14em] text-white/70">
+                <div className="text-[11px] uppercase tracking-[0.14em] text-white/75">
                   {COMPANY_INFO.tagline}
                 </div>
               </div>
             </Link>
 
             <p className="text-sm text-white/80 leading-relaxed max-w-sm">
-              {COMPANY_INFO.legalDisplayName} supports pharmaceutical, biotechnology, medical device, and healthcare organizations with engineering, validation, compliance, and digital infrastructure solutions.
+              {COMPANY_INFO.legalDisplayName} supports pharmaceutical, biotechnology, medical device, and healthcare organizations with validation, qualification, engineering, and GMP compliance solutions.
             </p>
 
             <div className="flex flex-wrap gap-3 pt-1">
@@ -45,7 +48,7 @@ export function SiteFooter() {
                 download={COMPANY_INFO.brochureFilename}
                 className="inline-flex items-center gap-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 px-3.5 py-2 text-xs font-semibold text-white transition-colors"
               >
-                <FileDown className="h-4 w-4 text-[#34D399]" aria-hidden="true" />
+                <FileDown className="h-4 w-4 text-[#2DD4BF]" aria-hidden="true" />
                 <span>Download Brochure (PDF)</span>
               </a>
               <a
@@ -54,65 +57,57 @@ export function SiteFooter() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-md bg-white/10 hover:bg-white/20 border border-white/15 px-3.5 py-2 text-xs font-semibold text-white transition-colors"
               >
-                <LinkedInIcon className="h-4 w-4 text-[#34D399]" />
+                <LinkedInIcon className="h-4 w-4 text-[#2DD4BF]" />
                 <span>LinkedIn</span>
               </a>
             </div>
           </div>
 
-          {/* Core Services */}
+          {/* Primary Validation Divisions */}
           <div className="lg:col-span-3">
-            <h2 className="font-heading text-sm font-semibold uppercase tracking-wider text-[#6EE7B7] mb-4">
-              Core Services
+            <h2 className="font-heading text-xs font-bold uppercase tracking-wider text-[#2DD4BF] mb-4">
+              Validation & Qualification
             </h2>
-            <ul className="space-y-2 text-sm text-white/80">
-              <li>
-                <Link
-                  href="/services/computer-system-validation"
-                  className="hover:text-white transition-colors font-medium text-white"
-                >
-                  Computer System Validation (CSV)
-                </Link>
-              </li>
-              {PRIMARY_SERVICES.map((svc) => (
-                <li key={svc.id}>
-                  <Link href={svc.href} className="hover:text-white transition-colors">
-                    {svc.title}
+            <ul className="space-y-2 text-xs sm:text-sm text-white/80">
+              {VALIDATION_DIVISIONS.slice(0, 9).map((div) => (
+                <li key={div.id}>
+                  <Link href={div.href} className="hover:text-white transition-colors">
+                    {div.title}
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/services/validation-qualification"
+                  className="font-semibold text-[#2DD4BF] hover:underline"
+                >
+                  All 12 Validation Divisions &rarr;
+                </Link>
+              </li>
             </ul>
           </div>
 
-          {/* Quick Navigation */}
+          {/* Engineering, Consulting & Company */}
           <div className="lg:col-span-2">
-            <h2 className="font-heading text-sm font-semibold uppercase tracking-wider text-[#6EE7B7] mb-4">
-              Company
+            <h2 className="font-heading text-xs font-bold uppercase tracking-wider text-[#2DD4BF] mb-4">
+              Engineering & Company
             </h2>
-            <ul className="space-y-2 text-sm text-white/80">
-              <li>
+            <ul className="space-y-2 text-xs sm:text-sm text-white/80">
+              {engineeringAndDigital.slice(0, 5).map((svc) => (
+                <li key={svc.id}>
+                  <Link href={svc.href} className="hover:text-white transition-colors">
+                    {svc.shortTitle}
+                  </Link>
+                </li>
+              ))}
+              <li className="pt-2 border-t border-white/10">
                 <Link href="/about" className="hover:text-white transition-colors">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/why-techval" className="hover:text-white transition-colors">
-                  Why Choose Techval
-                </Link>
-              </li>
-              <li>
                 <Link href="/industries" className="hover:text-white transition-colors">
-                  Industries We Serve
-                </Link>
-              </li>
-              <li>
-                <Link href="/projects" className="hover:text-white transition-colors">
-                  Projects & Case Studies
-                </Link>
-              </li>
-              <li>
-                <Link href="/clients-partners" className="hover:text-white transition-colors">
-                  Clients & Partners
+                  Industries
                 </Link>
               </li>
               <li>
@@ -121,18 +116,8 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link href="/certifications" className="hover:text-white transition-colors">
-                  Certifications
-                </Link>
-              </li>
-              <li>
-                <Link href="/careers" className="hover:text-white transition-colors">
-                  Careers
-                </Link>
-              </li>
-              <li>
                 <Link href="/insights" className="hover:text-white transition-colors">
-                  Insights
+                  Technical Insights
                 </Link>
               </li>
             </ul>
@@ -140,12 +125,12 @@ export function SiteFooter() {
 
           {/* Contact Information */}
           <div className="lg:col-span-3">
-            <h2 className="font-heading text-sm font-semibold uppercase tracking-wider text-[#6EE7B7] mb-4">
+            <h2 className="font-heading text-xs font-bold uppercase tracking-wider text-[#2DD4BF] mb-4">
               Contact Details
             </h2>
             <ul className="space-y-3 text-sm text-white/85">
               <li className="flex items-start gap-2.5">
-                <MapPin className="h-4 w-4 text-[#34D399] shrink-0 mt-1" aria-hidden="true" />
+                <MapPin className="h-4 w-4 text-[#2DD4BF] shrink-0 mt-1" aria-hidden="true" />
                 <span>{COMPANY_INFO.address}</span>
               </li>
               <li>
@@ -153,7 +138,7 @@ export function SiteFooter() {
                   href={COMPANY_INFO.phoneHref}
                   className="flex items-center gap-2.5 hover:text-white transition-colors"
                 >
-                  <Phone className="h-4 w-4 text-[#34D399] shrink-0" aria-hidden="true" />
+                  <Phone className="h-4 w-4 text-[#2DD4BF] shrink-0" aria-hidden="true" />
                   <span>{COMPANY_INFO.phone}</span>
                 </a>
               </li>
@@ -162,16 +147,16 @@ export function SiteFooter() {
                   href={COMPANY_INFO.emailHref}
                   className="flex items-center gap-2.5 hover:text-white transition-colors"
                 >
-                  <Mail className="h-4 w-4 text-[#34D399] shrink-0" aria-hidden="true" />
+                  <Mail className="h-4 w-4 text-[#2DD4BF] shrink-0" aria-hidden="true" />
                   <span>{COMPANY_INFO.email}</span>
                 </a>
               </li>
               <li>
                 <a
-                  href={buildWhatsAppLink("Hello Techval Services, I would like to connect regarding your engineering and validation services.")}
+                  href={buildWhatsAppLink("Hello Techval Services, I would like to connect regarding your validation and engineering services.")}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2.5 text-[#6EE7B7] hover:text-white transition-colors font-medium"
+                  className="inline-flex items-center gap-2.5 text-[#2DD4BF] hover:text-white transition-colors font-medium"
                 >
                   <MessageSquare className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>WhatsApp Business Enquiry</span>
@@ -182,9 +167,9 @@ export function SiteFooter() {
             <div className="mt-5 pt-4 border-t border-white/15">
               <Link
                 href="/request-quote"
-                className="w-full inline-flex items-center justify-center rounded-md bg-[#0A9B65] hover:bg-[#077D51] px-4 py-2.5 text-sm font-semibold text-white transition-colors"
+                className="w-full inline-flex items-center justify-center rounded-md bg-[#087F66] hover:bg-[#066652] px-4 py-2.5 text-sm font-semibold text-white transition-colors"
               >
-                Request a Quote
+                Request a Technical Quote
               </Link>
             </div>
           </div>
@@ -199,11 +184,14 @@ export function SiteFooter() {
             <Link href="/privacy-terms" className="hover:text-white transition-colors">
               Privacy Policy & Terms
             </Link>
-            <Link href="/company-brochure" className="hover:text-white transition-colors">
-              Corporate Brochure
+            <Link href="/certifications" className="hover:text-white transition-colors">
+              Credentials
             </Link>
-            <Link href="/contact" className="hover:text-white transition-colors">
-              Contact Us
+            <Link href="/company-brochure" className="hover:text-white transition-colors">
+              Brochure
+            </Link>
+            <Link href="/careers" className="hover:text-white transition-colors">
+              Careers
             </Link>
           </div>
         </div>

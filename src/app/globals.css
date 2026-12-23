@@ -1,33 +1,34 @@
 @import "tailwindcss";
 
 :root {
-  --brand-emerald: #0a9b65;
-  --brand-emerald-dark: #077d51;
-  --brand-emerald-ink: #066a44;
-  --brand-emerald-soft: #ecf7f2;
-  --brand-blue: #075985;
-  --brand-blue-dark: #054263;
-  --brand-blue-soft: #eef6fb;
-  --brand-navy: #123b4a;
-  --surface-white: #ffffff;
-  --surface-soft: #f4f8f7;
-  --surface-warm: #f6f5ef;
-  --ink-primary: #20282d;
-  --ink-secondary: #46545d;
-  --ink-muted: #5d6c75;
-  --border-subtle: #dbe4e2;
-  --border-strong: #c2d1ce;
+  /* Derived directly from official Techval geometric mark (#02D3B1, #048EB1, #0287B8, #0144BB) */
+  --tv-navy: #10263a;
+  --tv-navy-deep: #0a1a29;
+  --tv-teal: #087f66;
+  --tv-teal-hover: #066652;
+  --tv-teal-bright: #2dd4bf;
+  --tv-teal-soft: #eaf6f3;
+  --tv-blue: #075985;
+  --tv-blue-dark: #054263;
+  --tv-blue-soft: #eef6fb;
+  --tv-surface: #ffffff;
+  --tv-surface-muted: #f4f7f8;
+  --tv-surface-warm: #f7f6f1;
+  --tv-ink: #18222c;
+  --tv-ink-muted: #475569;
+  --tv-ink-subtle: #64748b;
+  --tv-border: #d7e0e4;
+  --tv-border-strong: #b9c8cf;
 }
 
 @theme inline {
-  --color-background: var(--surface-white);
-  --color-foreground: var(--ink-primary);
-  --color-emerald-brand: var(--brand-emerald);
-  --color-emerald-brand-dark: var(--brand-emerald-dark);
-  --color-blue-brand: var(--brand-blue);
-  --color-navy-brand: var(--brand-navy);
-  --color-surface-soft: var(--surface-soft);
-  --color-surface-warm: var(--surface-warm);
+  --color-background: var(--tv-surface);
+  --color-foreground: var(--tv-ink);
+  --color-tv-navy: var(--tv-navy);
+  --color-tv-teal: var(--tv-teal);
+  --color-tv-blue: var(--tv-blue);
+  --color-tv-surface-muted: var(--tv-surface-muted);
+  --color-tv-surface-warm: var(--tv-surface-warm);
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-heading: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
@@ -44,9 +45,10 @@ html {
 }
 
 body {
-  background-color: var(--surface-white);
-  color: var(--ink-primary);
-  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  background-color: var(--tv-surface);
+  color: var(--tv-ink);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-size: 16px;
   line-height: 1.6;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
@@ -58,19 +60,25 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
   letter-spacing: -0.02em;
 }
 
-/* Accessible visible keyboard focus */
+/* Visible accessible keyboard focus ring */
 :focus-visible {
-  outline: 2px solid var(--brand-blue);
+  outline: 2px solid var(--tv-blue);
   outline-offset: 2px;
 }
 
-/* Subtle architectural grid background utility */
-.bg-tech-grid {
-  background-image: linear-gradient(to right, rgba(18, 59, 74, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(18, 59, 74, 0.045) 1px, transparent 1px);
-  background-size: 40px 40px;
+/* Subtle engineering blueprint grid */
+.bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 38, 58, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 38, 58, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Mobile bottom bar safe-area spacing */
+.pb-safe-mobile {
+  padding-bottom: max(0.625rem, env(safe-area-inset-bottom));
 }

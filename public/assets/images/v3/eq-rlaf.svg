@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E3A52" stroke-width="0.75"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1E2E"/>
+      <stop offset="100%" stop-color="#10263A"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity="0.55"/>
+  <rect x="24" y="24" width="912" height="492" rx="12" fill="none" stroke="#2DD4BF" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <rect x="48" y="46" width="144" height="26" rx="4" fill="#087F66"/>
+  <text x="60" y="63" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF">CLEANROOM EQ 05</text>
+  <text x="912" y="63" text-anchor="end" font-family="monospace" font-size="11" fill="#94A3B8">CONCEPTUAL ENGINEERING SCHEMATIC</text>
+
+  <text x="48" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Reverse Laminar Air Flow (RLAF)</text>
+  <text x="48" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#CBD5E1">Negative-pressure powder containment booths for API sampling &amp; dispensing</text>
+
+  <g transform="translate(48, 162)">
+    <rect width="864" height="286" rx="10" fill="#0A1926" stroke="#1E3A52" stroke-width="1.5"/>
+    
+    <line x1="60" y1="54" x2="804" y2="54" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 4"/>
+    <rect x="96" y="84" width="184" height="164" rx="26" fill="#10263A" stroke="#2DD4BF" stroke-width="2"/>
+    <line x1="188" y1="54" x2="188" y2="84" stroke="#2DD4BF" stroke-width="3"/>
+    <circle cx="188" cy="148" r="26" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="188" y="153" text-anchor="middle" font-family="monospace" font-size="12" fill="#E2E8F0">SS316L</text>
+    <text x="188" y="212" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#FFF">RLAF BOOTH</text>
+    <rect x="320" y="84" width="484" height="164" rx="8" fill="#10263A" stroke="#1E3A52" stroke-width="1.5"/>
+    <text x="344" y="120" font-family="monospace" font-size="12" fill="#2DD4BF">SANITARY ENGINEERING SCOPE</text>
+    <text x="344" y="152" font-family="sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Powder Sampling &amp; Dispensing Containment</text>
+    <text x="344" y="182" font-family="sans-serif" font-size="13" fill="#CBD5E1">Downflow HEPA canopy, multi-stage exhaust filtration &amp; PVC strip enclosure</text>
+    <text x="344" y="218" font-family="monospace" font-size="12" fill="#94A3B8">URS Alignment  |  FAT / SAT  |  IQ / OQ / PQ Ready</text>
+    
+  </g>
+
+  <rect x="48" y="472" width="106" height="26" rx="4" fill="#10263A" stroke="#2DD4BF" stroke-opacity="0.35"/><text x="59" y="489" font-family="monospace" font-size="11" fill="#A7F3D0" font-weight="600">API Weighing</text><rect x="164" y="472" width="84" height="26" rx="4" fill="#10263A" stroke="#2DD4BF" stroke-opacity="0.35"/><text x="175" y="489" font-family="monospace" font-size="11" fill="#A7F3D0" font-weight="600">Sampling</text><rect x="258" y="472" width="127" height="26" rx="4" fill="#10263A" stroke="#2DD4BF" stroke-opacity="0.35"/><text x="269" y="489" font-family="monospace" font-size="11" fill="#A7F3D0" font-weight="600">Operator Safety</text><rect x="395" y="472" width="106" height="26" rx="4" fill="#10263A" stroke="#2DD4BF" stroke-opacity="0.35"/><text x="406" y="489" font-family="monospace" font-size="11" fill="#A7F3D0" font-weight="600">HEPA Exhaust</text>
+</svg>

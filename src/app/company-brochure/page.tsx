@@ -97,17 +97,17 @@ export default function CompanyBrochurePage() {
           {/* Brochure Cover & Contents Summary */}
           <aside className="lg:col-span-4 space-y-6">
             <div className="rounded-xl border border-[#DBE4E2] bg-[#F4F8F7] p-5 space-y-3">
-              <div className="relative aspect-[16/10] rounded-lg overflow-hidden border border-[#C2D1CE] bg-white">
+              <div className="relative aspect-[16/10] rounded-lg overflow-hidden border border-[#C2D1CE] bg-[#10263A]">
                 <Image
-                  src="/assets/hero/hero-full-brochure.webp"
-                  alt="Techval Services brochure cover preview"
+                  src="/assets/images/v3/home-hero.webp"
+                  alt="Illustrative visual: Techval Services Indian pharmaceutical engineering overview"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 32vw"
                 />
               </div>
               <p className="text-xs text-[#46545D]">
-                Official 2-page corporate capabilities brochure (PDF).
+                Official 2-page corporate capabilities brochure (PDF). Visual above is illustrative.
               </p>
             </div>
 

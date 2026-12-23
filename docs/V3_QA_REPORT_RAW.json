@@ -1,0 +1,853 @@
+{
+  "public_routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "Techval\u2122 Services | Pharmaceutical Validation, Engineering & GMP Compliance",
+      "desc_len": 256,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 14
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "title": "About Us \u2014 Pharmaceutical Engineering, Validation & Compliance | Techval\u2122 Services",
+      "desc_len": 183,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/about",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/why-techval",
+      "status": 200,
+      "title": "Why Choose Techval \u2014 Six Core Execution Strengths | Techval\u2122 Services",
+      "desc_len": 223,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/why-techval",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/industries",
+      "status": 200,
+      "title": "Industries We Serve \u2014 Pharma, Biotech, Medical Devices & Healthcare | Techval\u2122 Services",
+      "desc_len": 203,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/industries",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 6
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "title": "Services \u2014 Pharmaceutical Validation, Engineering & Compliance | Techval\u2122 Services",
+      "desc_len": 224,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 12
+    },
+    {
+      "route": "/services/validation-qualification",
+      "status": 200,
+      "title": "Validation and Qualification Services \u2014 All 12 Divisions | Techval\u2122 Services",
+      "desc_len": 217,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/validation-qualification",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/services/computer-system-validation",
+      "status": 200,
+      "title": "Computer System Validation (CSV) \u2014 GAMP 5 & 21 CFR Part 11 Services | Techval\u2122 Services",
+      "desc_len": 199,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/computer-system-validation",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/services/airflow-visualization",
+      "status": 200,
+      "title": "Airflow Visualization Studies (AFVS / Smoke Study) \u2014 GMP Cleanrooms | Techval\u2122 Services",
+      "desc_len": 159,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/airflow-visualization",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/hvac-cleanroom-validation",
+      "status": 200,
+      "title": "HVAC and Cleanroom Validation Services \u2014 ISO 14644 & GMP | Techval\u2122 Services",
+      "desc_len": 184,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/hvac-cleanroom-validation",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/thermal-validation",
+      "status": 200,
+      "title": "Thermal Validation Services \u2014 Autoclaves, Ovens, Tunnels & Chambers | Techval\u2122 Services",
+      "desc_len": 149,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/thermal-validation",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/temperature-mapping",
+      "status": 200,
+      "title": "Warehouse & Cold Room Temperature Mapping Services \u2014 WHO TRS 961 | Techval\u2122 Services",
+      "desc_len": 168,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/temperature-mapping",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/compressed-air-gas-validation",
+      "status": 200,
+      "title": "Compressed Air & Process Gas Validation Services \u2014 Pharma GMP | Techval\u2122 Services",
+      "desc_len": 174,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/compressed-air-gas-validation",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/commissioning-qualification-validation",
+      "status": 200,
+      "title": "CQV & Pharmaceutical Equipment Qualification (IQ/OQ/PQ) Services | Techval\u2122 Services",
+      "desc_len": 164,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/commissioning-qualification-validation",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/utility-qualification",
+      "status": 200,
+      "title": "Pharmaceutical Utility Qualification \u2014 PW, WFI & Clean Steam | Techval\u2122 Services",
+      "desc_len": 158,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/utility-qualification",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/process-validation",
+      "status": 200,
+      "title": "Pharmaceutical Process Validation Services \u2014 CPP & CQA Control | Techval\u2122 Services",
+      "desc_len": 171,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/process-validation",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/cleaning-validation",
+      "status": 200,
+      "title": "Pharmaceutical Cleaning Validation Services \u2014 Swab & Rinse Protocols | Techval\u2122 Services",
+      "desc_len": 168,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/cleaning-validation",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/sterilization-validation",
+      "status": 200,
+      "title": "Sterilization Validation Services \u2014 Autoclaves & SIP Processes | Techval\u2122 Services",
+      "desc_len": 181,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/sterilization-validation",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/calibration",
+      "status": 200,
+      "title": "Pharmaceutical Calibration Services \u2014 Process & Cleanroom Instruments | Techval\u2122 Services",
+      "desc_len": 157,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/calibration",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 4
+    },
+    {
+      "route": "/services/regulatory-compliance",
+      "status": 200,
+      "title": "Regulatory and Compliance Consulting \u2014 GMP Quality Systems & Audit Readiness | Techval\u2122 Services",
+      "desc_len": 231,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/regulatory-compliance",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/services/turnkey-pharmaceutical-projects",
+      "status": 200,
+      "title": "Turnkey Pharmaceutical Projects \u2014 Concept to Commissioning | Techval\u2122 Services",
+      "desc_len": 212,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/turnkey-pharmaceutical-projects",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/services/pharmaceutical-equipment",
+      "status": 200,
+      "title": "Pharmaceutical Equipment Supply \u2014 Cleanroom & Process Equipment | Techval\u2122 Services",
+      "desc_len": 206,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/pharmaceutical-equipment",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 18
+    },
+    {
+      "route": "/services/engineering-it",
+      "status": 200,
+      "title": "Engineering and IT Solutions \u2014 SCADA, Networking & Calibration Support | Techval\u2122 Services",
+      "desc_len": 238,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/engineering-it",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/services/interior-workspace",
+      "status": 200,
+      "title": "Interior Design and Workspace Solutions \u2014 Corporate Offices & QC Labs | Techval\u2122 Services",
+      "desc_len": 232,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/interior-workspace",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/services/epoxy-flooring-waterproofing",
+      "status": 200,
+      "title": "Epoxy Flooring and Waterproofing Solutions \u2014 Cleanroom & Industrial Floors | Techval\u2122 Services",
+      "desc_len": 220,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/epoxy-flooring-waterproofing",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/services/pharmaceutical-software",
+      "status": 200,
+      "title": "Pharmaceutical Software Solutions \u2014 DMS, QMS & TMS Workflows | Techval\u2122 Services",
+      "desc_len": 202,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/pharmaceutical-software",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/services/digital-marketing",
+      "status": 200,
+      "title": "Digital Marketing and Branding Solutions \u2014 Pharma & Healthcare Growth | Techval\u2122 Services",
+      "desc_len": 210,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/services/digital-marketing",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/projects",
+      "status": 200,
+      "title": "Projects & Case Studies \u2014 Capability & Execution Framework | Techval\u2122 Services",
+      "desc_len": 223,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/projects",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/clients-partners",
+      "status": 200,
+      "title": "Clients and Core Partners | Techval\u2122 Services",
+      "desc_len": 144,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/clients-partners",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/quality-compliance",
+      "status": 200,
+      "title": "Quality and Compliance \u2014 GMP, GAMP 5 & Data Integrity Alignment | Techval\u2122 Services",
+      "desc_len": 173,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/quality-compliance",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/certifications",
+      "status": 200,
+      "title": "Certifications and Registrations | Techval\u2122 Services",
+      "desc_len": 188,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/certifications",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/company-brochure",
+      "status": 200,
+      "title": "Company Profile & Brochure (PDF Download) | Techval\u2122 Services",
+      "desc_len": 187,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/company-brochure",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 3
+    },
+    {
+      "route": "/careers",
+      "status": 200,
+      "title": "Careers \u2014 Join Our Engineering & Validation Team | Techval\u2122 Services",
+      "desc_len": 176,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/careers",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/insights",
+      "status": 200,
+      "title": "Blog and Insights \u2014 Pharmaceutical Validation & GMP Technical Briefs | Techval\u2122 Services",
+      "desc_len": 195,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/insights",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/insights/gamp-5-risk-based-csv-for-plc-scada-systems",
+      "status": 200,
+      "title": "Risk-Based Computer System Validation (CSV) for PLC, HMI, and SCADA Environments | Techval\u2122 Services",
+      "desc_len": 162,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/insights/gamp-5-risk-based-csv-for-plc-scada-systems",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/insights/hvac-cleanroom-qualification-and-smoke-studies",
+      "status": 200,
+      "title": "Integrating HVAC Qualification with Airflow Visualization (Smoke Studies) in GMP Suites | Techval\u2122 Services",
+      "desc_len": 153,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/insights/hvac-cleanroom-qualification-and-smoke-studies",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/insights/alcoa-plus-data-integrity-audit-readiness",
+      "status": 200,
+      "title": "Operationalizing ALCOA+ Data Integrity Across Hybrid and Electronic Quality Systems | Techval\u2122 Services",
+      "desc_len": 156,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/insights/alcoa-plus-data-integrity-audit-readiness",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/insights/thermal-mapping-warehouses-and-cold-chains",
+      "status": 200,
+      "title": "Best Practices for Warehouse Temperature Mapping and Cold Storage Qualification | Techval\u2122 Services",
+      "desc_len": 152,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/insights/thermal-mapping-warehouses-and-cold-chains",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "title": "Contact Us \u2014 Rudrapur Office, Phone, WhatsApp & Email | Techval\u2122 Services",
+      "desc_len": 169,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/contact",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/request-quote",
+      "status": 200,
+      "title": "Request a Quote \u2014 Technical Proposal & Consultation | Techval\u2122 Services",
+      "desc_len": 195,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/request-quote",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    },
+    {
+      "route": "/privacy-terms",
+      "status": 200,
+      "title": "Privacy Policy and Terms of Use | Techval\u2122 Services",
+      "desc_len": 130,
+      "robots_meta": "",
+      "canonical": "https://www.techval.in/privacy-terms",
+      "h1_count": 1,
+      "in_sitemap": true,
+      "overflow": false,
+      "img_count": 2
+    }
+  ],
+  "draft_routes": [
+    {
+      "route": "/preview/pure-steam-quality-testing",
+      "status": 200,
+      "title": "DRAFT \u2014 Pure Steam Quality Testing (PSQT) [Pending Client Approval] | Techval\u2122 Services",
+      "desc_len": 143,
+      "robots_meta": "noindex, nofollow",
+      "canonical": "https://www.techval.in",
+      "h1_count": 1,
+      "in_sitemap": false,
+      "overflow": false,
+      "img_count": 4
+    }
+  ],
+  "viewport_checks": [
+    {
+      "width": 320,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/computer-system-validation",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/temperature-mapping",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/pharmaceutical-equipment",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/request-quote",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/contact",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/computer-system-validation",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/temperature-mapping",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/pharmaceutical-equipment",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/request-quote",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "overflow": false
+    },
+    {
+      "width": 480,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 480,
+      "route": "/services",
+      "overflow": false
+    },
+    {
+      "width": 480,
+      "route": "/services/computer-system-validation",
+      "overflow": false
+    },
+    {
+      "width": 480,
+      "route": "/services/temperature-mapping",
+      "overflow": false
+    },
+    {
+      "width": 480,
+      "route": "/services/pharmaceutical-equipment",
+      "overflow": false
+    },
+    {
+      "width": 480,
+      "route": "/request-quote",
+      "overflow": false
+    },
+    {
+      "width": 480,
+      "route": "/contact",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/computer-system-validation",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/temperature-mapping",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/pharmaceutical-equipment",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/request-quote",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/contact",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/services",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/services/computer-system-validation",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/services/temperature-mapping",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/services/pharmaceutical-equipment",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/request-quote",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/contact",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/services",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/services/computer-system-validation",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/services/temperature-mapping",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/services/pharmaceutical-equipment",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/request-quote",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/contact",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/computer-system-validation",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/temperature-mapping",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/pharmaceutical-equipment",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/request-quote",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/computer-system-validation",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/temperature-mapping",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/pharmaceutical-equipment",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/request-quote",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/contact",
+      "overflow": false
+    }
+  ],
+  "broken_images": [],
+  "stale_image_refs": [],
+  "broken_internal_links": [],
+  "interactive": {
+    "mobile_drawer": true,
+    "mega_menu_keyboard_open_close": true,
+    "services_search_smoke": true,
+    "equipment_tabs": {
+      "all": 15,
+      "cleanroom": 9,
+      "process": 6
+    },
+    "quote_form": {
+      "prefill_value": "Airflow Visualization Studies (Smoke Studies)",
+      "invalid_caught": true,
+      "honest_pending_smtp": true
+    }
+  },
+  "mobile_contact_bar": {
+    "390": {
+      "visible": true,
+      "call_href": "tel:+919759301333",
+      "wa_href": "https://wa.me/919759301333?text=Hello%20Techval%20Services%2C%20I%20would%20like%20to%20enquire%20about%20Airflow%20Visualization%20(Smoke%20Studies%20%2F%20AFVS).",
+      "quote_href": "/request-quote?service=Airflow%20Visualization%20(Smoke%20Studies%20%2F%20AFVS)",
+      "tap_heights": {
+        "call": 44,
+        "wa": 44,
+        "quote": 44
+      }
+    },
+    "320": {
+      "visible": true,
+      "call_href": "tel:+919759301333",
+      "wa_href": "https://wa.me/919759301333?text=Hello%20Techval%20Services%2C%20I%20would%20like%20to%20enquire%20about%20Airflow%20Visualization%20(Smoke%20Studies%20%2F%20AFVS).",
+      "quote_href": "/request-quote?service=Airflow%20Visualization%20(Smoke%20Studies%20%2F%20AFVS)",
+      "tap_heights": {
+        "call": 44,
+        "wa": 44,
+        "quote": 44
+      }
+    },
+    "hides_on_input_focus": true
+  },
+  "throttled_mobile_perf": {
+    "ttfb_ms": 155,
+    "dom_content_loaded_ms": 718,
+    "load_ms": 3522,
+    "paints": [
+      {
+        "name": "first-paint",
+        "startTime": 2184
+      },
+      {
+        "name": "first-contentful-paint",
+        "startTime": 2184
+      }
+    ]
+  },
+  "console_errors": [
+    "http://127.0.0.1:3135/this-route-does-not-exist-v3: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "page_errors": [],
+  "technical_endpoints": {
+    "sitemap_status": 200,
+    "sitemap_count": 40,
+    "robots_status": 200,
+    "robots_text": "User-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /preview/\n\nSitemap: https://www.techval.in/sitemap.xml",
+    "api_get_status": 405,
+    "api_invalid_post_status": 422,
+    "brochure_pdf_status": 200,
+    "brochure_pdf_bytes": 6318384,
+    "custom_404_status": 404
+  }
+}

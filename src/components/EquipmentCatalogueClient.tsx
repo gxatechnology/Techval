@@ -76,7 +76,7 @@ export function EquipmentCatalogueClient() {
               className="bg-white border border-[#DBE4E2] rounded-xl overflow-hidden flex flex-col justify-between hover:border-[#0A9B65] transition-colors shadow-2xs"
             >
               <div>
-                <div className="relative aspect-[4/3] bg-[#E8EFED] overflow-hidden">
+                <div className="relative aspect-[16/9] bg-[#10263A] overflow-hidden">
                   <Image
                     src={item.image}
                     alt={item.alt}
@@ -84,7 +84,7 @@ export function EquipmentCatalogueClient() {
                     className="object-cover"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
-                  <span className="absolute top-3 left-3 text-[11px] font-semibold px-2.5 py-1 rounded bg-[#123B4A]/90 text-white">
+                  <span className="absolute top-3 left-3 text-[11px] font-semibold px-2.5 py-1 rounded bg-[#087F66] text-white">
                     {item.category}
                   </span>
                 </div>

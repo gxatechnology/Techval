@@ -3,18 +3,20 @@
 import React, { useState } from "react";
 import { Send, CheckCircle2, AlertTriangle, MessageSquare, Phone } from "lucide-react";
 import { COMPANY_INFO, INDUSTRIES, buildWhatsAppLink } from "@/data/company";
-import { PRIMARY_SERVICES } from "@/data/services";
+import { PRIMARY_SERVICES, VALIDATION_DIVISIONS } from "@/data/services";
 
 interface EnquiryFormProps {
   defaultService?: string;
   mode?: "quote" | "contact";
 }
 
-const SERVICE_OPTIONS = [
-  "Computer System Validation (CSV)",
-  ...PRIMARY_SERVICES.map((s) => s.title),
-  "General Technical Enquiry",
-];
+const SERVICE_OPTIONS = Array.from(
+  new Set([
+    ...VALIDATION_DIVISIONS.map((d) => d.title),
+    ...PRIMARY_SERVICES.map((s) => s.title),
+    "General Technical Enquiry",
+  ])
+);
 
 function resolveInitialService(defaultService: string): string {
   if (!defaultService) return SERVICE_OPTIONS[0];
