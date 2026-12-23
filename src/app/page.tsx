@@ -1,19 +1,8 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import {
-  ArrowRight,
-  CheckCircle2,
-  ShieldCheck,
-  Award,
-  Layers,
-  FileText,
-  Users,
-  HeartHandshake,
-  FileDown,
-  Eye,
-  Cpu,
-} from "lucide-react";
+import { ExternalLink, FileDown, Eye, CheckCircle2, ShieldCheck, Award, Layers, FileText, Users, HeartHandshake, ArrowRight, Cpu } from "lucide-react";
+import { getBrochureFileInfo } from "@/lib/brochure";
 import {
   COMPANY_INFO,
   CORE_STRENGTHS,
@@ -35,6 +24,7 @@ const STRENGTH_ICONS = [
 ];
 
 export default function HomePage() {
+  const brochureInfo = getBrochureFileInfo();
   return (
     <>
       {/* 1. HERO & VALUE PROPOSITION */}
@@ -421,50 +411,89 @@ export default function HomePage() {
       <section className="py-14 lg:py-20 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-2xl border border-[#D7E0E4] bg-[#F4F7F8] p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7 space-y-4">
+            <div className="lg:col-span-7 space-y-5">
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#075985]">
-                Corporate Profile
+                Corporate Profile &bull; {COMPANY_INFO.brochureTotalPages}-Page PDF
               </p>
               <h2 className="font-heading text-2xl sm:text-3xl font-bold text-[#18222C]">
-                Download the Techval™ Services Capabilities Brochure
+                {COMPANY_INFO.brochureTitle}
               </h2>
               <p className="text-sm sm:text-base text-[#475569] leading-relaxed max-w-2xl">
-                Review our pharmaceutical validation, CQV, GMP support, and turnkey project capabilities in a clean offline PDF overview.
+                {COMPANY_INFO.brochureDescription}
               </p>
-              <div className="pt-2 flex flex-wrap gap-3">
-                <Link
-                  href="/company-brochure"
+
+              <dl className="grid grid-cols-3 gap-3 max-w-lg pt-1">
+                <div className="rounded-lg bg-white border border-[#D7E0E4] px-3.5 py-2.5">
+                  <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748B]">
+                    Document type
+                  </dt>
+                  <dd className="mt-0.5 text-sm font-bold text-[#18222C]">
+                    {COMPANY_INFO.brochureDocumentType}
+                  </dd>
+                </div>
+                <div className="rounded-lg bg-white border border-[#D7E0E4] px-3.5 py-2.5">
+                  <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748B]">
+                    Total pages
+                  </dt>
+                  <dd className="mt-0.5 text-sm font-bold text-[#18222C]">
+                    {COMPANY_INFO.brochureTotalPages}
+                  </dd>
+                </div>
+                <div className="rounded-lg bg-white border border-[#D7E0E4] px-3.5 py-2.5">
+                  <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#64748B]">
+                    File size
+                  </dt>
+                  <dd className="mt-0.5 text-sm font-bold text-[#18222C]">
+                    {brochureInfo.sizeFormatted}
+                  </dd>
+                </div>
+              </dl>
+
+              <div className="pt-1 flex flex-wrap items-center gap-3">
+                <a
+                  href={COMPANY_INFO.brochurePath}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="min-h-[44px] inline-flex items-center gap-2 rounded-md bg-[#087F66] hover:bg-[#066652] px-5 py-3 text-sm font-semibold text-white transition-colors"
                 >
                   <Eye className="h-4 w-4" aria-hidden="true" />
                   <span>View Brochure</span>
-                </Link>
+                  <ExternalLink className="h-3.5 w-3.5 opacity-80" aria-hidden="true" />
+                </a>
                 <a
                   href={COMPANY_INFO.brochurePath}
                   download={COMPANY_INFO.brochureFilename}
                   className="min-h-[44px] inline-flex items-center gap-2 rounded-md border border-[#10263A] bg-white hover:bg-[#10263A] hover:text-white px-5 py-3 text-sm font-semibold text-[#10263A] transition-colors"
                 >
                   <FileDown className="h-4 w-4" aria-hidden="true" />
-                  <span>Download PDF</span>
+                  <span>Download Brochure</span>
                 </a>
+                <Link
+                  href="/company-brochure"
+                  className="inline-flex items-center gap-1.5 px-2 py-2 text-sm font-semibold text-[#075985] hover:underline"
+                >
+                  <span>Online Preview Page</span>
+                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </Link>
               </div>
             </div>
 
-            <div className="lg:col-span-5">
-              <div className="rounded-xl border border-[#B9C8CF] bg-[#10263A] p-6 text-white space-y-3">
-                <span className="font-mono text-[11px] text-[#2DD4BF] uppercase tracking-wider">
-                  PDF Summary
-                </span>
-                <div className="font-heading text-xl font-bold">
-                  Techval™ Services Corporate Brochure
-                </div>
-                <ul className="space-y-1.5 text-xs text-white/80">
-                  <li>&bull; AFVS, CSV/CSA/PLC, PSQT &amp; Thermal Validation</li>
-                  <li>&bull; Temperature Mapping, Compressed Air &amp; Gases, HVAC</li>
-                  <li>&bull; CQV, GMP Support Services &amp; Turnkey Projects</li>
-                  <li>&bull; Rudrapur, Uttarakhand Contact Details</li>
-                </ul>
-              </div>
+            <div className="lg:col-span-5 flex justify-center lg:justify-end">
+              <a
+                href={COMPANY_INFO.brochurePath}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Techval Services Corporate Brochure PDF"
+                className="group relative block w-full max-w-[260px] aspect-[1310/1853] rounded-xl overflow-hidden border border-[#B9C8CF] bg-white shadow-lg hover:shadow-xl transition-shadow"
+              >
+                <Image
+                  src={COMPANY_INFO.brochureCoverPath}
+                  alt="Cover page of Techval Services Corporate Brochure (18-page PDF)"
+                  fill
+                  className="object-contain object-top group-hover:scale-[1.01] transition-transform duration-200"
+                  sizes="260px"
+                />
+              </a>
             </div>
           </div>
         </div>

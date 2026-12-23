@@ -36,8 +36,14 @@ export const COMPANY_INFO = {
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=1st+Floor+73+MIG+Avas+Vikas+Rudrapur+Uttarakhand+263153+India",
   linkedinUrl: "https://www.linkedin.com/company/techval-services/",
-  brochurePath: "/assets/brochures/Techval-Services-Corporate-Brochure.pdf",
+  brochurePath: "/assets/brochures/techval-corporate-brochure.pdf",
+  brochureCoverPath: "/assets/brochures/techval-corporate-brochure-cover.webp",
   brochureFilename: "Techval-Services-Corporate-Brochure.pdf",
+  brochureTitle: "Techval Services Corporate Brochure",
+  brochureDocumentType: "PDF",
+  brochureTotalPages: 18,
+  brochureDescription:
+    "Explore our pharmaceutical validation, qualification, engineering and GMP support services.",
 } as const;
 
 export function buildWhatsAppLink(message: string): string {
