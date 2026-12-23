@@ -20,9 +20,9 @@ export interface ApprovedService {
 }
 
 /**
- * STRICT V4 CLIENT SERVICE PORTFOLIO — 10 APPROVED SERVICES ONLY
- * Derived strictly from https://cleanstep.in/ and client-provided PharmaGenics screenshot.
- * Do not introduce additional service categories.
+ * APPROVED CLIENT SERVICE PORTFOLIO — 10 CORE SERVICES
+ * Shared single source of truth across navigation, homepage, directory,
+ * forms, breadcrumbs, metadata, and sitemap.
  */
 export const APPROVED_SERVICES: ApprovedService[] = [
   {
@@ -37,9 +37,9 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "Visualizing Airflow & Verifying First-Air Product Protection",
     summary:
       "Static and dynamic cleanroom smoke studies with neutrally buoyant tracer fog, operator intervention simulation, and multi-angle HD video documentation across Grade A–D zones.",
-    heroImage: "/assets/images/v3/airflow-smoke-study.svg",
+    heroImage: "/assets/images/v5/service-afvs.webp",
     heroAlt:
-      "Illustrative schematic: Cleanroom airflow visualization tracer fog test inside an ISO laminar airflow hood",
+      "Illustrative photograph: Indian cleanroom engineer conducting a controlled unidirectional airflow visualization smoke study at a sterile Grade A workstation",
     isIllustrativePeople: true,
     subServices: [
       "Static and Dynamic Smoke Studies",
@@ -73,10 +73,10 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "GAMP 5 Risk-Based CSV, FDA CSA & PLC Automation Validation",
     summary:
       "End-to-end validation for ERP, LIMS, QMS, DMS, TMS, MES, BMS, EMS, PLC, HMI, SCADA, and DCS systems across on-premise, cloud, hybrid, and SaaS deployments—supporting 21 CFR Part 11, EU Annex 11, FDA CSA, and ALCOA+.",
-    heroImage: "/assets/images/v3/csv.svg",
+    heroImage: "/assets/images/v5/service-csv.webp",
     heroAlt:
-      "Illustrative schematic: GAMP 5 Computer System Validation lifecycle for PLC, SCADA, EMS and GxP software systems",
-    isIllustrativePeople: false,
+      "Illustrative photograph: Indian automation validation engineer reviewing a GMP PLC/SCADA touchscreen control panel with validation tablet",
+    isIllustrativePeople: true,
     subServices: [
       "Computer System Validation (CSV) — ERP, LIMS, QMS, DMS, TMS, MES, eBMR",
       "PLC, HMI, SCADA, DCS & BMS/EMS Automation Validation",
@@ -109,10 +109,10 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "Non-Condensable Gas, Dryness Fraction & Superheat Assessment",
     summary:
       "Physical pure steam quality verification per EN 285 and HTM 2010 / HTM 01-01 across SIP systems, autoclaves, pure steam generators, bioreactors, lyophilizers, and clean steam distribution headers.",
-    heroImage: "/assets/images/v3/pure-steam-quality.svg",
+    heroImage: "/assets/images/v5/service-psqt.webp",
     heroAlt:
-      "Conceptual engineering schematic: Pure Steam Quality Testing point-of-use sampling for NCG, dryness fraction, and superheat",
-    isIllustrativePeople: false,
+      "Illustrative photograph: Indian utility validation engineer inspecting a stainless steel pure steam quality condenser test kit connected to a clean steam header",
+    isIllustrativePeople: true,
     subServices: [
       "Non-Condensable Gas (NCG) Test",
       "Dryness Fraction Test",
@@ -145,9 +145,9 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "Heat Distribution, Heat Penetration & Lethality (F₀) Studies",
     summary:
       "IQ/OQ/PQ, empty & loaded heat distribution, heat penetration, cold-spot identification, F₀ lethality verification, and requalification for autoclaves, dry heat ovens, tunnels, stability chambers, and freezers.",
-    heroImage: "/assets/images/v3/thermal-validation.svg",
+    heroImage: "/assets/images/v5/service-thermal.webp",
     heroAlt:
-      "Illustrative schematic: Pharmaceutical thermal validation probes inside steam autoclave and stability equipment",
+      "Illustrative photograph: Indian validation specialist inspecting calibrated thermocouple feedthrough leads on a stainless pharmaceutical steam autoclave",
     isIllustrativePeople: true,
     subServices: [
       "Empty & Loaded Chamber Heat Distribution Studies",
@@ -181,10 +181,10 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "Spatial Thermal Distribution for Warehouses, Cold Rooms & Storage",
     summary:
       "Multi-point 3D temperature mapping studies aligned with WHO TRS 961 Annex 9 and GDP—covering warehouses, cold storage, controlled chambers, vaccine/blood bank rooms, clinical trial stores, and transportation.",
-    heroImage: "/assets/images/v3/temperature-mapping.svg",
+    heroImage: "/assets/images/v5/service-temperature-mapping.webp",
     heroAlt:
-      "Illustrative schematic: Pharmaceutical warehouse and cold storage shelving with 3D temperature data logger distribution",
-    isIllustrativePeople: false,
+      "Illustrative photograph: Indian validation technician placing a wireless calibrated temperature data logger on a cold-storage pharmaceutical warehouse rack",
+    isIllustrativePeople: true,
     subServices: [
       "Warehouse & Cold Storage Mapping",
       "Controlled Chambers & Manufacturing Area Mapping",
@@ -217,9 +217,9 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "Compressed Air, Nitrogen (N₂), Oxygen (O₂), CO₂ & Process Gas Testing",
     summary:
       "ISO 8573 & EU GMP Annex 1 gas quality testing across Compressed Air, Nitrogen (N₂), Oxygen (O₂), Carbon Dioxide (CO₂), Clean Dry Air (CDA), Process/Instrument Air, and Medical Gases.",
-    heroImage: "/assets/images/v3/compressed-air-gas.svg",
+    heroImage: "/assets/images/v5/service-compressed-air-gas.webp",
     heroAlt:
-      "Illustrative schematic: Point-of-use pharmaceutical compressed air and process gas quality testing manifold",
+      "Illustrative photograph: Indian validation engineer sampling Nitrogen (N2) and Clean Dry Air (CDA) drop valves using a stainless steel clean-gas manifold and meter",
     isIllustrativePeople: true,
     subServices: [
       "Compressed Air Validation (CDA, Process & Instrument Air)",
@@ -253,9 +253,9 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "ISO Class 5–9 Cleanroom Qualification, PAO Integrity & Balancing",
     summary:
       "Complete HVAC IQ/OQ/PQ across cleanrooms, sterile/non-sterile suites, labs, LAF/RLAF, BSCs, pass boxes, and AHUs—covering air velocity, ACPH, PAO/DOP HEPA integrity, particle count, recovery, pressure, light & noise.",
-    heroImage: "/assets/images/v3/hvac-cleanroom.svg",
+    heroImage: "/assets/images/v5/service-hvac.webp",
     heroAlt:
-      "Illustrative schematic: Gowned technician performing cleanroom HVAC airflow and terminal HEPA qualification checks",
+      "Illustrative photograph: Gowned Indian HVAC validation technician measuring airflow velocity beneath a ceiling HEPA swirl diffuser with laser particle counter nearby",
     isIllustrativePeople: true,
     subServices: [
       "HVAC IQ, OQ, PQ & Routine Requalification",
@@ -289,9 +289,9 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "DQ, FAT/SAT, IQ, OQ & PQ for Facilities, Utilities, Process & Lab Equipment",
     summary:
       "Structured ASTM E2500 & EU Annex 15 CQV covering Cleanrooms & Warehouses, Critical Utilities (PW, WFI, Pure Steam, Gases, Vacuum, Boilers), Process & Containment Equipment, Lab Instruments, and Vent Filter Integrity.",
-    heroImage: "/assets/images/v3/cqv-equipment.svg",
+    heroImage: "/assets/images/v5/service-cqv.webp",
     heroAlt:
-      "Illustrative schematic: Validation engineer executing CQV IQ/OQ checks beside sanitary pharmaceutical vessels",
+      "Illustrative photograph: Indian validation engineers inspecting a sanitary SS316L pharmaceutical process vessel skid and qualification documentation",
     isIllustrativePeople: true,
     subServices: [
       "Facilities: Cleanrooms, Laboratories, Warehouses & Storage",
@@ -325,9 +325,9 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "GMP Support, Pharma Consulting, Training Programs & Third-Party Audits",
     summary:
       "Comprehensive GMP compliance support, SOP/QMS documentation, QC/LIMS/eBMR data compliance, gap & data integrity assessments, vendor qualification, role-based GMP training, and third-party audit support.",
-    heroImage: "/assets/images/v3/regulatory-compliance.webp",
+    heroImage: "/assets/images/v5/service-gmp-support.webp",
     heroAlt:
-      "Illustrative visual: Indian QA specialist reviewing bound GMP protocols and quality management SOP records",
+      "Illustrative photograph: Indian QA specialist reviewing bound GMP protocols and quality management SOP records",
     isIllustrativePeople: true,
     subServices: [
       "GMP Support: SOPs, QMS, QC/LIMS/eBMR Data Upload & Audit Trail Review",
@@ -361,9 +361,9 @@ export const APPROVED_SERVICES: ApprovedService[] = [
     tagline: "End-to-End Pharmaceutical Facility Engineering & Compliance Handover",
     summary:
       "Concept-to-commissioning turnkey solutions integrating facility planning, cleanroom construction, HVAC & clean utilities, equipment installation, electrical/PLC/SCADA automation, QC/micro lab setup, and qualification.",
-    heroImage: "/assets/images/v3/turnkey-pharma.svg",
+    heroImage: "/assets/images/v5/service-turnkey.webp",
     heroAlt:
-      "Illustrative schematic: Indian pharmaceutical project engineers reviewing cleanroom construction and sanitary utility piping",
+      "Illustrative photograph: Indian project engineers inspecting a modern modular pharmaceutical cleanroom corridor, pass boxes, and overhead utility piping",
     isIllustrativePeople: true,
     subServices: [
       "Project Planning, Feasibility & GMP Layout Engineering",

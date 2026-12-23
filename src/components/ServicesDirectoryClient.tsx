@@ -34,14 +34,14 @@ export function ServicesDirectoryClient() {
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-[#D7E0E4]">
           <div
             role="tablist"
-            aria-label="Filter approved service focus"
+            aria-label="Filter pharmaceutical service focus"
             className="flex flex-wrap gap-2"
           >
             {(
               [
-                { id: "all", label: "All Approved Services (10)" },
-                { id: "validation-testing", label: "Validation & Testing (7)" },
-                { id: "cqv-gmp-turnkey", label: "CQV, GMP Support & Turnkey (3)" },
+                { id: "all", label: "All Services" },
+                { id: "validation-testing", label: "Validation & Testing" },
+                { id: "cqv-gmp-turnkey", label: "CQV, GMP Support & Turnkey" },
               ] as const
             ).map((tab) => (
               <button
@@ -70,14 +70,14 @@ export function ServicesDirectoryClient() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              aria-label="Search approved pharmaceutical services"
+              aria-label="Search pharmaceutical services"
               placeholder="Search AFVS, CSV, PSQT, N₂, HVAC..."
               className="w-full min-h-[42px] rounded-md border border-[#B9C8CF] pl-9 pr-3 py-2 text-sm text-[#18222C] focus:border-[#075985]"
             />
           </div>
         </div>
 
-        {/* Strict 10-Service Cards Grid */}
+        {/* Service Cards Grid */}
         {filteredServices.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredServices.map((svc) => (
@@ -95,9 +95,6 @@ export function ServicesDirectoryClient() {
                       className="object-cover group-hover:scale-[1.02] transition-transform duration-300"
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     />
-                    <span className="absolute top-3 left-3 font-mono text-[11px] font-bold bg-[#10263A]/90 text-[#2DD4BF] px-2.5 py-1 rounded">
-                      {svc.number} • {svc.groupLabel}
-                    </span>
                   </div>
                   <div className="p-6">
                     <p className="text-[11px] font-semibold uppercase tracking-wider text-[#075985]">
@@ -122,8 +119,8 @@ export function ServicesDirectoryClient() {
                     </ul>
                   </div>
                 </div>
-                <div className="px-6 pb-5 flex items-center justify-between text-xs font-semibold text-[#087F66]">
-                  <span>Explore Service Details</span>
+                <div className="px-6 pb-5 pt-3 border-t border-[#D7E0E4] flex items-center justify-between text-xs font-semibold text-[#087F66]">
+                  <span>Explore Service</span>
                   <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
                 </div>
               </Link>

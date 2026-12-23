@@ -62,7 +62,7 @@ export default function ComputerSystemValidationPage() {
   return (
     <ServicePageShell
       service={csvService}
-      serviceNumberOverride="02 / CSV • CSA • PLC"
+      serviceNumberOverride="CSV • CSA • PLC"
       overviewParagraphs={[
         "Techval™ Services delivers risk-based Computer System Validation (CSV), FDA Computer Software Assurance (CSA), and PLC/SCADA Automation Validation aligned with GAMP® 5, FDA 21 CFR Part 11, EU GMP Annex 11, WHO-GMP, and ALCOA+ data integrity principles.",
         "From GxP enterprise applications (ERP, LIMS, QMS, DMS, TMS, MES) across on-premise, cloud, and SaaS architectures to shop-floor PLC, HMI, SCADA, DCS, EMS, and BMS automation, we structure lifecycle deliverables—from URS/FRS/HDS/SDS and Traceability Matrix through IQ/OQ/PQ, IO/interlock verification, audit trails, backup/restore, and periodic review.",

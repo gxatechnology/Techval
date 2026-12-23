@@ -3,8 +3,16 @@ import { COMPANY_INFO } from "@/data/company";
 import { APPROVED_SERVICES } from "@/data/services";
 import { INSIGHTS_ARTICLES } from "@/data/corporate";
 
+export function getPublicSiteUrl(): string {
+  const configured = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (configured) return configured.replace(/\/$/, "");
+  if (process.env.VERCEL_ENV === "production") return COMPANY_INFO.website;
+  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
+  return COMPANY_INFO.website;
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = COMPANY_INFO.website;
+  const baseUrl = getPublicSiteUrl();
   const lastModified = new Date("2026-12-24");
 
   const staticRoutes = [
@@ -14,9 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/industries",
     "/services",
     "/projects",
-    "/clients-partners",
     "/quality-compliance",
-    "/certifications",
     "/company-brochure",
     "/careers",
     "/insights",

@@ -101,7 +101,7 @@ export default function GmpSupportServicesPage() {
   return (
     <ServicePageShell
       service={service}
-      serviceNumberOverride="09 / GMP SUPPORT SERVICES"
+      serviceNumberOverride="GMP SUPPORT SERVICES"
       overviewParagraphs={[
         "Techval™ Services provides comprehensive GMP Support Services, Pharma Consulting, Training Programs, and Third-Party Audit support for pharmaceutical, biotechnology, and medical device quality operations.",
         "From interim QMS/QC documentation and LIMS/eBMR/ERP master data compliance to gap assessments, mock regulatory inspections, and ALCOA+ competency workshops, our team helps bridge operational workload while sustaining inspection readiness.",
